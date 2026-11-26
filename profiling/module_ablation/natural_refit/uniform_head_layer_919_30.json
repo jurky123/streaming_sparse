@@ -1,0 +1,1 @@
+[{"prompt": "bird_flight", "lpips": 0.5163655495736748, "latent_mse": 0.8863369822502136}, {"prompt": "snow_ski", "lpips": 0.6437299999136789, "latent_mse": 0.9791767597198486}, {"prompt": "kitchen_cook", "lpips": 0.2382890072069131, "latent_mse": 0.26782867312431335}]
