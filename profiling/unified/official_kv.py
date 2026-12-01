@@ -69,7 +69,7 @@ def install(pipe,method):
             k_flat = k_combined.flatten''')])
 
 @torch.inference_mode()
-def run(method,n,smoke):
+def load_pipeline(method,n):
     torch.set_num_threads(2)
     pipe=build(n,window=18,method=method)
     install(pipe,method)
@@ -80,6 +80,13 @@ def run(method,n,smoke):
     RoundedFFN(engine)
     rms=RMSDataflow(engine,mean_kernel=True)
     rms.function=row_fused
+    return pipe
+
+
+@torch.inference_mode()
+def run(method,n,smoke,*,embedding=None,seed=701,video=None,pipe=None,vae=None):
+    if pipe is None:
+        pipe=load_pipeline(method,n)
     state={}
     checks={'early':0,'partial_or_grouped':0}
     def location(module,args,kw):
@@ -95,9 +102,9 @@ def run(method,n,smoke):
         elif q.size(1)<4608 or q.size(2)<12:checks['partial_or_grouped']+=1
         return attention(q,k,v,*args,**kwargs)
     scope['attention']=audit
-    pipe.text_encoder.embeds=torch.load(repo.parent/'.tools/streaming-sparse-vbench-smoke/embeddings/short_721.pt',weights_only=True).cuda()
-    init=torch.cat([noise(701,c,0) for c in range(n)],1)
-    phases=[noise(701,c,p).flatten(0,1) for c in range(n) for p in (1,2,3)]
+    pipe.text_encoder.embeds=torch.load(embedding or repo.parent/'.tools/streaming-sparse-vbench-smoke/embeddings/short_721.pt',weights_only=True).cuda()
+    init=torch.cat([noise(seed,c,0) for c in range(n)],1)
+    phases=[noise(seed,c,p).flatten(0,1) for c in range(n) for p in (1,2,3)]
     times=[]
     for rep in range(1 if smoke else 3):
         pipe.kv_cache1=None
@@ -119,7 +126,11 @@ def run(method,n,smoke):
             hook.remove();scope['attention']=attention
             assert checks['early']==300 and checks['partial_or_grouped']>0,checks
         print(n,times[-1],checks,flush=True)
-    if not smoke:
+    if video is not None:
+        from local_experiments.stream_eval_common import native_vae,decode,save_video
+        save_video(video,decode(native_vae() if vae is None else vae,z,80 if n==7 else 480))
+    elif not smoke:
         torch.save(z.cpu(),here/f'{method}_{n}.pt')
         (here/f'{method}_{n}.json').write_text(json.dumps(dict(times=times,checks=checks)))
-run(sys.argv[1],int(sys.argv[2]),'--smoke' in sys.argv)
+if __name__=='__main__':
+    run(sys.argv[1],int(sys.argv[2]),'--smoke' in sys.argv)
