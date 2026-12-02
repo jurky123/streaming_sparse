@@ -1,0 +1,16 @@
+{
+  "head_quotas_exact": 207,
+  "kernel_shapes": 24,
+  "pages": [
+    216,
+    288,
+    360,
+    432
+  ],
+  "torch": "2.6.0+cu124",
+  "triton": "3.2.0",
+  "source_sha256": "38c7565a64e9d3bbf87af7c77c25ed67dafb04b3cd7d2ef0aa97fee427b37b36",
+  "reference": "stable descending FP32 sort per partition, mandatory query page",
+  "tested": "finite random scores, ties, signed zero and finite extremes",
+  "cuda_initialized": false
+}

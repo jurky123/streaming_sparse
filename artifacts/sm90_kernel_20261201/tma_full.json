@@ -1,0 +1,1792 @@
+{
+  "device": "NVIDIA H200 NVL",
+  "torch": "2.6.0+cu124",
+  "triton": "3.2.0",
+  "source_sha256": "3fc418ee04e35809021147d3421e417492427e781c4c42746576fcf93ef02148",
+  "identity": {
+    "suite": "4907caff975f50da9dae92db6eebc46370a7300ce5dc7612cdf275374519065e",
+    "quick": false,
+    "splits": [
+      2
+    ],
+    "exact_block": 64,
+    "tma": true,
+    "warps": 4,
+    "stages": 2
+  },
+  "device_identity": {
+    "container_pid": 621161,
+    "host_pid": 621161,
+    "before": [],
+    "after": [
+      {
+        "pid": 621161,
+        "type": "C"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "pages": 216,
+      "count": 33,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 23,
+      "current_quota": [
+        3,
+        9,
+        2,
+        6,
+        9,
+        1,
+        7,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.5079330503940582,
+      "candidate_ms": 0.48845353722572327,
+      "speedup": 1.0398799715505656,
+      "dense_bracket_ms": [
+        1.4770596027374268,
+        1.4775820970535278
+      ],
+      "at_dense_rate": {
+        "exact_flops": 89690996736,
+        "summary_flops": 21403533312,
+        "main_flops": 111094530048,
+        "dense_flops": 391378894848,
+        "dense_ms": 1.4773208498954773,
+        "dense_tflops": 264.92477573554226,
+        "sparse_tflops": 227.44134616976106,
+        "at_dense_rate_ms": 0.41934367874637246,
+        "ideal_speedup": 3.522935779816514,
+        "observed_speedup": 3.0244859281524263,
+        "realization": 0.8585129327307668
+      },
+      "vs_legacy": {
+        "max_abs": 0.000244140625,
+        "nmse": 8.20705636783714e-09
+      },
+      "vs_math": {
+        "max_abs": 6.0167163610458374e-05,
+        "nmse": 2.559398126322776e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 216,
+      "count": 39,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 34,
+      "current_quota": [
+        15,
+        15,
+        15,
+        15,
+        1,
+        2,
+        15,
+        15,
+        15,
+        15,
+        2,
+        15
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.5630250573158264,
+      "candidate_ms": 0.5331496000289917,
+      "speedup": 1.0560357867383003,
+      "dense_bracket_ms": [
+        1.4772388935089111,
+        1.477903127670288
+      ],
+      "at_dense_rate": {
+        "exact_flops": 105998450688,
+        "summary_flops": 21403533312,
+        "main_flops": 127401984000,
+        "dense_flops": 391378894848,
+        "dense_ms": 1.4775710105895996,
+        "dense_tflops": 264.8799225506102,
+        "sparse_tflops": 238.96104206600194,
+        "at_dense_rate_ms": 0.48098014667630196,
+        "ideal_speedup": 3.072,
+        "observed_speedup": 2.7714003921399395,
+        "realization": 0.90214856514972
+      },
+      "vs_legacy": {
+        "max_abs": 0.000244140625,
+        "nmse": 7.952134062350069e-09
+      },
+      "vs_math": {
+        "max_abs": 7.207319140434265e-05,
+        "nmse": 2.566178181950818e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 216,
+      "count": 43,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 25,
+      "current_quota": [
+        2,
+        14,
+        19,
+        19,
+        19,
+        19,
+        17,
+        17,
+        19,
+        19,
+        19,
+        14
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.5946528017520905,
+      "candidate_ms": 0.5689383149147034,
+      "speedup": 1.045197319574517,
+      "dense_bracket_ms": [
+        1.491464614868164,
+        1.4921702146530151
+      ],
+      "at_dense_rate": {
+        "exact_flops": 116870086656,
+        "summary_flops": 21403533312,
+        "main_flops": 138273619968,
+        "dense_flops": 391378894848,
+        "dense_ms": 1.4918174147605896,
+        "dense_tflops": 262.35039957005023,
+        "sparse_tflops": 243.03798205035693,
+        "at_dense_rate_ms": 0.5270570206662847,
+        "ideal_speedup": 2.8304668304668303,
+        "observed_speedup": 2.622107486264564,
+        "realization": 0.9263869330813173
+      },
+      "vs_legacy": {
+        "max_abs": 0.000244140625,
+        "nmse": 7.932576373548272e-09
+      },
+      "vs_math": {
+        "max_abs": 7.031857967376709e-05,
+        "nmse": 2.5989545520133106e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 216,
+      "count": 47,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 15,
+      "current_quota": [
+        3,
+        23,
+        17,
+        17,
+        23,
+        12,
+        3,
+        12,
+        23,
+        23,
+        17,
+        9
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.6266326010227203,
+      "candidate_ms": 0.6005795001983643,
+      "speedup": 1.0433799369038588,
+      "dense_bracket_ms": [
+        1.4918437004089355,
+        1.4911836385726929
+      ],
+      "at_dense_rate": {
+        "exact_flops": 127741722624,
+        "summary_flops": 21403533312,
+        "main_flops": 149145255936,
+        "dense_flops": 391378894848,
+        "dense_ms": 1.4915136694908142,
+        "dense_tflops": 262.4038269670115,
+        "sparse_tflops": 248.33557570103392,
+        "at_dense_rate_ms": 0.5683806431479752,
+        "ideal_speedup": 2.624145785876993,
+        "observed_speedup": 2.4834575089529114,
+        "realization": 0.9463870194707709
+      },
+      "vs_legacy": {
+        "max_abs": 0.000244140625,
+        "nmse": 7.255769318703642e-09
+      },
+      "vs_math": {
+        "max_abs": 6.047636270523071e-05,
+        "nmse": 2.2209828784980346e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 216,
+      "count": 52,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 6,
+      "current_quota": [
+        10,
+        28,
+        10,
+        7,
+        1,
+        7,
+        1,
+        28,
+        1,
+        7,
+        14,
+        1
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.6713641583919525,
+      "candidate_ms": 0.6405914425849915,
+      "speedup": 1.0480379751605537,
+      "dense_bracket_ms": [
+        1.492717981338501,
+        1.4929733276367188
+      ],
+      "at_dense_rate": {
+        "exact_flops": 141331267584,
+        "summary_flops": 21403533312,
+        "main_flops": 162734800896,
+        "dense_flops": 391378894848,
+        "dense_ms": 1.4928456544876099,
+        "dense_tflops": 262.16969830168625,
+        "sparse_tflops": 254.03836217248391,
+        "at_dense_rate_ms": 0.6207231497392058,
+        "ideal_speedup": 2.405010438413361,
+        "observed_speedup": 2.3304177284409233,
+        "realization": 0.9689844547944464
+      },
+      "vs_legacy": {
+        "max_abs": 0.000244140625,
+        "nmse": 8.036717957793371e-09
+      },
+      "vs_math": {
+        "max_abs": 6.044656038284302e-05,
+        "nmse": 2.7498167582962196e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 216,
+      "count": 62,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 13,
+      "current_quota": [
+        19,
+        10,
+        5,
+        14,
+        14,
+        5,
+        10,
+        1,
+        5,
+        1,
+        5,
+        5
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.7509803473949432,
+      "candidate_ms": 0.7200235724449158,
+      "speedup": 1.0429941131578657,
+      "dense_bracket_ms": [
+        1.4928581714630127,
+        1.4923794269561768
+      ],
+      "at_dense_rate": {
+        "exact_flops": 168510357504,
+        "summary_flops": 21403533312,
+        "main_flops": 189913890816,
+        "dense_flops": 391378894848,
+        "dense_ms": 1.4926187992095947,
+        "dense_tflops": 262.20954409474933,
+        "sparse_tflops": 263.76065740615604,
+        "at_dense_rate_ms": 0.724282906908128,
+        "ideal_speedup": 2.0608228980322005,
+        "observed_speedup": 2.0730137961195503,
+        "realization": 1.005915548637872
+      },
+      "vs_legacy": {
+        "max_abs": 0.000244140625,
+        "nmse": 7.521731681947585e-09
+      },
+      "vs_math": {
+        "max_abs": 8.850172162055969e-05,
+        "nmse": 2.5850058591458946e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 288,
+      "count": 37,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 28,
+      "current_quota": [
+        13,
+        2,
+        5,
+        5,
+        13,
+        10,
+        13,
+        3,
+        8,
+        10,
+        8,
+        13
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.5966309309005737,
+      "candidate_ms": 0.5749738216400146,
+      "speedup": 1.0376662526978808,
+      "dense_bracket_ms": [
+        1.9879993200302124,
+        1.9878909587860107
+      ],
+      "at_dense_rate": {
+        "exact_flops": 100562632704,
+        "summary_flops": 27518828544,
+        "main_flops": 128081461248,
+        "dense_flops": 521838526464,
+        "dense_ms": 1.9879451394081116,
+        "dense_tflops": 262.5014725604408,
+        "sparse_tflops": 222.76050913530202,
+        "at_dense_rate_ms": 0.4879266390344128,
+        "ideal_speedup": 4.074270557029178,
+        "observed_speedup": 3.4574533041136335,
+        "realization": 0.8486067028976821
+      },
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 8.229912751289703e-09
+      },
+      "vs_math": {
+        "max_abs": 5.953386425971985e-05,
+        "nmse": 2.9028781227680156e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 288,
+      "count": 45,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 39,
+      "current_quota": [
+        10,
+        21,
+        8,
+        13,
+        3,
+        5,
+        21,
+        10,
+        21,
+        16,
+        8,
+        16
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.6775603890419006,
+      "candidate_ms": 0.6380881667137146,
+      "speedup": 1.061860138437414,
+      "dense_bracket_ms": [
+        1.988329529762268,
+        1.9878534078598022
+      ],
+      "at_dense_rate": {
+        "exact_flops": 122305904640,
+        "summary_flops": 27518828544,
+        "main_flops": 149824733184,
+        "dense_flops": 521838526464,
+        "dense_ms": 1.9880914688110352,
+        "dense_tflops": 262.48215167689546,
+        "sparse_tflops": 234.80255707550293,
+        "at_dense_rate_ms": 0.5707996990531683,
+        "ideal_speedup": 3.4829931972789114,
+        "observed_speedup": 3.1157002629434665,
+        "realization": 0.8945467551810343
+      },
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 7.835664561639533e-09
+      },
+      "vs_math": {
+        "max_abs": 6.068125367164612e-05,
+        "nmse": 2.549399823692511e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 288,
+      "count": 50,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 13,
+      "current_quota": [
+        16,
+        6,
+        1,
+        23,
+        10,
+        16,
+        23,
+        16,
+        26,
+        16,
+        3,
+        10
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.7175017595291138,
+      "candidate_ms": 0.6786948442459106,
+      "speedup": 1.0571787388871665,
+      "dense_bracket_ms": [
+        1.9866893291473389,
+        1.9875938892364502
+      ],
+      "at_dense_rate": {
+        "exact_flops": 135895449600,
+        "summary_flops": 27518828544,
+        "main_flops": 163414278144,
+        "dense_flops": 521838526464,
+        "dense_ms": 1.9871416091918945,
+        "dense_tflops": 262.60761892868555,
+        "sparse_tflops": 240.77724993707233,
+        "at_dense_rate_ms": 0.622275464857618,
+        "ideal_speedup": 3.1933471933471935,
+        "observed_speedup": 2.927886702012276,
+        "realization": 0.9168707706171254
+      },
+      "vs_legacy": {
+        "max_abs": 0.000244140625,
+        "nmse": 8.116548322334438e-09
+      },
+      "vs_math": {
+        "max_abs": 6.073713302612305e-05,
+        "nmse": 2.4378582565987017e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 288,
+      "count": 55,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 13,
+      "current_quota": [
+        12,
+        8,
+        1,
+        1,
+        8,
+        12,
+        4,
+        19,
+        23,
+        1,
+        8,
+        31
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.7416739165782928,
+      "candidate_ms": 0.7110704779624939,
+      "speedup": 1.0430385447916362,
+      "dense_bracket_ms": [
+        1.9665225744247437,
+        1.9659855365753174
+      ],
+      "at_dense_rate": {
+        "exact_flops": 149484994560,
+        "summary_flops": 27518828544,
+        "main_flops": 177003823104,
+        "dense_flops": 521838526464,
+        "dense_ms": 1.9662540555000305,
+        "dense_tflops": 265.3973045875261,
+        "sparse_tflops": 248.9258499539848,
+        "at_dense_rate_ms": 0.6669390383564556,
+        "ideal_speedup": 2.9481765834932823,
+        "observed_speedup": 2.7652027702431803,
+        "realization": 0.9379366167296204
+      },
+      "vs_legacy": {
+        "max_abs": 0.000244140625,
+        "nmse": 7.471548713056109e-09
+      },
+      "vs_math": {
+        "max_abs": 6.0945749282836914e-05,
+        "nmse": 2.7072733246313874e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 288,
+      "count": 63,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 8,
+      "current_quota": [
+        39,
+        24,
+        10,
+        20,
+        29,
+        24,
+        15,
+        15,
+        20,
+        34,
+        10,
+        29
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.8021852970123291,
+      "candidate_ms": 0.7688285112380981,
+      "speedup": 1.0433865098479689,
+      "dense_bracket_ms": [
+        1.9661855697631836,
+        1.9660221338272095
+      ],
+      "at_dense_rate": {
+        "exact_flops": 171228266496,
+        "summary_flops": 27518828544,
+        "main_flops": 198747095040,
+        "dense_flops": 521838526464,
+        "dense_ms": 1.9661038517951965,
+        "dense_tflops": 265.4175800467118,
+        "sparse_tflops": 258.5064057002045,
+        "at_dense_rate_ms": 0.7488090841798112,
+        "ideal_speedup": 2.6256410256410256,
+        "observed_speedup": 2.5572722955201574,
+        "realization": 0.9739611281766225
+      },
+      "vs_legacy": {
+        "max_abs": 0.000244140625,
+        "nmse": 7.564952220207033e-09
+      },
+      "vs_math": {
+        "max_abs": 0.00011734664440155029,
+        "nmse": 3.1313629733631387e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 288,
+      "count": 76,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 15,
+      "current_quota": [
+        26,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        1,
+        20,
+        6,
+        20
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.9190217852592468,
+      "candidate_ms": 0.8820884823799133,
+      "speedup": 1.0418702926260706,
+      "dense_bracket_ms": [
+        1.9790446758270264,
+        1.979069471359253
+      ],
+      "at_dense_rate": {
+        "exact_flops": 206561083392,
+        "summary_flops": 27518828544,
+        "main_flops": 234079911936,
+        "dense_flops": 521838526464,
+        "dense_ms": 1.9790570735931396,
+        "dense_tflops": 263.68038265645345,
+        "sparse_tflops": 265.3701035801331,
+        "at_dense_rate_ms": 0.8877410961625477,
+        "ideal_speedup": 2.2293178519593613,
+        "observed_speedup": 2.2436038029354575,
+        "realization": 1.0064082162907098
+      },
+      "vs_legacy": {
+        "max_abs": 0.000244140625,
+        "nmse": 7.348270436580151e-09
+      },
+      "vs_math": {
+        "max_abs": 6.0517340898513794e-05,
+        "nmse": 2.537089585530339e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 360,
+      "count": 40,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 27,
+      "current_quota": [
+        2,
+        16,
+        2,
+        16,
+        16,
+        2,
+        14,
+        8,
+        14,
+        8,
+        16,
+        8
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.7008258402347565,
+      "candidate_ms": 0.655584454536438,
+      "speedup": 1.0690092411210521,
+      "dense_bracket_ms": [
+        2.4720048904418945,
+        2.4750683307647705
+      ],
+      "at_dense_rate": {
+        "exact_flops": 108716359680,
+        "summary_flops": 35162947584,
+        "main_flops": 143879307264,
+        "dense_flops": 652298158080,
+        "dense_ms": 2.4735366106033325,
+        "dense_tflops": 263.7107351812734,
+        "sparse_tflops": 219.46723456970417,
+        "at_dense_rate_ms": 0.545595184682558,
+        "ideal_speedup": 4.533648170011807,
+        "observed_speedup": 3.773025112916022,
+        "realization": 0.8322271538124663
+      },
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 7.654425537850784e-09
+      },
+      "vs_math": {
+        "max_abs": 6.014294922351837e-05,
+        "nmse": 2.742416654655244e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 360,
+      "count": 50,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 36,
+      "current_quota": [
+        16,
+        23,
+        10,
+        6,
+        6,
+        1,
+        26,
+        6,
+        23,
+        10,
+        1,
+        26
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.7939578890800476,
+      "candidate_ms": 0.7381025552749634,
+      "speedup": 1.0756742181772783,
+      "dense_bracket_ms": [
+        2.4747323989868164,
+        2.4718360900878906
+      ],
+      "at_dense_rate": {
+        "exact_flops": 135895449600,
+        "summary_flops": 35162947584,
+        "main_flops": 171058397184,
+        "dense_flops": 652298158080,
+        "dense_ms": 2.4732842445373535,
+        "dense_tflops": 263.7376433868066,
+        "sparse_tflops": 231.75424060180373,
+        "at_dense_rate_ms": 0.6485930297523737,
+        "ideal_speedup": 3.81330685203575,
+        "observed_speedup": 3.3508680153748927,
+        "realization": 0.8787302321569054
+      },
+      "vs_legacy": {
+        "max_abs": 0.000244140625,
+        "nmse": 8.18712209138539e-09
+      },
+      "vs_math": {
+        "max_abs": 5.8220699429512024e-05,
+        "nmse": 2.590257054180256e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 360,
+      "count": 57,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 23,
+      "current_quota": [
+        1,
+        8,
+        12,
+        21,
+        25,
+        29,
+        8,
+        16,
+        21,
+        21,
+        12,
+        12
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.84811931848526,
+      "candidate_ms": 0.792839527130127,
+      "speedup": 1.0697238084927874,
+      "dense_bracket_ms": [
+        2.4696011543273926,
+        2.4722952842712402
+      ],
+      "at_dense_rate": {
+        "exact_flops": 154920812544,
+        "summary_flops": 35162947584,
+        "main_flops": 190083760128,
+        "dense_flops": 652298158080,
+        "dense_ms": 2.4709482192993164,
+        "dense_tflops": 263.9869799719928,
+        "sparse_tflops": 239.75060983154285,
+        "at_dense_rate_ms": 0.7200497545301914,
+        "ideal_speedup": 3.4316353887399464,
+        "observed_speedup": 3.116580511876731,
+        "realization": 0.9081910397890786
+      },
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 8.517139882258107e-09
+      },
+      "vs_math": {
+        "max_abs": 5.7542696595191956e-05,
+        "nmse": 2.4758219296927564e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 360,
+      "count": 64,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 9,
+      "current_quota": [
+        20,
+        10,
+        15,
+        25,
+        1,
+        5,
+        30,
+        25,
+        25,
+        20,
+        5,
+        35
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.9083097875118256,
+      "candidate_ms": 0.8498374223709106,
+      "speedup": 1.068804177836493,
+      "dense_bracket_ms": [
+        2.4699199199676514,
+        2.476127862930298
+      ],
+      "at_dense_rate": {
+        "exact_flops": 173946175488,
+        "summary_flops": 35162947584,
+        "main_flops": 209109123072,
+        "dense_flops": 652298158080,
+        "dense_ms": 2.4730238914489746,
+        "dense_tflops": 263.7654089535749,
+        "sparse_tflops": 246.05779595892466,
+        "at_dense_rate_ms": 0.7927844818681479,
+        "ideal_speedup": 3.1194151096669374,
+        "observed_speedup": 2.9099964609108797,
+        "realization": 0.9328660529638785
+      },
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 8.18759637866151e-09
+      },
+      "vs_math": {
+        "max_abs": 5.994923412799835e-05,
+        "nmse": 2.9969282877573278e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 360,
+      "count": 74,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 4,
+      "current_quota": [
+        19,
+        38,
+        44,
+        38,
+        19,
+        12,
+        1,
+        19,
+        19,
+        19,
+        19,
+        12
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.9837894439697266,
+      "candidate_ms": 0.9324796795845032,
+      "speedup": 1.055025075085911,
+      "dense_bracket_ms": [
+        2.4696969985961914,
+        2.4705169200897217
+      ],
+      "at_dense_rate": {
+        "exact_flops": 201125265408,
+        "summary_flops": 35162947584,
+        "main_flops": 236288212992,
+        "dense_flops": 652298158080,
+        "dense_ms": 2.4701069593429565,
+        "dense_tflops": 264.07688768809834,
+        "sparse_tflops": 253.3977073873459,
+        "at_dense_rate_ms": 0.8947705157411595,
+        "ideal_speedup": 2.7606038820992094,
+        "observed_speedup": 2.6489659918847708,
+        "realization": 0.9595603371645094
+      },
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 7.688107039882652e-09
+      },
+      "vs_math": {
+        "max_abs": 5.618855357170105e-05,
+        "nmse": 2.6945369882014347e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 360,
+      "count": 91,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 17,
+      "current_quota": [
+        50,
+        25,
+        8,
+        8,
+        17,
+        8,
+        8,
+        8,
+        1,
+        17,
+        8,
+        8
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 1.1244389414787292,
+      "candidate_ms": 1.0683839321136475,
+      "speedup": 1.052467102583792,
+      "dense_bracket_ms": [
+        2.461337089538574,
+        2.4626688957214355
+      ],
+      "at_dense_rate": {
+        "exact_flops": 247329718272,
+        "summary_flops": 35162947584,
+        "main_flops": 282492665856,
+        "dense_flops": 652298158080,
+        "dense_ms": 2.462002992630005,
+        "dense_tflops": 264.94612721132006,
+        "sparse_tflops": 264.41118905366534,
+        "at_dense_rate_ms": 1.0662268168603382,
+        "ideal_speedup": 2.3090799759470837,
+        "observed_speedup": 2.3044178395301005,
+        "realization": 0.9979809549839993
+      },
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 7.784026756496587e-09
+      },
+      "vs_math": {
+        "max_abs": 7.596611976623535e-05,
+        "nmse": 2.6779207473737188e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 432,
+      "count": 44,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 104,
+      "current_quota": [
+        5,
+        15,
+        1,
+        10,
+        8,
+        1,
+        12,
+        15,
+        12,
+        5,
+        15,
+        8
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.7869364023208618,
+      "candidate_ms": 0.7389621734619141,
+      "speedup": 1.0649210887672322,
+      "dense_bracket_ms": [
+        2.94221830368042,
+        2.960330009460449
+      ],
+      "at_dense_rate": {
+        "exact_flops": 119587995648,
+        "summary_flops": 41278242816,
+        "main_flops": 160866238464,
+        "dense_flops": 782757789696,
+        "dense_ms": 2.9512741565704346,
+        "dense_tflops": 265.2270674187767,
+        "sparse_tflops": 217.69211502446547,
+        "at_dense_rate_ms": 0.6065227053542104,
+        "ideal_speedup": 4.865892291446674,
+        "observed_speedup": 3.9938095109039335,
+        "realization": 0.8207763903702311
+      },
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 7.884042751982179e-09
+      },
+      "vs_math": {
+        "max_abs": 5.870312452316284e-05,
+        "nmse": 2.666728505573701e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 432,
+      "count": 56,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 148,
+      "current_quota": [
+        8,
+        24,
+        8,
+        12,
+        4,
+        1,
+        32,
+        8,
+        28,
+        8,
+        1,
+        32
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.8956936597824097,
+      "candidate_ms": 0.8333144187927246,
+      "speedup": 1.0748567882457354,
+      "dense_bracket_ms": [
+        2.9585587978363037,
+        2.962662696838379
+      ],
+      "at_dense_rate": {
+        "exact_flops": 152202903552,
+        "summary_flops": 41278242816,
+        "main_flops": 193481146368,
+        "dense_flops": 782757789696,
+        "dense_ms": 2.9606107473373413,
+        "dense_tflops": 264.39064655830964,
+        "sparse_tflops": 232.1826455952945,
+        "at_dense_rate_ms": 0.7318002693613784,
+        "ideal_speedup": 4.045654082528534,
+        "observed_speedup": 3.5528135366079057,
+        "realization": 0.8781802556849836
+      },
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 9.01560781585431e-09
+      },
+      "vs_math": {
+        "max_abs": 5.332939326763153e-05,
+        "nmse": 3.039024477402563e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 432,
+      "count": 64,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 96,
+      "current_quota": [
+        15,
+        5,
+        15,
+        25,
+        10,
+        10,
+        30,
+        20,
+        30,
+        30,
+        5,
+        10
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.9609590470790863,
+      "candidate_ms": 0.9028351902961731,
+      "speedup": 1.0643792548270585,
+      "dense_bracket_ms": [
+        2.9673943519592285,
+        2.964200496673584
+      ],
+      "at_dense_rate": {
+        "exact_flops": 173946175488,
+        "summary_flops": 41278242816,
+        "main_flops": 215224418304,
+        "dense_flops": 782757789696,
+        "dense_ms": 2.9657974243164062,
+        "dense_tflops": 263.9282721328884,
+        "sparse_tflops": 238.38727224776883,
+        "at_dense_rate_ms": 0.8154655678404702,
+        "ideal_speedup": 3.636937647987372,
+        "observed_speedup": 3.2849820833229626,
+        "realization": 0.9032274955664483
+      },
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 7.712677607685237e-09
+      },
+      "vs_math": {
+        "max_abs": 6.027333438396454e-05,
+        "nmse": 2.904505436163163e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 432,
+      "count": 72,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 36,
+      "current_quota": [
+        18,
+        6,
+        6,
+        12,
+        12,
+        12,
+        12,
+        12,
+        36,
+        6,
+        18,
+        24
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 1.0408051013946533,
+      "candidate_ms": 0.9710896611213684,
+      "speedup": 1.0717909406972583,
+      "dense_bracket_ms": [
+        2.96815824508667,
+        2.967759370803833
+      ],
+      "at_dense_rate": {
+        "exact_flops": 195689447424,
+        "summary_flops": 41278242816,
+        "main_flops": 236967690240,
+        "dense_flops": 782757789696,
+        "dense_ms": 2.9679588079452515,
+        "dense_tflops": 263.73606924750794,
+        "sparse_tflops": 244.02246231965947,
+        "at_dense_rate_ms": 0.8985031547490507,
+        "ideal_speedup": 3.303225806451613,
+        "observed_speedup": 3.056317996958173,
+        "realization": 0.9252525186103844
+      },
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 8.368097326183488e-09
+      },
+      "vs_math": {
+        "max_abs": 5.944259464740753e-05,
+        "nmse": 2.9475374958565226e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 432,
+      "count": 85,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 16,
+      "current_quota": [
+        38,
+        15,
+        8,
+        23,
+        15,
+        30,
+        8,
+        23,
+        8,
+        30,
+        23,
+        30
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 1.1298301815986633,
+      "candidate_ms": 1.0737361907958984,
+      "speedup": 1.0522418740130066,
+      "dense_bracket_ms": [
+        2.9628357887268066,
+        2.9634196758270264
+      ],
+      "at_dense_rate": {
+        "exact_flops": 231022264320,
+        "summary_flops": 41278242816,
+        "main_flops": 272300507136,
+        "dense_flops": 782757789696,
+        "dense_ms": 2.9631277322769165,
+        "dense_tflops": 264.1660638417757,
+        "sparse_tflops": 253.6009398492561,
+        "at_dense_rate_ms": 1.0307929155468527,
+        "ideal_speedup": 2.874610106051154,
+        "observed_speedup": 2.7596422265328706,
+        "realization": 0.9600057485095903
+      },
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 7.85519116419664e-09
+      },
+      "vs_math": {
+        "max_abs": 6.048381328582764e-05,
+        "nmse": 2.5757442472240655e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 432,
+      "count": 105,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 64,
+      "current_quota": [
+        40,
+        1,
+        10,
+        10,
+        20,
+        1,
+        10,
+        10,
+        1,
+        20,
+        10,
+        10
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 1.298223078250885,
+      "candidate_ms": 1.2362334728240967,
+      "speedup": 1.0501439305677245,
+      "dense_bracket_ms": [
+        2.9625492095947266,
+        2.968860626220703
+      ],
+      "at_dense_rate": {
+        "exact_flops": 285380444160,
+        "summary_flops": 41278242816,
+        "main_flops": 326658686976,
+        "dense_flops": 782757789696,
+        "dense_ms": 2.965704917907715,
+        "dense_tflops": 263.93650459609125,
+        "sparse_tflops": 264.2370508135239,
+        "at_dense_rate_ms": 1.237641179934144,
+        "ideal_speedup": 2.3962558502340094,
+        "observed_speedup": 2.398984482383211,
+        "realization": 1.0011387065153894
+      },
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 8.143325125331558e-09
+      },
+      "vs_math": {
+        "max_abs": 5.890056490898132e-05,
+        "nmse": 2.6573491140879923e-06
+      },
+      "workspace_bytes": 78299136,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 73,
+      "count": 1,
+      "query_tokens": 128,
+      "scale": 16.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 0,
+      "current_quota": null,
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.02389875426888466,
+      "candidate_ms": 0.01678035780787468,
+      "speedup": 1.4242100521640522,
+      "dense_bracket_ms": [
+        0.025656724348664284,
+        0.025622114539146423
+      ],
+      "at_dense_rate": {
+        "exact_flops": 75497472,
+        "summary_flops": 212336640,
+        "main_flops": 287834112,
+        "dense_flops": 3674210304,
+        "dense_ms": 0.025639419443905354,
+        "dense_tflops": 143.30317860895957,
+        "sparse_tflops": 17.15303781334897,
+        "at_dense_rate_ms": 0.002008567533490873,
+        "ideal_speedup": 12.765027322404372,
+        "observed_speedup": 1.5279423560249292,
+        "realization": 0.11969753902078854
+      },
+      "vs_legacy": {
+        "max_abs": 0.00390625,
+        "nmse": 9.53597339981016e-11
+      },
+      "vs_math": {
+        "max_abs": 0.007619619369506836,
+        "nmse": 2.067689820250962e-06
+      },
+      "workspace_bytes": 2174976,
+      "measured_suite_sha256": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d"
+    },
+    {
+      "pages": 72,
+      "count": 72,
+      "query_tokens": 128,
+      "scale": 1.0,
+      "padded_summary": false,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84",
+      "summary_capacity": 72,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 0,
+      "current_quota": null,
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.14248084276914597,
+      "candidate_ms": 0.07928214967250824,
+      "speedup": 1.7971364721780798,
+      "dense_bracket_ms": [
+        0.03173141926527023,
+        0.03161940723657608
+      ],
+      "at_dense_rate": {
+        "exact_flops": 5435817984,
+        "summary_flops": 212336640,
+        "main_flops": 5648154624,
+        "dense_flops": 3623878656,
+        "dense_ms": 0.03167541325092316,
+        "dense_tflops": 114.40667331765229,
+        "sparse_tflops": 71.24118918736313,
+        "at_dense_rate_ms": 0.049369101121556014,
+        "ideal_speedup": 0.6416040100250626,
+        "observed_speedup": 0.399527679077386,
+        "realization": 0.6227013435620196
+      },
+      "vs_legacy": {
+        "max_abs": 0.000244140625,
+        "nmse": 6.1778981930160626e-09
+      },
+      "vs_math": {
+        "max_abs": 0.00022061169147491455,
+        "nmse": 2.7045587103202706e-06
+      },
+      "workspace_bytes": 2174976
+    }
+  ],
+  "status": "complete_synthetic_only",
+  "gpu_watch": [
+    {
+      "time": 1796165204.4553895,
+      "contexts": [
+        {
+          "pid": 621161,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796165206.5443115,
+      "contexts": [
+        {
+          "pid": 621161,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796165208.774727,
+      "contexts": [
+        {
+          "pid": 621161,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796165211.0272489,
+      "contexts": [
+        {
+          "pid": 621161,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796165213.0762424,
+      "contexts": [
+        {
+          "pid": 621161,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796165214.446021,
+      "contexts": [
+        {
+          "pid": 621161,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796165214.6009154,
+      "contexts": [
+        {
+          "pid": 621161,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    }
+  ]
+}

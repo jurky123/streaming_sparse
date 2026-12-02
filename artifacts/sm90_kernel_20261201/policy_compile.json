@@ -1,0 +1,494 @@
+{
+  "scope": "offline SM90 cubins only",
+  "source": "3fc418ee04e35809021147d3421e417492427e781c4c42746576fcf93ef02148",
+  "distinct_policy_shapes": 24,
+  "rows": [
+    {
+      "pages": 216,
+      "selected": 33,
+      "tma": false,
+      "bytes": 228088,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "d0d18493df29c99dd8cc7d409574e710c9690541892ccfabd83dd3e34a98be01"
+    },
+    {
+      "pages": 216,
+      "selected": 39,
+      "tma": false,
+      "bytes": 226040,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "015afb27a3a4145abc67969358a9db31209e7fe66256a5d09e0a0ce474e82f89"
+    },
+    {
+      "pages": 216,
+      "selected": 43,
+      "tma": false,
+      "bytes": 226040,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "175417f93a92d1343af09a0e706b19309601a7f5babb6371027ed9b8fc3c5216"
+    },
+    {
+      "pages": 216,
+      "selected": 47,
+      "tma": false,
+      "bytes": 226040,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "208db7c3dd9816edb8a6bdd0588df9b1fc8ae2ecb2dc46ea036750ccc61a971e"
+    },
+    {
+      "pages": 216,
+      "selected": 52,
+      "tma": false,
+      "bytes": 226040,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "e7bb2baa171767c6b96c0263cf5cf21ae6cdb80d74ad8000392d65571bf13e6f"
+    },
+    {
+      "pages": 216,
+      "selected": 62,
+      "tma": false,
+      "bytes": 226040,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "9bad6d93da38b1d9253e746759c51edd353b0b708b5960ebef7b23f027ebf3f0"
+    },
+    {
+      "pages": 288,
+      "selected": 37,
+      "tma": false,
+      "bytes": 226040,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "6c4b75af4c9c61f6aae7f800d9ddebb8ed393e5c8f26e5efdbde768fb98e1e83"
+    },
+    {
+      "pages": 288,
+      "selected": 45,
+      "tma": false,
+      "bytes": 226040,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "636273e0992b96825b5c82a6beacd30508f075354d80c90a943b09a9128261d0"
+    },
+    {
+      "pages": 288,
+      "selected": 50,
+      "tma": false,
+      "bytes": 226040,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "d9e88c3d8d87ce37b2125929ef9af4ac94987647c5b9f452826ab6232603317f"
+    },
+    {
+      "pages": 288,
+      "selected": 55,
+      "tma": false,
+      "bytes": 226040,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "f31bd8bd7135a9fa0e61dea9f92dc75aa36bc9793ebfbc92bf15244e46910f37"
+    },
+    {
+      "pages": 288,
+      "selected": 63,
+      "tma": false,
+      "bytes": 226040,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "196e097bc582d9eb7f66cc174e9a9fd1d4729028b647767a744afb9782a99931"
+    },
+    {
+      "pages": 288,
+      "selected": 76,
+      "tma": false,
+      "bytes": 227960,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "0b957989447a1417f407b788321427698df472e4a7d1928778c112170ded6a18"
+    },
+    {
+      "pages": 360,
+      "selected": 40,
+      "tma": false,
+      "bytes": 226296,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "a80e692dbac91390ca8b8ba3b2f159951a0be52d80b9cfa2bf97443844b9c867"
+    },
+    {
+      "pages": 360,
+      "selected": 50,
+      "tma": false,
+      "bytes": 226296,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "7fb0668cf01fec24802357cf018896193dc1b9b9502385bdd83e06a3553f2c2e"
+    },
+    {
+      "pages": 360,
+      "selected": 57,
+      "tma": false,
+      "bytes": 226296,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "2cac00835ebc9e7601824f7b99f981ed15a6a78cba75d6f66119a772356c807e"
+    },
+    {
+      "pages": 360,
+      "selected": 64,
+      "tma": false,
+      "bytes": 226168,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "12d83679e05ee5c6130f1fe9997649c2f36051e4a5d1bd1493b77df5d7722caa"
+    },
+    {
+      "pages": 360,
+      "selected": 74,
+      "tma": false,
+      "bytes": 228088,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "631843928f63327224b24ea367aa5e39979486cb3f60196b96de033008e3132f"
+    },
+    {
+      "pages": 360,
+      "selected": 91,
+      "tma": false,
+      "bytes": 228088,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "22fe62d23e64be909979b81bed29af2f942c623ad50cf9457b2eba466bbf0763"
+    },
+    {
+      "pages": 432,
+      "selected": 44,
+      "tma": false,
+      "bytes": 226040,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "02a2073f689efd1d9b93f3eafedb16a303b12cf3d8a1ae4e5122429bfbc1c1a0"
+    },
+    {
+      "pages": 432,
+      "selected": 56,
+      "tma": false,
+      "bytes": 226040,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "558129f0fbd74398185f9bcc996cdcc421c62305cbe2b17db38a133e595a7d66"
+    },
+    {
+      "pages": 432,
+      "selected": 64,
+      "tma": false,
+      "bytes": 225784,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "f9ce80035241d52eb928091ef047d97389062f220bde57408be3a9526b11f891"
+    },
+    {
+      "pages": 432,
+      "selected": 72,
+      "tma": false,
+      "bytes": 227960,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "995480ee8e6bd4cc10aa4804c22422ba11310834f300af218406ddfad9c39008"
+    },
+    {
+      "pages": 432,
+      "selected": 85,
+      "tma": false,
+      "bytes": 227960,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "c22786d864eba9962811e3afd2ecb1e45f2ffc6b746f50da15eafb23cdfad754"
+    },
+    {
+      "pages": 432,
+      "selected": 105,
+      "tma": false,
+      "bytes": 227960,
+      "shared_bytes": 82432,
+      "wgmma": 32,
+      "tma_loads": 0,
+      "cubin_sha256": "99bcaeab8ddac30f60a27630be87edf1d521e1858e98e574c05d9ae75d62d635"
+    },
+    {
+      "pages": 216,
+      "selected": 33,
+      "tma": true,
+      "bytes": 212880,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "954ef9b8858b48af2ba2dd37d0bff981cac46a6fa906a48e994d91c47d295c49"
+    },
+    {
+      "pages": 216,
+      "selected": 39,
+      "tma": true,
+      "bytes": 212880,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "28e8f9add50b5b6f7d8a0e1de0109535027d2ceee8267e9dc717b8d313378226"
+    },
+    {
+      "pages": 216,
+      "selected": 43,
+      "tma": true,
+      "bytes": 212880,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "6031071860e3e34cc1baba17f437e8cd35ebeb6f0f6589b027e3298cb7d4e7c7"
+    },
+    {
+      "pages": 216,
+      "selected": 47,
+      "tma": true,
+      "bytes": 212880,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "48f4f13eb20508cac6d880929eabd0802f6b2f63105c795b55e46b913a3c0938"
+    },
+    {
+      "pages": 216,
+      "selected": 52,
+      "tma": true,
+      "bytes": 212880,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "d3f02dd5e0a9b6a0db757c600e4bf0f61a4b5ae2086d5eb8be651e1a66769add"
+    },
+    {
+      "pages": 216,
+      "selected": 62,
+      "tma": true,
+      "bytes": 212880,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "81fe897e4e857bccc4c59daeab20c8f6e947ddef175d62c02fefeafa6ebb5f4b"
+    },
+    {
+      "pages": 288,
+      "selected": 37,
+      "tma": true,
+      "bytes": 212880,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "617f45e7df291d5e7ca752461db3eba8b581b55db0fbbafe5cacdf61c0cb0bc2"
+    },
+    {
+      "pages": 288,
+      "selected": 45,
+      "tma": true,
+      "bytes": 212880,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "3568ed8fbcbb17eb4bca9ea9cf99f02c025850b9b73361ef47aedd50c5c30bc8"
+    },
+    {
+      "pages": 288,
+      "selected": 50,
+      "tma": true,
+      "bytes": 212880,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "0a1aa15ee256551301b864ce4ae62ef6d2b5c0e5934366c8846ea4f7e7826abd"
+    },
+    {
+      "pages": 288,
+      "selected": 55,
+      "tma": true,
+      "bytes": 212880,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "b0b288025cdfe331c8a3678bb0fd787393a40da6d9949294cc338b3cf0140074"
+    },
+    {
+      "pages": 288,
+      "selected": 63,
+      "tma": true,
+      "bytes": 212880,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "115782b924dce31c27c2b15329b7d84f56cc490656fa34488ac92dd85c696f85"
+    },
+    {
+      "pages": 288,
+      "selected": 76,
+      "tma": true,
+      "bytes": 215184,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "02b2d8a7f76a18faa4a673385a66db917bded0a4e6cfdf5a55b6f296794308c8"
+    },
+    {
+      "pages": 360,
+      "selected": 40,
+      "tma": true,
+      "bytes": 212880,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "13cd763321b0d3ebcd84db0f2692d7cb9f22493f8ee28c7086d48db5ab9f6189"
+    },
+    {
+      "pages": 360,
+      "selected": 50,
+      "tma": true,
+      "bytes": 212880,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "f9c068f7099ebf9741fccbfd6a6c2286a9dbb2b70b4308fce6a9700a2fcc4eef"
+    },
+    {
+      "pages": 360,
+      "selected": 57,
+      "tma": true,
+      "bytes": 212880,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "ff069317c47c4d4a00784c5c101c2a1944ef73b95d6854fe0197ca2934aa8c3c"
+    },
+    {
+      "pages": 360,
+      "selected": 64,
+      "tma": true,
+      "bytes": 212752,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "ff2e1681e64deb89eaf1b42dba449052ced8f56ebdfbaa51315ecdf148b28a75"
+    },
+    {
+      "pages": 360,
+      "selected": 74,
+      "tma": true,
+      "bytes": 215184,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "0ca1980fb5754028c313af28415b2d7f0f935dbb6c1d4c0197b667a7cacae3bc"
+    },
+    {
+      "pages": 360,
+      "selected": 91,
+      "tma": true,
+      "bytes": 215184,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "23554429b6facb6392d437ea543e3c2d0ba9cf14257419cd4bb583fdf77bc8e5"
+    },
+    {
+      "pages": 432,
+      "selected": 44,
+      "tma": true,
+      "bytes": 212880,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "eb2d1555f62b31b718fc19e38314c291d060f3f53f8d9dc95e7114d9e9baad41"
+    },
+    {
+      "pages": 432,
+      "selected": 56,
+      "tma": true,
+      "bytes": 212880,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "07a6c8fdb29cf0b1a9a5c90501f0f956c884e5f0a6d277fc412834c2b719b9b6"
+    },
+    {
+      "pages": 432,
+      "selected": 64,
+      "tma": true,
+      "bytes": 212624,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "59492bc37dda7e7a3d2701072014c07a6d63cec117334b75ea9bb006e83b82d2"
+    },
+    {
+      "pages": 432,
+      "selected": 72,
+      "tma": true,
+      "bytes": 215184,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "2a395d606c0b7f08cf107d3f517353c8e8f7420ef55799b17ef70b06c7fc9e17"
+    },
+    {
+      "pages": 432,
+      "selected": 85,
+      "tma": true,
+      "bytes": 215184,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "4bcf8e5c932a53c6ab23b62ad00aab5dec6e4aac2b5f8ff4e2b58a20cd46d3c8"
+    },
+    {
+      "pages": 432,
+      "selected": 105,
+      "tma": true,
+      "bytes": 215184,
+      "shared_bytes": 82560,
+      "wgmma": 32,
+      "tma_loads": 4,
+      "cubin_sha256": "296f7e1623a10c8fcdfcc5133aaaacb23b5753a7e402fe1935bb816c9059052a"
+    }
+  ],
+  "reduce": {
+    "bytes": 46672,
+    "shared_bytes": 10240,
+    "wgmma": 0,
+    "tma_loads": 0,
+    "cubin_sha256": "9998cdb421b2738cfe9e2b8c108c520e94f4f064efb059cdea6ae9a7a0a286ec"
+  }
+}

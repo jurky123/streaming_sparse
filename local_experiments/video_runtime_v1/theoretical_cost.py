@@ -8,6 +8,47 @@ WIDTH,FFN,TEXT = 1536,8960,512
 def attention(p):
     return 4*H*Q*(p*PAGE)*D
 
+
+def page_lut_throughput(pages, selected, dense_ms, sparse_ms, *,
+                        query_tokens=Q, heads=H, head_dim=D, exact_block=64):
+    """Main QK/AV matrix work for the SM90 page LUT, calibrated to dense SDPA.
+
+    The duration includes the partition merge. The matrix ledger omits the
+    final rank projection, softmax, indexing, scalar reductions and traffic.
+    """
+    if not 0 < selected <= pages or min(dense_ms, sparse_ms, query_tokens, heads) <= 0:
+        raise ValueError('Positive paired times and a valid page budget are required')
+    if head_dim != 128 or exact_block not in (64, 128):
+        raise ValueError('Expected the SM90 D128, Page64 kernel')
+    queries = query_tokens * heads
+    exact_tokens = (selected * PAGE + exact_block - 1) // exact_block * exact_block
+    scanned_pages = (pages + 15) // 16 * 16
+    dense = 4 * queries * pages * PAGE * head_dim
+    exact = 6 * queries * exact_tokens * head_dim  # one QK and two probability–V products
+    # Four K reps, two full-mean AV products, and three two-term AVs padded from rank 8 to 16.
+    summary = 2 * queries * scanned_pages * (R * head_dim + 2 * head_dim + 2 * (R - 1) * 16)
+    work = exact + summary
+    at_dense_rate = dense_ms * work / dense
+    return dict(exact_flops=exact, summary_flops=summary, main_flops=work, dense_flops=dense,
+                dense_ms=dense_ms, dense_tflops=dense / (dense_ms * 1e9),
+                sparse_tflops=work / (sparse_ms * 1e9), at_dense_rate_ms=at_dense_rate,
+                ideal_speedup=dense / work, observed_speedup=dense_ms / sparse_ms,
+                realization=at_dense_rate / sparse_ms)
+
+
+def weighted_page_lut_throughput(rows):
+    """Roll up one backend/configuration using each shape's own dense reference."""
+    calls = sum(r['prefix_calls'] for r in rows)
+    if not calls:
+        raise ValueError('The rollup requires measured deployment calls')
+    dense_ms = sum(r['prefix_calls'] * r['at_dense_rate']['dense_ms'] for r in rows)
+    predicted_ms = sum(r['prefix_calls'] * r['at_dense_rate']['at_dense_rate_ms'] for r in rows)
+    sparse_ms = sum(r['prefix_calls'] * r['candidate_ms'] for r in rows)
+    flops = sum(r['prefix_calls'] * r['at_dense_rate']['main_flops'] for r in rows)
+    return dict(calls=calls, dense_ms=dense_ms, at_dense_rate_ms=predicted_ms, sparse_ms=sparse_ms,
+                sparse_tflops=flops / (sparse_ms * 1e9), ideal_speedup=dense_ms / predicted_ms,
+                observed_speedup=dense_ms / sparse_ms, realization=predicted_ms / sparse_ms)
+
 def sparse_main(p):
     return dict(exact=attention(int(p*.1)),
                 representative_qk=2*H*Q*p*R*D,

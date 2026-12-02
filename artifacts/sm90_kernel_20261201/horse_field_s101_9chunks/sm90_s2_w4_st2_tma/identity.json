@@ -1,0 +1,27 @@
+{
+  "case": "horse_field",
+  "seed": 101,
+  "chunks": 9,
+  "embedding": "d512e2dc6b0dd083509414f8b41430f8dac6abfbd43c0194186607585ae6ee44",
+  "git": "8fb73676ac2a0a3bb3d9ccee9e36f6dacd605d9c",
+  "torch": "2.6.0+cu124",
+  "triton": "3.2.0",
+  "hw": "NVIDIA H200 NVL",
+  "weights": {
+    "summary_sha": "c1cba52d857c2bcce994e5566e7503a5dfdad652a8d5683a07a6b126d46fb96b",
+    "reader_sha": "656a9db173f2c16b24c4e337c552df2f88d93256624c312f6b7818be92f6fb87",
+    "phi_sha": "c4a982dfcb04a7819bc39c6426a47be7f21918bdb7e8873a1164a67c0e66dc09",
+    "B16_sha": "9e013f23efdf50a174be1e9a0a863c2b070bb70ef6c37884f2cd86737aefb8b0",
+    "base_sha": "f3b651d318a61ca2d750cfffb75ff48d1de263dc0cb79d2370d3a59637ae2d83"
+  },
+  "policy_sha": "48fec9bb8089767be8a1b4802572a52c2519a6f0fe162a4aa24ded4d89d6cc19",
+  "policy_index": 10,
+  "reader_scope": "0c368556a85bcceaaf1911d5c93053044cea8f6fd7bf6826fb000ac1fd59503e",
+  "clean": "dense",
+  "backend": "sm90",
+  "kernel": "3fc418ee04e35809021147d3421e417492427e781c4c42746576fcf93ef02148",
+  "splits": 2,
+  "warps": 4,
+  "stages": 2,
+  "tma": true
+}

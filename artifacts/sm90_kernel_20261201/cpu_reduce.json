@@ -1,0 +1,21 @@
+{
+  "scope": "Triton CPU interpreter, no device timing",
+  "real_basis_layer": 14,
+  "rows": [
+    {
+      "splits": 1,
+      "nmse": 1.279435400647344e-05,
+      "max_abs": 0.020942211151123047
+    },
+    {
+      "splits": 2,
+      "nmse": 1.3055810086370911e-05,
+      "max_abs": 0.021945476531982422
+    },
+    {
+      "splits": 4,
+      "nmse": 1.3089238564134575e-05,
+      "max_abs": 0.021164417266845703
+    }
+  ]
+}

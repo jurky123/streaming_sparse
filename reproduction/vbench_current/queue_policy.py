@@ -39,19 +39,33 @@ def attach(rt,engine,index):
         ids,mask,risk,stats=replay(e,q,own)
         key=(mask.size(-1),bg.n,e['full_pset'])
         if key not in seen:
-            assert mask[...,:24].all() and (mask[...,-72:].sum(-1)==(bg.current_slots[:,None]+(24 if mask.size(-1)==72 else 0))).all()
+            current_count = mask[..., -72:].sum(-1)
+            expected = bg.current_slots[:, None] + (24 if mask.size(-1) == 72 else 0)
+            valid = mask[..., :24].all(-1) & (current_count == expected)
+            if not valid.all():
+                head, tile = (~valid).nonzero()[0].tolist()
+                bad = risk[head, tile]
+                raise AssertionError(dict(chunk=engine.current['chunk'], layer=engine.current['layer'],
+                    step=engine.current['step'], pages=mask.size(-1), head=head, tile=tile,
+                    full_pset=e['full_pset'], first=int(mask[head,tile,:24].sum()),
+                    selected_current=int(current_count[head,tile]), expected_current=int(expected[head,0]),
+                    selected_total=int(mask[head,tile].sum()), expected_total=24+bg.n,
+                    own=int(own[head,tile]), selected_current_ids=mask[head,tile,-72:].nonzero().flatten().tolist(),
+                    nonfinite_risk=int((~bad.isfinite()).sum()), risk_min=float(bad.min()), risk_max=float(bad.max()),
+                    nonfinite_inputs={k:int((~v.isfinite()).sum()) for k,v in
+                        [('q',q[head,tile]),('keys',e['s'].keys[head]),('stats',e['s'].stats[head]),('theta',e['theta'][head])]}))
             assert (ids[...,0]==own).all() and mask.gather(-1,ids.long()).all() and (ids.sort().values.diff()>0).all()
             assert ids.shape[-1]==24+bg.n
             seen.add(key)
         return ids,mask,risk,stats
     bg.replay=audit
-    def generate(emb,seed,chunks):
+    def generate(emb,seed,chunks,*,chunk_fn=generate_chunk):
         zs=[]
         for c in range(chunks):
             if c>=6:
                 if c==6: canonical=torch.cat([x['k'][:,:1536] for x in engine.cache],0)
                 set_phase(rt,canonical,3*c-15)
-            zs.append(generate_chunk(engine,emb,seed,c))
+            zs.append(chunk_fn(engine,emb,seed,c))
         return torch.cat(zs,1)
     return generate
 

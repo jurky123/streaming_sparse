@@ -1,0 +1,46 @@
+{
+  "device": "NVIDIA H200 NVL",
+  "calibration": {
+    "bf16_tensor": {
+      "ms": 0.24251317977905273,
+      "tflops": 566.7277695885105
+    },
+    "fp32_strict": {
+      "ms": 2.94905424118042,
+      "tflops": 46.604416952665886
+    },
+    "tf32_tensor": {
+      "ms": 0.4439183175563812,
+      "tflops": 309.6041502151894
+    }
+  },
+  "copy_bandwidth_GBps": 4017.5642465392616,
+  "timings_ms": {
+    "dense_sdpa": 2.793361186981201,
+    "exact_selected": 0.27228403091430664,
+    "conditional_tail": 0.6805328130722046,
+    "tail_merge": 0.020406851544976234,
+    "native_exact_plus_tail": 0.9817379117012024,
+    "route_complete_graph": 1.9083791971206665,
+    "route_qk_only": 0.18097928166389465,
+    "current_pool_cheap": 0.4643191695213318,
+    "current_pool_full": 0.6124400496482849,
+    "current_covariance": 0.1178470253944397
+  },
+  "flops": {
+    "dense": 742895124480,
+    "exact": 74289512448,
+    "tail_qk": 23215472640,
+    "tail_v": 1450967040,
+    "route_qk": 5803868160
+  },
+  "ideal_attention_plus_tail_ratio": 0.133203125,
+  "calibrated_optimistic_floors_ms": {
+    "dense_ms": 1.3108500489033756,
+    "exact_selected_ms": 0.13108500489033756,
+    "route_qk_ms": 0.12453472309061908,
+    "tail_ideal_math_ms": 0.07967089479535616,
+    "tail_split_and_padding_approx_ms": 0.1687148360372248
+  },
+  "scope": "Synthetic steady-state actual shapes; CUDA graph removes Python launch gaps. Only matrix FLOPs counted; normalization, topk, residual features, memory, alignment and kernel occupancy not free. Not an end-to-end speedup prediction. TF32 split/padding count approximate, no hardware-counter proof of limit attainment."
+}

@@ -1,0 +1,36 @@
+{
+  "scope": "CPU asset I/O and canonical teacher construction only",
+  "source_sha256": "a0413986d9734e02c09504e1520f5697ba6df731bb2f0f35577485e9cc8f56a3",
+  "unmodified_source_tensors": 825,
+  "bitwise_equal_bf16_state_tensors": 825,
+  "blocked_wrong_digest": true,
+  "equal_native_timesteps": true,
+  "device": "cpu",
+  "extra_checkpoint_bytes_on_disk": 0,
+  "sparse_loader_cpu_check": {
+    "deployment": {
+      "equal_model_reader_phi_basis_and_provenance": true,
+      "intermediate_deserializations": [
+        1,
+        0
+      ],
+      "inputs": "original deployment checkpoints"
+    },
+    "broadcast_fallback": {
+      "equal_model_reader_phi_basis_and_provenance": true,
+      "intermediate_deserializations": [
+        1,
+        1
+      ],
+      "inputs": "CPU fallback test fixture from layer 15 of original pretraining weights"
+    }
+  },
+  "host_construction_overlap": {
+    "raw_fp32_equal": 825,
+    "canonical_bf16_equal": 825,
+    "source_digest": "a0413986d9734e02c09504e1520f5697ba6df731bb2f0f35577485e9cc8f56a3",
+    "same_native_timesteps": true,
+    "cuda_initialized": false,
+    "host_setup_seconds": 9.144432660192251
+  }
+}

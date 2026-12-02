@@ -1,0 +1,229 @@
+{
+  "scope": "CPU Triton interpreter. Ordinary loads, real capture, trained pooled summaries, raw page order and fixed diagnostic page IDs. BF16 dot operands decoded for numpy.matmul. Device rounding, production routing, TMA and GPU timing are outside this check.",
+  "captured": [
+    "artifacts/cache_research_20261029/capture_fullhead/qkv/c20_l14_history.pt",
+    "artifacts/cache_research_20261029/capture_fullhead/qkv/c20_l14_s2.pt"
+  ],
+  "checkpoint": "c1cba52d857c2bcce994e5566e7503a5dfdad652a8d5683a07a6b126d46fb96b",
+  "kernel": "3fc418ee04e35809021147d3421e417492427e781c4c42746576fcf93ef02148",
+  "rows": [
+    {
+      "head": 0,
+      "tile": 0,
+      "selected": 44,
+      "splits": 1,
+      "nmse": 1.1767694559239317e-05,
+      "max_abs": 0.012080907821655273
+    },
+    {
+      "head": 0,
+      "tile": 0,
+      "selected": 44,
+      "splits": 2,
+      "nmse": 1.1789144991780631e-05,
+      "max_abs": 0.012080907821655273
+    },
+    {
+      "head": 0,
+      "tile": 0,
+      "selected": 44,
+      "splits": 4,
+      "nmse": 1.1789057680289261e-05,
+      "max_abs": 0.012080907821655273
+    },
+    {
+      "head": 0,
+      "tile": 0,
+      "selected": 64,
+      "splits": 1,
+      "nmse": 1.1753499165934045e-05,
+      "max_abs": 0.015008926391601562
+    },
+    {
+      "head": 0,
+      "tile": 0,
+      "selected": 64,
+      "splits": 2,
+      "nmse": 1.1775210623454768e-05,
+      "max_abs": 0.015008926391601562
+    },
+    {
+      "head": 0,
+      "tile": 0,
+      "selected": 64,
+      "splits": 4,
+      "nmse": 1.1775194252550136e-05,
+      "max_abs": 0.015008926391601562
+    },
+    {
+      "head": 0,
+      "tile": 0,
+      "selected": 105,
+      "splits": 1,
+      "nmse": 1.1550796443771105e-05,
+      "max_abs": 0.010071277618408203
+    },
+    {
+      "head": 0,
+      "tile": 0,
+      "selected": 105,
+      "splits": 2,
+      "nmse": 1.1548756447155029e-05,
+      "max_abs": 0.010071277618408203
+    },
+    {
+      "head": 0,
+      "tile": 0,
+      "selected": 105,
+      "splits": 4,
+      "nmse": 1.1548857401066925e-05,
+      "max_abs": 0.010071277618408203
+    },
+    {
+      "head": 5,
+      "tile": 35,
+      "selected": 44,
+      "splits": 1,
+      "nmse": 1.2298061847104691e-05,
+      "max_abs": 0.009610772132873535
+    },
+    {
+      "head": 5,
+      "tile": 35,
+      "selected": 44,
+      "splits": 2,
+      "nmse": 1.2286063792998902e-05,
+      "max_abs": 0.009610772132873535
+    },
+    {
+      "head": 5,
+      "tile": 35,
+      "selected": 44,
+      "splits": 4,
+      "nmse": 1.2286077435419429e-05,
+      "max_abs": 0.009610772132873535
+    },
+    {
+      "head": 5,
+      "tile": 35,
+      "selected": 64,
+      "splits": 1,
+      "nmse": 1.1934912436117884e-05,
+      "max_abs": 0.008999109268188477
+    },
+    {
+      "head": 5,
+      "tile": 35,
+      "selected": 64,
+      "splits": 2,
+      "nmse": 1.1931995686609298e-05,
+      "max_abs": 0.008999109268188477
+    },
+    {
+      "head": 5,
+      "tile": 35,
+      "selected": 64,
+      "splits": 4,
+      "nmse": 1.1931844710488804e-05,
+      "max_abs": 0.008999109268188477
+    },
+    {
+      "head": 5,
+      "tile": 35,
+      "selected": 105,
+      "splits": 1,
+      "nmse": 1.190129387396155e-05,
+      "max_abs": 0.008915185928344727
+    },
+    {
+      "head": 5,
+      "tile": 35,
+      "selected": 105,
+      "splits": 2,
+      "nmse": 1.1888369954249356e-05,
+      "max_abs": 0.008915185928344727
+    },
+    {
+      "head": 5,
+      "tile": 35,
+      "selected": 105,
+      "splits": 4,
+      "nmse": 1.1888369954249356e-05,
+      "max_abs": 0.008915185928344727
+    },
+    {
+      "head": 11,
+      "tile": 71,
+      "selected": 44,
+      "splits": 1,
+      "nmse": 1.1006342901964672e-05,
+      "max_abs": 0.0150604248046875
+    },
+    {
+      "head": 11,
+      "tile": 71,
+      "selected": 44,
+      "splits": 2,
+      "nmse": 1.100079134630505e-05,
+      "max_abs": 0.0150604248046875
+    },
+    {
+      "head": 11,
+      "tile": 71,
+      "selected": 44,
+      "splits": 4,
+      "nmse": 1.1000754057022277e-05,
+      "max_abs": 0.0150604248046875
+    },
+    {
+      "head": 11,
+      "tile": 71,
+      "selected": 64,
+      "splits": 1,
+      "nmse": 1.1282870218565222e-05,
+      "max_abs": 0.014806032180786133
+    },
+    {
+      "head": 11,
+      "tile": 71,
+      "selected": 64,
+      "splits": 2,
+      "nmse": 1.1282870218565222e-05,
+      "max_abs": 0.014806032180786133
+    },
+    {
+      "head": 11,
+      "tile": 71,
+      "selected": 64,
+      "splits": 4,
+      "nmse": 1.1282839295745362e-05,
+      "max_abs": 0.014806032180786133
+    },
+    {
+      "head": 11,
+      "tile": 71,
+      "selected": 105,
+      "splits": 1,
+      "nmse": 1.09661386886728e-05,
+      "max_abs": 0.015790700912475586
+    },
+    {
+      "head": 11,
+      "tile": 71,
+      "selected": 105,
+      "splits": 2,
+      "nmse": 1.096615415008273e-05,
+      "max_abs": 0.015790700912475586
+    },
+    {
+      "head": 11,
+      "tile": 71,
+      "selected": 105,
+      "splits": 4,
+      "nmse": 1.0965304682031274e-05,
+      "max_abs": 0.015790700912475586
+    }
+  ],
+  "nmse_limit": 2e-05,
+  "passed": true
+}

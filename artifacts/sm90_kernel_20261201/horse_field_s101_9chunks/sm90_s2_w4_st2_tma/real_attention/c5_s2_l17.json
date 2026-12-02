@@ -1,0 +1,42 @@
+{
+  "chunk": 5,
+  "step": 2,
+  "layer": 17,
+  "head": 5,
+  "tile": 43,
+  "pages": 432,
+  "selected": 64,
+  "gpu": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+  "baseline_ms": 0.9407548606395721,
+  "candidate_ms": 0.8842636942863464,
+  "dense_bracket_ms": [
+    2.9429268836975098,
+    2.9436898231506348
+  ],
+  "exclusive_samples": 3,
+  "at_dense_rate": {
+    "exact_flops": 173946175488,
+    "summary_flops": 41278242816,
+    "main_flops": 215224418304,
+    "dense_flops": 782757789696,
+    "dense_ms": 2.9433083534240723,
+    "dense_tflops": 265.94488096545695,
+    "sparse_tflops": 243.39393293501544,
+    "at_dense_rate_ms": 0.8092820494332247,
+    "ideal_speedup": 3.636937647987372,
+    "observed_speedup": 3.3285414435108045,
+    "realization": 0.9152044290208744
+  },
+  "vs_legacy": {
+    "max_abs": 0.015625,
+    "nmse": 1.4899930178557952e-09
+  },
+  "vs_math": {
+    "max_abs": 0.0037709474563598633,
+    "nmse": 2.831757456078776e-06
+  },
+  "legacy_vs_math": {
+    "max_abs": 0.0037709474563598633,
+    "nmse": 2.831757456078776e-06
+  }
+}

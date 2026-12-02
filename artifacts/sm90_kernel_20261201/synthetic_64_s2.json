@@ -1,0 +1,516 @@
+{
+  "device": "NVIDIA H200 NVL",
+  "torch": "2.6.0+cu124",
+  "triton": "3.2.0",
+  "source_sha256": "420b9b7f66b03be6d406ea2caceb73a3a861dd9e90e94778cc02546eb0ed4ab0",
+  "device_identity": {
+    "container_pid": 2837291,
+    "host_pid": 2837291,
+    "before": [],
+    "after": [
+      {
+        "pid": 2837291,
+        "type": "C"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "pages": 216,
+      "count": 33,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "registers": 255,
+      "spills": 2,
+      "shared_bytes": 82432,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.5191473364830017,
+      "candidate_ms": 0.522669792175293,
+      "speedup": 0.9932606480324199,
+      "vs_legacy": {
+        "max_abs": 0.000244140625,
+        "nmse": 8.31948909763014e-09
+      },
+      "vs_math": {
+        "max_abs": 9.727850556373596e-05,
+        "nmse": 2.9366226499405457e-06
+      },
+      "workspace_bytes": 78299136
+    },
+    {
+      "pages": 288,
+      "count": 50,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "registers": 255,
+      "spills": 2,
+      "shared_bytes": 82432,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.7167453765869141,
+      "candidate_ms": 0.715883195400238,
+      "speedup": 1.0012043601417324,
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 8.010660579316209e-09
+      },
+      "vs_math": {
+        "max_abs": 6.010010838508606e-05,
+        "nmse": 2.7603268790699076e-06
+      },
+      "workspace_bytes": 78299136
+    },
+    {
+      "pages": 360,
+      "count": 57,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "registers": 255,
+      "spills": 2,
+      "shared_bytes": 82432,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.8520738184452057,
+      "candidate_ms": 0.8480671048164368,
+      "speedup": 1.0047245242811724,
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 8.372595949879269e-09
+      },
+      "vs_math": {
+        "max_abs": 6.020441651344299e-05,
+        "nmse": 2.488666041244869e-06
+      },
+      "workspace_bytes": 78299136
+    },
+    {
+      "pages": 432,
+      "count": 44,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "registers": 255,
+      "spills": 2,
+      "shared_bytes": 82432,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.8025749027729034,
+      "candidate_ms": 0.7815251350402832,
+      "speedup": 1.0269342171976787,
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 8.186280986421934e-09
+      },
+      "vs_math": {
+        "max_abs": 5.3727999329566956e-05,
+        "nmse": 2.6942188924294896e-06
+      },
+      "workspace_bytes": 78299136
+    },
+    {
+      "pages": 432,
+      "count": 64,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "registers": 255,
+      "spills": 2,
+      "shared_bytes": 82432,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.985373318195343,
+      "candidate_ms": 0.9570926427841187,
+      "speedup": 1.0295485245074685,
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 8.204643187070815e-09
+      },
+      "vs_math": {
+        "max_abs": 5.9721991419792175e-05,
+        "nmse": 3.0428254831349477e-06
+      },
+      "workspace_bytes": 78299136
+    },
+    {
+      "pages": 432,
+      "count": 105,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "registers": 255,
+      "spills": 2,
+      "shared_bytes": 82432,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 1.316427767276764,
+      "candidate_ms": 1.3027584552764893,
+      "speedup": 1.0104925912742386,
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 7.836534976490839e-09
+      },
+      "vs_math": {
+        "max_abs": 5.1816925406455994e-05,
+        "nmse": 2.5879846816678764e-06
+      },
+      "workspace_bytes": 78299136
+    },
+    {
+      "pages": 73,
+      "count": 1,
+      "query_tokens": 128,
+      "scale": 16.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "registers": 255,
+      "spills": 2,
+      "shared_bytes": 82432,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.025379412807524204,
+      "candidate_ms": 0.01958541013300419,
+      "speedup": 1.295832593505729,
+      "vs_legacy": {
+        "max_abs": 0.00390625,
+        "nmse": 9.53597339981016e-11
+      },
+      "vs_math": {
+        "max_abs": 0.007619619369506836,
+        "nmse": 2.067689820250962e-06
+      },
+      "workspace_bytes": 2174976
+    },
+    {
+      "pages": 72,
+      "count": 72,
+      "query_tokens": 128,
+      "scale": 1.0,
+      "padded_summary": false,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "registers": 255,
+      "spills": 2,
+      "shared_bytes": 82432,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.1451672464609146,
+      "candidate_ms": 0.08531254529953003,
+      "speedup": 1.701593194192441,
+      "vs_legacy": {
+        "max_abs": 0.000244140625,
+        "nmse": 6.1778981930160626e-09
+      },
+      "vs_math": {
+        "max_abs": 0.00022061169147491455,
+        "nmse": 2.7045587103202706e-06
+      },
+      "workspace_bytes": 2174976
+    }
+  ],
+  "status": "complete_synthetic_only",
+  "gpu_watch": [
+    {
+      "time": 1796117395.3316283,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117402.6709607,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117413.546042,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117413.9271753,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117419.6664824,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117427.7192833,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117427.8386443,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117436.8368304,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117443.1871908,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117443.270938,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117449.2401514,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117455.5444627,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117455.9739988,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117460.5871582,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117466.6039908,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117467.9328713,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117471.166899,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117478.2798405,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117482.302373,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117483.8191957,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117491.4318428,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117494.6243496,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117496.277073,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117504.7990577,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117508.4111695,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117510.4726858,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796117520.0406826,
+      "contexts": [
+        {
+          "pid": 2837291,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    }
+  ]
+}

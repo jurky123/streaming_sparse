@@ -1,0 +1,122 @@
+{
+  "scope": "First revision, ordinary loads, two splits. Separate historical H200 dense runs. Attention only.",
+  "shape": {
+    "batch": 1,
+    "queries": 4608,
+    "heads": 12,
+    "head_dim": 128,
+    "window_pages": 432,
+    "page_tokens": 64
+  },
+  "flops": "FMA=2. Emitted main matrix work including two-term BF16 AV and physical padding. Softmax, indexing, rank projection and split merge are timed but omitted from FLOPs.",
+  "policy": "reproduction/vbench_current/policies.npz:10_window_step_layer_head, first seven sparse windows",
+  "all_policy_calls": 812,
+  "all_full_window_calls": 464,
+  "sparse_source": "artifacts/sm90_kernel_20261201/synthetic_64_s2.json",
+  "source_sha256": "420b9b7f66b03be6d406ea2caceb73a3a861dd9e90e94778cc02546eb0ed4ab0",
+  "primary": {
+    "source": "artifacts/gap_profile_20261031/dense.trace.json.gz",
+    "self_calls": 150,
+    "self_median_ms": 2.9494095,
+    "cross_median_ms": 0.06427250000000001,
+    "dense_tflops": 265.3947475574348,
+    "weighted_realization": 0.8562712420625718
+  },
+  "repeat": {
+    "source": "artifacts/gap_group_fused_20261101/profile/dense.trace.json.gz",
+    "self_calls": 150,
+    "self_median_ms": 2.942075,
+    "cross_median_ms": 0.0638885,
+    "dense_tflops": 266.05636827613165,
+    "weighted_realization": 0.8541418933149979
+  },
+  "event": {
+    "source": "artifacts/cache_research_20261029/microbenchmark_interleaved.json",
+    "self_calls": 24,
+    "self_median_ms": 3.010159969329834,
+    "note": "Real 12-head layer, rotated method order, synchronized wall and CUDA-event time; still shared GPU, not end-to-end speedup.",
+    "dense_tflops": 260.03860182562624,
+    "weighted_realization": 0.873908291047781
+  },
+  "rows": [
+    {
+      "pages": 432,
+      "count": 44,
+      "prefix_calls": 104,
+      "candidate_ms": 0.7815251350402832,
+      "legacy_ms": 0.8025749027729034,
+      "at_dense_rate": {
+        "exact_flops": 119587995648,
+        "summary_flops": 41278242816,
+        "main_flops": 160866238464,
+        "dense_flops": 782757789696,
+        "dense_ms": 2.9494095,
+        "dense_tflops": 265.3947475574348,
+        "sparse_tflops": 205.8362952788566,
+        "at_dense_rate_ms": 0.6061394957682291,
+        "ideal_speedup": 4.865892291446674,
+        "observed_speedup": 3.773915089561354,
+        "realization": 0.7755854144562939
+      },
+      "gemm_realization": 0.3632013575553394
+    },
+    {
+      "pages": 432,
+      "count": 64,
+      "prefix_calls": 96,
+      "candidate_ms": 0.9570926427841187,
+      "legacy_ms": 0.985373318195343,
+      "at_dense_rate": {
+        "exact_flops": 173946175488,
+        "summary_flops": 41278242816,
+        "main_flops": 215224418304,
+        "dense_flops": 782757789696,
+        "dense_ms": 2.9494095,
+        "dense_tflops": 265.3947475574348,
+        "sparse_tflops": 224.8731300221121,
+        "at_dense_rate_ms": 0.8109595999348959,
+        "ideal_speedup": 3.636937647987372,
+        "observed_speedup": 3.0816342829889116,
+        "realization": 0.8473156763339738
+      },
+      "gemm_realization": 0.39679214975717164
+    },
+    {
+      "pages": 432,
+      "count": 105,
+      "prefix_calls": 64,
+      "candidate_ms": 1.3027584552764893,
+      "legacy_ms": 1.316427767276764,
+      "at_dense_rate": {
+        "exact_flops": 285380444160,
+        "summary_flops": 41278242816,
+        "main_flops": 326658686976,
+        "dense_flops": 782757789696,
+        "dense_ms": 2.9494095,
+        "dense_tflops": 265.3947475574348,
+        "sparse_tflops": 250.74386249649942,
+        "at_dense_rate_ms": 1.2308408134765625,
+        "ideal_speedup": 2.3962558502340094,
+        "observed_speedup": 2.263972640556791,
+        "realization": 0.9447958740865255
+      },
+      "gemm_realization": 0.4424414612302472
+    }
+  ],
+  "weighted": {
+    "calls": 264,
+    "dense_ms": 778.644108,
+    "at_dense_rate_ms": 219.6644412161458,
+    "sparse_ms": 256.53604888916016,
+    "sparse_tflops": 227.24989012788743,
+    "ideal_speedup": 3.5446980116086624,
+    "observed_speedup": 3.035222969136878,
+    "realization": 0.8562712420625718
+  },
+  "legacy_over_sm90": 1.0225268794647433,
+  "gemm": {
+    "source": "artifacts/four_gaps_20261031/cost.json",
+    "bf16_tflops": 566.7277695885105,
+    "weighted_realization": 0.4009859800815636
+  }
+}

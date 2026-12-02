@@ -1,0 +1,15 @@
+{
+  "scope": "CPU simulation with five workers and five fake cards",
+  "observed_peak": 4,
+  "completed": 5,
+  "yielded_to_peer": true,
+  "slot_fairness": {
+    "scope": "CPU simulation with 6 workers and 6 simulated H200s",
+    "idle_waiters": 6,
+    "slots_held_before_any_GPU_is_free": 0,
+    "rejected_changed_second_idle_check": true,
+    "observed_peak": 4,
+    "completed": 6,
+    "yielded_to_peer": true
+  }
+}

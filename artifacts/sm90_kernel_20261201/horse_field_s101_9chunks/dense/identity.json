@@ -1,0 +1,11 @@
+{
+  "case": "horse_field",
+  "seed": 101,
+  "chunks": 9,
+  "embedding": "d512e2dc6b0dd083509414f8b41430f8dac6abfbd43c0194186607585ae6ee44",
+  "git": "8fb73676ac2a0a3bb3d9ccee9e36f6dacd605d9c",
+  "torch": "2.6.0+cu124",
+  "triton": "3.2.0",
+  "hw": "NVIDIA H200 NVL",
+  "backend": "dense"
+}

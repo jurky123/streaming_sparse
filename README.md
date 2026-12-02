@@ -2,6 +2,12 @@
 
 本项目在 Self-Forcing 1.3B 的流式视频生成中使用页级稀疏注意力。每个查询块选择一部分 KV 页，读取原始 K/V 做精算；其余页通过学习得到的摘要参与注意力。当前 VBench 队列的 **intersection** 使用**原始稀疏模块权重、首帧锚点重定位和 10% 非锚点条件预算**。复现这条路径应从队列 worker 进入：它先创建 intersection 运行时，再调用 `queue_policy.attach(rt, engine, 10)` 安装预算表和重定位逻辑。[生成入口](reproduction/vbench_current/worker.py) · [条件策略](reproduction/vbench_current/queue_policy.py) · [新机器运行说明](reproduction/vbench_current/README.zh.md)
 
+## H200 内核与验收结果
+
+intersection 在 H200 上可选用 SM90 普通加载或 TMA 加载，两者共用原有路由、摘要和训练权重。按 24 种配额的 812 次调用加权，TMA attention 相对同卡 Dense 加速 **3.152×**，达到按 Dense 实测吞吐折算的理论加速的 **90.8%**。在 `horse_field`（seed 101，105 帧）中，TMA 相对 Dense 的纯生成加速为 **1.234×**，计入 VAE 为 **1.144×**。两种新内核生成的完整 latent 逐位一致。[内核源码](local_experiments/video_runtime_v1/sm90_attention.py) · [验收报告与逐帧指标](artifacts/sm90_kernel_20261201/REPORT.zh.md) · [Dense、旧稀疏实现与 TMA 的并排视频](artifacts/sm90_kernel_20261201/horse_field_s101_9chunks/sm90_s2_w4_st2_tma/early_comparison.mp4)
+
+在项目 Python 环境下运行 `python artifacts/sm90_kernel_20261201/audit_acceptance.py` 可用 CPU 复核已发布的计时、质量指标和分块 latent。在新环境重新采集 GPU 数据时，先运行 `python reproduction/restore_weights.py` 恢复 `horse_field` 的文本嵌入，再给 `validate_sm90 --output` 指定新的结果目录，给 `bench_sm90 --output` 指定新的 JSON 文件。报告中的早期 CPU 解释器实验另需采集第 20 个 chunk、第 14 层的 Q/K/V。[采集配置](local_experiments/cache_research_capture_fullhead.json)
+
 ## 五档方法实际执行什么
 
 下表使用代码中的层、头和去噪步编号，均从 0 开始。Full_Pset 指路由选页后的换页纠偏。表中的纠偏范围只决定哪些位置允许换页；其余稀疏层头仍执行选页、精算与摘要补偿。

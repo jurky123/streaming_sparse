@@ -1,0 +1,6 @@
+{"time": 1796175725.4649014, "action": "queued"}
+{"time": 1796175725.4649959, "action": "waiting"}
+{"time": 1796175741.6248038, "action": "started", "gpu": "4", "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4", "child": 1001279}
+{"time": 1796175762.6932428, "action": "yielded", "gpu": "4", "peers": [1001540], "samples": 17}
+{"time": 1796175807.8761053, "action": "started", "gpu": "1", "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b", "child": 1002739}
+{"time": 1796176036.059961, "action": "finished", "gpu": "1", "samples": 200, "exit": 0}

@@ -1,0 +1,38 @@
+{
+  "order": [
+    "legacy",
+    "sm90"
+  ],
+  "gpu": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+  "exclusive_samples": 7,
+  "measurements": {
+    "legacy": {
+      "generation_s": 3.2539903484284878,
+      "generation_vae_s": 5.504247929900885,
+      "decode_s": 2.250257581472397,
+      "peak_allocated_bytes": 16919485440,
+      "latent_sha256": "33605b8f3072f5860c68bb41b849969bf21bce20d060472daf5bd30fca283625",
+      "bitwise_repeat": true,
+      "repeat_error": {
+        "max_abs": 0.0,
+        "nmse": 0.0
+      }
+    },
+    "sm90": {
+      "generation_s": 3.189129028469324,
+      "generation_vae_s": 5.388584867119789,
+      "decode_s": 2.199455838650465,
+      "peak_allocated_bytes": 16920534016,
+      "latent_sha256": "a338b761a5db5cd5c2731e83e6c3e3e5bb9c3d16267389d3310ab363f1597b16",
+      "bitwise_repeat": true,
+      "repeat_error": {
+        "max_abs": 0.0,
+        "nmse": 0.0
+      }
+    }
+  },
+  "speedup": {
+    "generation_s": 1.02033825517254,
+    "generation_vae_s": 1.021464459711278
+  }
+}

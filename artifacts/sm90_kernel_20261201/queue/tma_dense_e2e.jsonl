@@ -1,0 +1,4 @@
+{"time": 1796175876.2927763, "action": "queued"}
+{"time": 1796175876.2929366, "action": "waiting"}
+{"time": 1796176037.600614, "action": "started", "gpu": "1", "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b", "child": 1007829}
+{"time": 1796176305.021818, "action": "finished", "gpu": "1", "samples": 238, "exit": 0}

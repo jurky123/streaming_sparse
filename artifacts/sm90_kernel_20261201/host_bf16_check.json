@@ -1,0 +1,18 @@
+{
+  "source_sha256": "a0413986d9734e02c09504e1520f5697ba6df731bb2f0f35577485e9cc8f56a3",
+  "matched_tensors": 825,
+  "all_finite": true,
+  "source_bytes": 5675987200,
+  "host_staged_bytes": 2837993600,
+  "conversion": {
+    "torch.float32 to torch.bfloat16": 825
+  },
+  "native_steps": [
+    1000.0,
+    937.5,
+    833.3333129882812,
+    625.0
+  ],
+  "host_setup_s": 10.307020597159863,
+  "cuda_initialized": false
+}

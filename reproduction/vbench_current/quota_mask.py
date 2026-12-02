@@ -7,8 +7,14 @@ import triton.language as tl
 @triton.jit
 def _keep(scores, slots, valid):
     index = tl.arange(0, scores.shape[0])
-    ranked = tl.sort(tl.where(valid, scores, -float('inf')), descending=True)
-    threshold = tl.sum(tl.where(index == slots - 1, ranked, 0.), 0)
+    # Triton 3.2's float sort multiplies lanes by zero during swaps. Both
+    # padding (-inf) and the mandatory query page (+inf) can then become NaN.
+    # This reversible transform sorts IEEE floats in signed integer order.
+    bits = tl.where(valid, scores, -float('inf')).to(tl.int32, bitcast=True)
+    keys = bits ^ ((bits >> 31) & 0x7fffffff)
+    ranked = tl.sort(keys, descending=True)
+    key = tl.sum(tl.where(index == slots - 1, ranked, 0), 0)
+    threshold = (key ^ ((key >> 31) & 0x7fffffff)).to(tl.float32, bitcast=True)
     above = valid & (scores > threshold)
     ties = valid & (scores == threshold)
     remaining = slots - tl.sum(above.to(tl.int32), 0)

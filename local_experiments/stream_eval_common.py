@@ -28,13 +28,22 @@ def decode(vae,z,limit=480):
     assert count==limit
     return frames
 
+class GPUNotExclusive(RuntimeError):
+    """Another context or a changing device inventory invalidated a reservation."""
+
 def identify_gpu_process():
     """Map container process to NVIDIA host PID using exclusive context creation."""
+    begin=time.monotonic()
     before=[r for ps in inventory(os.environ['CUDA_VISIBLE_DEVICES']).values() for r in ps]
-    if before:raise RuntimeError(f'GPU must be idle before worker CUDA initialization: {before}')
+    checked=time.monotonic()
+    if before:raise GPUNotExclusive(f'GPU must be idle before worker CUDA initialization: {before}')
     probe=torch.empty(1,device='cuda');torch.cuda.synchronize()
+    initialized=time.monotonic()
     after=[r for ps in inventory(os.environ['CUDA_VISIBLE_DEVICES']).values() for r in ps]
-    if len(after)!=1:raise RuntimeError(f'Cannot identify unique newly created CUDA context: {after}')
+    if len(after)!=1:raise GPUNotExclusive(f'Cannot identify unique newly created CUDA context: {after}')
+    if os.environ.get('STREAM_H200_NVML') == '1':
+        print(f'GPU inventory / CUDA context / identity check (s): {checked-begin:.2f} / '
+              f'{initialized-checked:.2f} / {time.monotonic()-initialized:.2f}', flush=True)
     os.environ['STREAM_HOST_PID']=str(after[0]['pid'])
     return dict(container_pid=os.getpid(),host_pid=after[0]['pid'],before=before,after=after)
 

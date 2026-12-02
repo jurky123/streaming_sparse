@@ -24,6 +24,13 @@ def risk(probes,z,summary,theta):
 @torch.no_grad()
 def attention(q,k,v,s,basis,ids,workspace,*,bf16_av=True):
     """Original page-LUT exact and mean/detail tail, directly on resident KV."""
+    if getattr(workspace, 'attention_backend', 'legacy') == 'sm90':
+        if not bf16_av:
+            raise ValueError('SM90 backend retains two-term BF16 AV')
+        from .sm90_attention import attention as hopper_attention
+        return hopper_attention(q,k,v,s,basis,ids,workspace,
+            splits=workspace.sm90_splits,exact_block=workspace.sm90_exact_block,
+            warps=workspace.sm90_warps,stages=workspace.sm90_stages,tma=workspace.sm90_tma)
     _,n,h,d=q.shape;p=k.shape[1]//64;count=ids.shape[-1]
     major=k.stride(1)==d and k.stride(2)>=k.shape[1]*d
     assert q.is_contiguous() and ((k.is_contiguous() and v.is_contiguous()) or (major and k.stride()==v.stride()))

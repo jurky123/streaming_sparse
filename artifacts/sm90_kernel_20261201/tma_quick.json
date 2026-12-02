@@ -1,0 +1,290 @@
+{
+  "device": "NVIDIA H200 NVL",
+  "torch": "2.6.0+cu124",
+  "triton": "3.2.0",
+  "source_sha256": "3fc418ee04e35809021147d3421e417492427e781c4c42746576fcf93ef02148",
+  "identity": {
+    "suite": "b08de726153f882224091334fceb9c9a48edd8930045d0978fea87e29f75963d",
+    "quick": true,
+    "splits": [
+      1,
+      2,
+      4
+    ],
+    "exact_block": 64,
+    "tma": true,
+    "warps": 4,
+    "stages": 2
+  },
+  "device_identity": {
+    "container_pid": 426209,
+    "host_pid": 426209,
+    "before": [],
+    "after": [
+      {
+        "pid": 426209,
+        "type": "C"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "pages": 432,
+      "count": 64,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 1,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 96,
+      "current_quota": [
+        15,
+        5,
+        15,
+        25,
+        10,
+        10,
+        30,
+        20,
+        30,
+        30,
+        5,
+        10
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.9638745486736298,
+      "candidate_ms": 0.9449776411056519,
+      "speedup": 1.0199972007230436,
+      "dense_bracket_ms": [
+        2.9735679626464844,
+        2.973360300064087
+      ],
+      "at_dense_rate": {
+        "exact_flops": 173946175488,
+        "summary_flops": 41278242816,
+        "main_flops": 215224418304,
+        "dense_flops": 782757789696,
+        "dense_ms": 2.9734641313552856,
+        "dense_tflops": 263.24776594470774,
+        "sparse_tflops": 227.7560959560705,
+        "at_dense_rate_ms": 0.8175735795197802,
+        "ideal_speedup": 3.636937647987372,
+        "observed_speedup": 3.1465973394632325,
+        "realization": 0.8651776972873081
+      },
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 5.898628696598962e-09
+      },
+      "vs_math": {
+        "max_abs": 6.027333438396454e-05,
+        "nmse": 2.904505436163163e-06
+      },
+      "workspace_bytes": 46227456
+    },
+    {
+      "pages": 432,
+      "count": 64,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 2,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 96,
+      "current_quota": [
+        15,
+        5,
+        15,
+        25,
+        10,
+        10,
+        30,
+        20,
+        30,
+        30,
+        5,
+        10
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.9650605320930481,
+      "candidate_ms": 0.9070965051651001,
+      "speedup": 1.0639006176276669,
+      "dense_bracket_ms": [
+        2.9721474647521973,
+        2.9727275371551514
+      ],
+      "at_dense_rate": {
+        "exact_flops": 173946175488,
+        "summary_flops": 41278242816,
+        "main_flops": 215224418304,
+        "dense_flops": 782757789696,
+        "dense_ms": 2.9724375009536743,
+        "dense_tflops": 263.3386873382067,
+        "sparse_tflops": 237.2673878451633,
+        "at_dense_rate_ms": 0.8172913007179482,
+        "ideal_speedup": 3.636937647987372,
+        "observed_speedup": 3.2768701941064835,
+        "realization": 0.9009970781104415
+      },
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 7.712677607685237e-09
+      },
+      "vs_math": {
+        "max_abs": 6.027333438396454e-05,
+        "nmse": 2.904505436163163e-06
+      },
+      "workspace_bytes": 78299136
+    },
+    {
+      "pages": 432,
+      "count": 64,
+      "query_tokens": 4608,
+      "scale": 1.0,
+      "padded_summary": true,
+      "splits": 4,
+      "warps": 4,
+      "exact_block": 64,
+      "stages": 2,
+      "tma": true,
+      "tma_load_instructions": 4,
+      "device_uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8",
+      "summary_capacity": 432,
+      "basis_dtype": "torch.float32",
+      "prefix_calls": 96,
+      "current_quota": [
+        15,
+        5,
+        15,
+        25,
+        10,
+        10,
+        30,
+        20,
+        30,
+        30,
+        5,
+        10
+      ],
+      "registers": 255,
+      "spills": 0,
+      "shared_bytes": 82560,
+      "wgmma_instructions": 32,
+      "speed_valid": true,
+      "baseline_ms": 0.9628815948963165,
+      "candidate_ms": 0.926092803478241,
+      "speedup": 1.0397247352316132,
+      "dense_bracket_ms": [
+        2.9509053230285645,
+        2.9445085525512695
+      ],
+      "at_dense_rate": {
+        "exact_flops": 173946175488,
+        "summary_flops": 41278242816,
+        "main_flops": 215224418304,
+        "dense_flops": 782757789696,
+        "dense_ms": 2.947706937789917,
+        "dense_tflops": 265.54803656393443,
+        "sparse_tflops": 232.4004867499835,
+        "at_dense_rate_ms": 0.8104914692230523,
+        "ideal_speedup": 3.636937647987372,
+        "observed_speedup": 3.1829498369049523,
+        "realization": 0.8751730562844129
+      },
+      "vs_legacy": {
+        "max_abs": 0.0001220703125,
+        "nmse": 9.403951395370314e-09
+      },
+      "vs_math": {
+        "max_abs": 6.027333438396454e-05,
+        "nmse": 2.904439270423609e-06
+      },
+      "workspace_bytes": 142442496
+    }
+  ],
+  "status": "complete_synthetic_only",
+  "gpu_watch": [
+    {
+      "time": 1796159422.7250078,
+      "contexts": [
+        {
+          "pid": 426209,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796159425.0537024,
+      "contexts": [
+        {
+          "pid": 426209,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796159427.2239082,
+      "contexts": [
+        {
+          "pid": 426209,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796159429.4387064,
+      "contexts": [
+        {
+          "pid": 426209,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796159429.6129289,
+      "contexts": [
+        {
+          "pid": 426209,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    },
+    {
+      "time": 1796159429.6446602,
+      "contexts": [
+        {
+          "pid": 426209,
+          "type": "C"
+        }
+      ],
+      "peers": []
+    }
+  ]
+}

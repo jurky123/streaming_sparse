@@ -11,12 +11,13 @@ ROOT=Path(__file__).resolve().parents[2]
 def load(seed=17,checkpoint=None,source_layer=15,source_head=0,reader_checkpoint=None,include_reader=True):
     base=ROOT/'artifacts/four_gaps_20261031/shared/epoch1.pt'
     pre=ROOT/'artifacts/review_v1_20261102/summary_expand/reef_fish/latest.pt'
-    model=Model(str(base));state=torch.load(pre,map_location='cuda',weights_only=False)['model']
+    model=Model(str(base))
     if checkpoint:
         path=Path(checkpoint);rec=torch.load(path,map_location='cuda',weights_only=False)
         if 'model' not in rec:raise ValueError('Expected native deployment checkpoint with model field')
         model.load_state_dict(rec['model']);placeholder=False
     else:
+        state=torch.load(pre,map_location='cuda',weights_only=False)['model']
         path=ROOT/f'artifacts/e24_joint_representatives_v1/training/C_s{seed}/selected.pt'
         saved=torch.load(path,map_location='cuda',weights_only=False)['layers'];prefix=f'l{source_layer}h{source_head}'
         for l in range(1,30):

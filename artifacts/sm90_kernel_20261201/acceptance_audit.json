@@ -1,0 +1,254 @@
+{
+  "native": {
+    "rows": 26,
+    "reused_rows": 25,
+    "policy_calls": 812,
+    "dense_over_sm90": 2.9998416039375977,
+    "legacy_over_sm90": 1.016608437291516,
+    "ideal_dense_speedup": 3.4719356096659175,
+    "realization": 0.8640257024312308,
+    "sparse_tflops": 228.3070326455444,
+    "gap_ms": 93.41446101771055,
+    "weighted_ms": {
+      "dense": 2060.893798172474,
+      "legacy": 698.4108830392361,
+      "sm90": 687.0008721351624,
+      "at_dense_rate": 593.5864111174518
+    }
+  },
+  "tma_screen": {
+    "rows": 3,
+    "splits": 2
+  },
+  "tma": {
+    "rows": 26,
+    "reused_rows": 25,
+    "policy_calls": 812,
+    "dense_over_sm90": 3.152205866453473,
+    "legacy_over_sm90": 1.0616107706038664,
+    "ideal_dense_speedup": 3.4725257710332635,
+    "realization": 0.9077559316472752,
+    "sparse_tflops": 239.6835243734158,
+    "gap_ms": 60.363837975411116,
+    "weighted_ms": {
+      "dense": 2062.7802696228027,
+      "legacy": 694.7102582752705,
+      "sm90": 654.3926244080067,
+      "at_dense_rate": 594.0287864325956
+    }
+  },
+  "quota_check": {
+    "head_quotas_exact": 207,
+    "kernel_shapes": 24,
+    "pages": [
+      216,
+      288,
+      360,
+      432
+    ],
+    "torch": "2.6.0+cu124",
+    "triton": "3.2.0",
+    "source_sha256": "38c7565a64e9d3bbf87af7c77c25ed67dafb04b3cd7d2ef0aa97fee427b37b36",
+    "reference": "stable descending FP32 sort per partition, mandatory query page",
+    "tested": "finite random scores, ties, signed zero and finite extremes",
+    "cuda_initialized": false
+  },
+  "queue": {
+    "max_concurrent_h200": 3,
+    "limit": 4,
+    "starts": 217,
+    "contention_releases": 204,
+    "starts_without_terminal_event_before_restart": 0
+  },
+  "quality": {
+    "legacy_vs_dense": {
+      "lpips": 0.2981139622628689,
+      "ssim": 0.5256447605788708,
+      "psnr": 14.270810086433809
+    },
+    "sm90_vs_dense": {
+      "lpips": 0.29833815870806574,
+      "ssim": 0.5249449133872985,
+      "psnr": 14.262084486903222
+    },
+    "sm90_vs_legacy": {
+      "lpips": 0.050529196922434495,
+      "ssim": 0.8531727448105813,
+      "psnr": 21.65758593907821
+    }
+  },
+  "legacy_pairs": [
+    {
+      "gpu": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4",
+      "paired_speedup": {
+        "generation_s": 0.9987227493698012,
+        "generation_vae_s": 0.999347248789241
+      },
+      "round_savings_ms": {
+        "generation_s": [
+          13.151179999113083,
+          -21.619658917188644
+        ],
+        "generation_vae_s": [
+          13.88966292142868,
+          -21.12097665667534
+        ],
+        "decode_s": [
+          0.7384829223155975,
+          0.49868226051330566
+        ]
+      },
+      "round_speedup": [
+        {
+          "generation_s": 1.0040658714706565,
+          "generation_vae_s": 1.00255013633177
+        },
+        {
+          "generation_s": 0.993379627268946,
+          "generation_vae_s": 0.9961443612467119
+        }
+      ],
+      "timed_matches_video_chunks": {
+        "legacy": true,
+        "sm90": true
+      },
+      "bitwise_repeat": true
+    }
+  ],
+  "dense_pairs": [
+    {
+      "gpu": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "paired_speedup": {
+        "generation_s": 1.2987458693146632,
+        "generation_vae_s": 1.1542799975416416
+      },
+      "round_savings_ms": {
+        "generation_s": [
+          1058.5927404463291,
+          924.8046353459358
+        ],
+        "generation_vae_s": [
+          946.6776810586452,
+          809.367761015892
+        ],
+        "decode_s": [
+          -111.91505938768387,
+          -115.43687433004379
+        ]
+      },
+      "round_speedup": [
+        {
+          "generation_s": 1.322829415641805,
+          "generation_vae_s": 1.1674664421450036
+        },
+        {
+          "generation_s": 1.2746623229875216,
+          "generation_vae_s": 1.1410935529382795
+        }
+      ],
+      "timed_matches_video_chunks": {
+        "dense": true,
+        "sm90": true
+      },
+      "bitwise_repeat": true
+    }
+  ],
+  "tma_quality": {
+    "legacy_vs_dense": {
+      "lpips": 0.2981139622628689,
+      "ssim": 0.5256447605788708,
+      "psnr": 14.270810086433809
+    },
+    "sm90_vs_dense": {
+      "lpips": 0.29833815870806574,
+      "ssim": 0.5249449133872985,
+      "psnr": 14.262084486903222
+    },
+    "sm90_vs_legacy": {
+      "lpips": 0.050529196922434495,
+      "ssim": 0.8531727448105813,
+      "psnr": 21.65758593907821
+    }
+  },
+  "tma_legacy_pairs": [
+    {
+      "gpu": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "paired_speedup": {
+        "generation_s": 1.0126071631648228,
+        "generation_vae_s": 1.0124922522578106
+      },
+      "round_savings_ms": {
+        "generation_s": [
+          64.86131995916367,
+          15.63940942287445
+        ],
+        "generation_vae_s": [
+          115.6630627810955,
+          19.015464931726456
+        ],
+        "decode_s": [
+          50.80174282193184,
+          3.376055508852005
+        ]
+      },
+      "round_speedup": [
+        {
+          "generation_s": 1.02033825517254,
+          "generation_vae_s": 1.021464459711278
+        },
+        {
+          "generation_s": 1.0048760711571056,
+          "generation_vae_s": 1.003520044804343
+        }
+      ],
+      "timed_matches_video_chunks": {
+        "legacy": true,
+        "sm90": true
+      },
+      "bitwise_repeat": true
+    }
+  ],
+  "tma_dense_pairs": [
+    {
+      "gpu": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b",
+      "paired_speedup": {
+        "generation_s": 1.2339171259441106,
+        "generation_vae_s": 1.1441606292502406
+      },
+      "round_savings_ms": {
+        "generation_s": [
+          974.7613035142422,
+          646.4505791664124
+        ],
+        "generation_vae_s": [
+          973.4778255224228,
+          675.19735917449
+        ],
+        "decode_s": [
+          -1.2834779918193817,
+          28.74678000807762
+        ]
+      },
+      "round_speedup": [
+        {
+          "generation_s": 1.291568541370357,
+          "generation_vae_s": 1.173811226091347
+        },
+        {
+          "generation_s": 1.1762657105178642,
+          "generation_vae_s": 1.1145100324091344
+        }
+      ],
+      "timed_matches_video_chunks": {
+        "dense": true,
+        "sm90": true
+      },
+      "bitwise_repeat": true
+    }
+  ],
+  "native_tma_latents": {
+    "native_sha256": "a338b761a5db5cd5c2731e83e6c3e3e5bb9c3d16267389d3310ab363f1597b16",
+    "tma_sha256": "a338b761a5db5cd5c2731e83e6c3e3e5bb9c3d16267389d3310ab363f1597b16",
+    "bitwise_equal": true
+  }
+}

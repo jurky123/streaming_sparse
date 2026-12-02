@@ -1,0 +1,86 @@
+{"time": 1796118719.3716915, "action": "waiting"}
+{"time": 1796124795.9082844, "action": "waiting"}
+{"time": 1796126376.8548887, "action": "waiting"}
+{"time": 1796136871.7377682, "action": "telemetry_retry", "reason": "Command '['nvidia-smi', '-q', '-x']' timed out after 30 seconds"}
+{"time": 1796137070.6612895, "action": "started", "gpu": "5", "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84", "child": 3709828}
+{"time": 1796137099.0696547, "action": "yielded", "gpu": "5", "peers": [3709995], "samples": 4}
+{"time": 1796138136.886083, "action": "started", "gpu": "7", "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8", "child": 3748094}
+{"time": 1796138179.486814, "action": "yielded", "gpu": "7", "peers": [3748225], "samples": 4}
+{"time": 1796138262.0473409, "action": "telemetry_retry", "reason": "Command '['nvidia-smi', '-q', '-x']' timed out after 30 seconds"}
+{"time": 1796138325.6576858, "action": "telemetry_retry", "reason": "Command '['nvidia-smi', '-q', '-x']' timed out after 30 seconds"}
+{"time": 1796138374.289803, "action": "started", "gpu": "7", "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8", "child": 3758173}
+{"time": 1796138397.387538, "action": "yielded", "gpu": "7", "peers": [3757887], "samples": 5}
+{"time": 1796139335.3851016, "action": "queued"}
+{"time": 1796139335.3852787, "action": "waiting"}
+{"time": 1796150797.3239334, "action": "started", "gpu": "7", "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8", "child": 122498}
+{"time": 1796150808.161434, "action": "yielded", "gpu": "7", "peers": [121966], "samples": 9}
+{"time": 1796150944.958621, "action": "started", "gpu": "2", "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074", "child": 128845}
+{"time": 1796150968.1555223, "action": "yielded", "gpu": "2", "peers": [128800], "samples": 18}
+{"time": 1796151228.3963277, "action": "started", "gpu": "4", "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4", "child": 140156}
+{"time": 1796151243.5750694, "action": "yielded", "gpu": "4", "peers": [140146], "samples": 12}
+{"time": 1796151544.0327992, "action": "started", "gpu": "5", "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84", "child": 151935}
+{"time": 1796151557.2194927, "action": "yielded", "gpu": "5", "peers": [151897], "samples": 10}
+{"time": 1796151729.443265, "action": "started", "gpu": "7", "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8", "child": 158644}
+{"time": 1796151760.2161405, "action": "yielded", "gpu": "7", "peers": [158798], "samples": 23}
+{"time": 1796152560.5118105, "action": "started", "gpu": "3", "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba", "child": 186702}
+{"time": 1796152580.3603342, "action": "yielded", "gpu": "3", "peers": [186777], "samples": 16}
+{"time": 1796152711.9987922, "action": "started", "gpu": "1", "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b", "child": 191855}
+{"time": 1796152728.8743365, "action": "yielded", "gpu": "1", "peers": [192700], "samples": 16}
+{"time": 1796152745.4484186, "action": "started", "gpu": "5", "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84", "child": 193169}
+{"time": 1796152768.960257, "action": "yielded", "gpu": "5", "peers": [193815], "samples": 19}
+{"time": 1796152924.6543996, "action": "started", "gpu": "0", "uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc", "child": 200311}
+{"time": 1796152943.1181178, "action": "yielded", "gpu": "0", "peers": [200481], "samples": 16}
+{"time": 1796153088.6944325, "action": "queued"}
+{"time": 1796153088.6945665, "action": "waiting"}
+{"time": 1796153505.2892714, "action": "started", "gpu": "1", "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b", "child": 221288}
+{"time": 1796153523.3138394, "action": "yielded", "gpu": "1", "peers": [221970], "samples": 16}
+{"time": 1796153552.438392, "action": "started", "gpu": "7", "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8", "child": 223069}
+{"time": 1796153574.7799273, "action": "yielded", "gpu": "7", "peers": [223474], "samples": 18}
+{"time": 1796153757.2062666, "action": "started", "gpu": "4", "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4", "child": 230615}
+{"time": 1796153778.3173492, "action": "yielded", "gpu": "4", "peers": [231221], "samples": 17}
+{"time": 1796154536.7197542, "action": "started", "gpu": "2", "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074", "child": 258726}
+{"time": 1796154553.489675, "action": "yielded", "gpu": "2", "peers": [258846], "samples": 15}
+{"time": 1796155622.4352648, "action": "started", "gpu": "3", "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba", "child": 295957}
+{"time": 1796155644.1647727, "action": "yielded", "gpu": "3", "peers": [296475], "samples": 19}
+{"time": 1796156154.524765, "action": "started", "gpu": "7", "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8", "child": 314010}
+{"time": 1796156185.914158, "action": "yielded", "gpu": "7", "peers": [314191], "samples": 24}
+{"time": 1796156356.218468, "action": "started", "gpu": "0", "uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc", "child": 321158}
+{"time": 1796156385.607913, "action": "yielded", "gpu": "0", "peers": [321369], "samples": 26}
+{"time": 1796156860.6506498, "action": "started", "gpu": "1", "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b", "child": 337926}
+{"time": 1796156879.855725, "action": "yielded", "gpu": "1", "peers": [338402], "samples": 16}
+{"time": 1796157388.0804935, "action": "started", "gpu": "3", "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba", "child": 355419}
+{"time": 1796157409.4486578, "action": "yielded", "gpu": "3", "peers": [356108], "samples": 18}
+{"time": 1796158101.8976457, "action": "started", "gpu": "4", "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4", "child": 381969}
+{"time": 1796158121.8546333, "action": "yielded", "gpu": "4", "peers": [382054], "samples": 16}
+{"time": 1796158138.032912, "action": "started", "gpu": "7", "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8", "child": 383224}
+{"time": 1796158161.0127804, "action": "yielded", "gpu": "7", "peers": [383673], "samples": 18}
+{"time": 1796158632.83799, "action": "started", "gpu": "3", "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba", "child": 399357}
+{"time": 1796158656.5419388, "action": "yielded", "gpu": "3", "peers": [399735], "samples": 19}
+{"time": 1796159087.1285958, "action": "started", "gpu": "5", "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84", "child": 414744}
+{"time": 1796159104.2565887, "action": "yielded", "gpu": "5", "peers": [414911], "samples": 15}
+{"time": 1796159435.1452332, "action": "started", "gpu": "7", "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8", "child": 427235}
+{"time": 1796159439.0405073, "action": "yielded", "gpu": "7", "peers": [426889], "samples": 4}
+{"time": 1796160667.6215572, "action": "started", "gpu": "7", "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8", "child": 468212}
+{"time": 1796160701.7940516, "action": "yielded", "gpu": "7", "peers": [468613], "samples": 26}
+{"time": 1796161324.056002, "action": "started", "gpu": "1", "uuid": "GPU-b9157129-ac58-501d-c93d-b1cf622ff61b", "child": 490025}
+{"time": 1796161347.6943076, "action": "yielded", "gpu": "1", "peers": [491043], "samples": 19}
+{"time": 1796161548.9926896, "action": "started", "gpu": "5", "uuid": "GPU-7d459912-b567-59fb-8abf-57c18713cb84", "child": 497722}
+{"time": 1796161589.771345, "action": "yielded", "gpu": "5", "peers": [499564], "samples": 35}
+{"time": 1796161827.4812756, "action": "started", "gpu": "7", "uuid": "GPU-5e07f671-a7e1-b38d-4d14-30316dfd9ce8", "child": 507460}
+{"time": 1796161854.692307, "action": "yielded", "gpu": "7", "peers": [507700], "samples": 21}
+{"time": 1796162211.649518, "action": "started", "gpu": "0", "uuid": "GPU-0b850a78-f1db-6bda-8dd5-d96296bc1bfc", "child": 519715}
+{"time": 1796162255.3592653, "action": "yielded", "gpu": "0", "peers": [520876], "samples": 40}
+{"time": 1796163139.2979858, "action": "started", "gpu": "3", "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba", "child": 551123}
+{"time": 1796163168.7019494, "action": "yielded", "gpu": "3", "peers": [551311], "samples": 25}
+{"time": 1796164301.501711, "action": "started", "gpu": "3", "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba", "child": 590016}
+{"time": 1796164357.1969132, "action": "yielded", "gpu": "3", "peers": [591273], "samples": 47}
+{"time": 1796164559.2287562, "action": "started", "gpu": "4", "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4", "child": 598297}
+{"time": 1796164591.4893425, "action": "yielded", "gpu": "4", "peers": [599261], "samples": 27}
+{"time": 1796164653.0638134, "action": "started", "gpu": "2", "uuid": "GPU-b15ccd2e-b17d-20a9-a130-b4b7eb37a074", "child": 601932}
+{"time": 1796164675.3496854, "action": "finished", "gpu": "2", "samples": 21, "exit": 1}
+{"time": 1796164977.5134516, "action": "queued"}
+{"time": 1796164977.5136323, "action": "waiting"}
+{"time": 1796166676.3247433, "action": "started", "gpu": "3", "uuid": "GPU-9aa453a3-63f9-ea74-f4ce-7d119e9e69ba", "child": 670438}
+{"time": 1796166704.1920369, "action": "yielded", "gpu": "3", "peers": [671133], "samples": 23}
+{"time": 1796166907.1524718, "action": "started", "gpu": "4", "uuid": "GPU-490b4a76-6210-31b9-4e03-838a113cf5f4", "child": 679078}
+{"time": 1796166920.8828902, "action": "finished", "gpu": "4", "samples": 12, "exit": 0}

@@ -414,6 +414,9 @@ class VideoRuntime(StreamingRuntime):
             extra_tensor_bytes=extra,workspace_bytes=self.workspace.bytes(),counters=self.counters.cpu().tolist(),validation=self.validation,
             timings=self.timings.finish(),counter_labels=['accepted_swaps','scored_events','nonfinite_scores','encoded_head_pages'],memory_note='Tensor bytes exclude graph pool reservations; CUDA peak counters include graph storage')
         if self.legacy_attention:result['attention']='Previous Page64 direct-LUT exact + full128 mean/rank8 two-term BF16 tail and base2 LSE merge; no representative Value slab'
+        if getattr(self.workspace,'attention_backend','legacy')=='sm90':
+            result['attention']='SM90 resident Page64 split-K, two-term BF16 AV, FP32 partial LSE merge'
+            result['sm90_config']={k:getattr(self.workspace,'sm90_'+k) for k in ('splits','exact_block','warps','stages','tma')}
         if packed:
             result['raw_kv']='Native cache plus packed SM80 K/V, refreshed for current and changed history pages'
             result['attention']='SM80 CUDA Q64 fixed15 dual-BF16 AV, guarded Triton retry'

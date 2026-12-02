@@ -1,0 +1,80 @@
+{
+  "method": "SHA-256 of executable ELF .text section per kernel for original benchmark shapes and BF16 basis",
+  "source_sha256": "3fc418ee04e35809021147d3421e417492427e781c4c42746576fcf93ef02148",
+  "prior_source": "420b9b7f66b03be6d406ea2caceb73a3a861dd9e90e94778cc02546eb0ed4ab0",
+  "old_partial_cache_entries": 8,
+  "rows": [
+    {
+      "p": 216,
+      "count": 33,
+      "n": 4608,
+      "partial": "1811cfb148cc328a61e596eb750fbb0e489a1d411905f5125c54c29fa116373d",
+      "reduce": "a08241d70ed1b6cbc1b79ff4833a328d324cfaabeb5d20e346eab9ad4c8dbfa2",
+      "matching_old_partial": null,
+      "matching_old_reduce": "R4sZKKbNcf5iFcjQIwby_aNtJ8nukVcfJ3qh0spzgVM"
+    },
+    {
+      "p": 288,
+      "count": 50,
+      "n": 4608,
+      "partial": "91f8652f27b7f9812dede37f5ef31d1264ece1a4c025ae5f67e88b65a9a35ff7",
+      "reduce": "a08241d70ed1b6cbc1b79ff4833a328d324cfaabeb5d20e346eab9ad4c8dbfa2",
+      "matching_old_partial": "LtzGCPcEy0iTNCZD3dBL7f2gVrhj2BlSpqUvg2o4FD8",
+      "matching_old_reduce": "R4sZKKbNcf5iFcjQIwby_aNtJ8nukVcfJ3qh0spzgVM"
+    },
+    {
+      "p": 360,
+      "count": 57,
+      "n": 4608,
+      "partial": "d670058c71c2de9c41ba715d1703741c7567783c504e4fdcc48affb4a7fad327",
+      "reduce": "a08241d70ed1b6cbc1b79ff4833a328d324cfaabeb5d20e346eab9ad4c8dbfa2",
+      "matching_old_partial": "zVdouaA5bpO3YppMxlXbEENSF1x2qUjCuw7QGyL7d9c",
+      "matching_old_reduce": "R4sZKKbNcf5iFcjQIwby_aNtJ8nukVcfJ3qh0spzgVM"
+    },
+    {
+      "p": 432,
+      "count": 44,
+      "n": 4608,
+      "partial": "cce5937448cf9e4513663f378198b4eb7675c29e05d530239cc9793fcd5eed7b",
+      "reduce": "a08241d70ed1b6cbc1b79ff4833a328d324cfaabeb5d20e346eab9ad4c8dbfa2",
+      "matching_old_partial": "N5Q7LBactME3f6I0v_6AbgQiJJr3r5CE6wDyqtLFaos",
+      "matching_old_reduce": "R4sZKKbNcf5iFcjQIwby_aNtJ8nukVcfJ3qh0spzgVM"
+    },
+    {
+      "p": 432,
+      "count": 64,
+      "n": 4608,
+      "partial": "e6f810728d25b81c3cddaeb245b2fb66367397a8492a403c92da195e6e243664",
+      "reduce": "a08241d70ed1b6cbc1b79ff4833a328d324cfaabeb5d20e346eab9ad4c8dbfa2",
+      "matching_old_partial": "GjNpVrNYJ1KZPuw2HjSURodeQOreVE9hj37VJ0BQ6-s",
+      "matching_old_reduce": "R4sZKKbNcf5iFcjQIwby_aNtJ8nukVcfJ3qh0spzgVM"
+    },
+    {
+      "p": 432,
+      "count": 105,
+      "n": 4608,
+      "partial": "800bc15d0e0562ee74a1c4714b03b956a95b7c45aa5f4e9c8b7022e274ffec47",
+      "reduce": "a08241d70ed1b6cbc1b79ff4833a328d324cfaabeb5d20e346eab9ad4c8dbfa2",
+      "matching_old_partial": "bD1ZZ2XUzptN3YAeTFMuiZ_13BgyzZjJIjIIq_0lZew",
+      "matching_old_reduce": "R4sZKKbNcf5iFcjQIwby_aNtJ8nukVcfJ3qh0spzgVM"
+    },
+    {
+      "p": 73,
+      "count": 1,
+      "n": 128,
+      "partial": "0e02c24874600881736452bc6b33ef94075d078601f65ad3e9f44d3881b86979",
+      "reduce": "a17652885ca0c5ee39334948566d5e320bf2590caeaef4c818643d359a645b36",
+      "matching_old_partial": "IsNeyGmy1ht_B9-1K72BdrZpaL9xCTMmT51OH765Bew",
+      "matching_old_reduce": "BuSpR9Fmpubs4d9fa10s_AdtKSyTymyPOadZ7r3Rlxc"
+    },
+    {
+      "p": 72,
+      "count": 72,
+      "n": 128,
+      "partial": "d7e4c4bc164b52ecd3b3de3e5c4418f267e4ddb760789534e7b9c859d97e3f34",
+      "reduce": "a17652885ca0c5ee39334948566d5e320bf2590caeaef4c818643d359a645b36",
+      "matching_old_partial": "kXPFh8pEOKS75TdWAE6VKX0dJGsG4_zm_J0QWKnZmVE",
+      "matching_old_reduce": "BuSpR9Fmpubs4d9fa10s_AdtKSyTymyPOadZ7r3Rlxc"
+    }
+  ]
+}

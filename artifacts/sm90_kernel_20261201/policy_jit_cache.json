@@ -1,0 +1,463 @@
+{
+  "cache": "/tmp/torchinductor_chenjiayu/triton/0",
+  "cuda_initialized": false,
+  "source": "real router graph and nine-chunk policy",
+  "rows": [
+    {
+      "kernel": "scalar_kernel",
+      "pages": 216,
+      "extra_pages": null,
+      "hit": true,
+      "sha256": "1ee3d040e5507462fde21ddf087dd2fb609517ce9676431bfda4aaa59173bba2",
+      "seconds": 0.2529
+    },
+    {
+      "kernel": "vector_kernel",
+      "pages": 216,
+      "extra_pages": null,
+      "hit": true,
+      "sha256": "8d721439eb2804f3528d9f7d1519ab88eda140a2e606746ecbfde6dd3b7726d3",
+      "seconds": 0.0031
+    },
+    {
+      "kernel": "scalar_kernel",
+      "pages": 288,
+      "extra_pages": null,
+      "hit": false,
+      "sha256": "ead61aea37fc60b79f64fe43880308bd89e0f0e3eeb43b2444828149fa08e2a1",
+      "seconds": 0.5291
+    },
+    {
+      "kernel": "vector_kernel",
+      "pages": 288,
+      "extra_pages": null,
+      "hit": false,
+      "sha256": "17c601b30bd197a2e081e33e86f41cff54e23a3c76a0a4001e1b292e777ccca3",
+      "seconds": 0.4897
+    },
+    {
+      "kernel": "scalar_kernel",
+      "pages": 360,
+      "extra_pages": null,
+      "hit": false,
+      "sha256": "dac0c477fd02b25df929992d5c46ca8c4038153858101dcebc22bc7f425efcd0",
+      "seconds": 0.5316
+    },
+    {
+      "kernel": "vector_kernel",
+      "pages": 360,
+      "extra_pages": null,
+      "hit": false,
+      "sha256": "8412730906de0388802e5cd707f5c16980fad9f12d1b3596d3ce5301f9b121bf",
+      "seconds": 0.4389
+    },
+    {
+      "kernel": "scalar_kernel",
+      "pages": 432,
+      "extra_pages": null,
+      "hit": false,
+      "sha256": "46918fcdecd97c8cdc6df4a0c3d12f11e05ae03bcec85b7612b57826d21ed2ea",
+      "seconds": 0.5325
+    },
+    {
+      "kernel": "vector_kernel",
+      "pages": 432,
+      "extra_pages": null,
+      "hit": false,
+      "sha256": "687421d5bfc7a34e28ebacf2d2a3bb7fe349c2408d24249a1542e9cee0900172",
+      "seconds": 0.4385
+    },
+    {
+      "kernel": "_mask",
+      "pages": 216,
+      "extra_pages": 9,
+      "hit": true,
+      "sha256": "d347b7940c4578e58af4d823faceb4b45455c7a51bbfab442d0d5941831cfc7e",
+      "seconds": 0.0037
+    },
+    {
+      "kernel": "_partial",
+      "pages": 216,
+      "extra_pages": 9,
+      "hit": true,
+      "sha256": "d0d18493df29c99dd8cc7d409574e710c9690541892ccfabd83dd3e34a98be01",
+      "seconds": 0.0046
+    },
+    {
+      "kernel": "_mask",
+      "pages": 216,
+      "extra_pages": 15,
+      "hit": true,
+      "sha256": "5a73686cd129cacde85a18e41d9a98fd79408defe68900767d123532a8beefc6",
+      "seconds": 0.001
+    },
+    {
+      "kernel": "_partial",
+      "pages": 216,
+      "extra_pages": 15,
+      "hit": true,
+      "sha256": "015afb27a3a4145abc67969358a9db31209e7fe66256a5d09e0a0ce474e82f89",
+      "seconds": 0.0014
+    },
+    {
+      "kernel": "_mask",
+      "pages": 216,
+      "extra_pages": 19,
+      "hit": false,
+      "sha256": "de959b93050983fd50f214e50e1336100d460940a8f0eab5cd152e64e07b4589",
+      "seconds": 0.9391
+    },
+    {
+      "kernel": "_partial",
+      "pages": 216,
+      "extra_pages": 19,
+      "hit": false,
+      "sha256": "175417f93a92d1343af09a0e706b19309601a7f5babb6371027ed9b8fc3c5216",
+      "seconds": 1.4254
+    },
+    {
+      "kernel": "_mask",
+      "pages": 216,
+      "extra_pages": 23,
+      "hit": false,
+      "sha256": "bb095aadba859a221080016259b5770e47f0baffb1ab7b600e66d39cdc5c75c4",
+      "seconds": 0.9367
+    },
+    {
+      "kernel": "_partial",
+      "pages": 216,
+      "extra_pages": 23,
+      "hit": false,
+      "sha256": "208db7c3dd9816edb8a6bdd0588df9b1fc8ae2ecb2dc46ea036750ccc61a971e",
+      "seconds": 1.446
+    },
+    {
+      "kernel": "_mask",
+      "pages": 216,
+      "extra_pages": 28,
+      "hit": false,
+      "sha256": "864383a6a375459a0b5c35183502dd4de35e016eada97050970c6386fe4d9004",
+      "seconds": 0.9419
+    },
+    {
+      "kernel": "_partial",
+      "pages": 216,
+      "extra_pages": 28,
+      "hit": false,
+      "sha256": "e7bb2baa171767c6b96c0263cf5cf21ae6cdb80d74ad8000392d65571bf13e6f",
+      "seconds": 1.4446
+    },
+    {
+      "kernel": "_mask",
+      "pages": 216,
+      "extra_pages": 38,
+      "hit": false,
+      "sha256": "723b771d0102084014dc41c3f606ba6bffae76bcc9ed88c7d4e51dabc991478b",
+      "seconds": 0.9544
+    },
+    {
+      "kernel": "_partial",
+      "pages": 216,
+      "extra_pages": 38,
+      "hit": false,
+      "sha256": "9bad6d93da38b1d9253e746759c51edd353b0b708b5960ebef7b23f027ebf3f0",
+      "seconds": 1.4786
+    },
+    {
+      "kernel": "_mask",
+      "pages": 288,
+      "extra_pages": 13,
+      "hit": false,
+      "sha256": "4856b45bf534a2bbcec5aef62a080308ac14438ee08e94f102a77f05a2aade48",
+      "seconds": 1.3823
+    },
+    {
+      "kernel": "_partial",
+      "pages": 288,
+      "extra_pages": 13,
+      "hit": false,
+      "sha256": "6c4b75af4c9c61f6aae7f800d9ddebb8ed393e5c8f26e5efdbde768fb98e1e83",
+      "seconds": 1.3128
+    },
+    {
+      "kernel": "_mask",
+      "pages": 288,
+      "extra_pages": 21,
+      "hit": false,
+      "sha256": "64c26ac1c0d95c8a9ce2be1901d6ff14e76f843a9a3fdd19c4c3356f626d2b94",
+      "seconds": 0.973
+    },
+    {
+      "kernel": "_partial",
+      "pages": 288,
+      "extra_pages": 21,
+      "hit": false,
+      "sha256": "636273e0992b96825b5c82a6beacd30508f075354d80c90a943b09a9128261d0",
+      "seconds": 1.1485
+    },
+    {
+      "kernel": "_mask",
+      "pages": 288,
+      "extra_pages": 26,
+      "hit": false,
+      "sha256": "a0a923071e69befd0a95cb40c694717e9f9a04d573e76d80ebe4bfc39f111abd",
+      "seconds": 0.9811
+    },
+    {
+      "kernel": "_partial",
+      "pages": 288,
+      "extra_pages": 26,
+      "hit": false,
+      "sha256": "d9e88c3d8d87ce37b2125929ef9af4ac94987647c5b9f452826ab6232603317f",
+      "seconds": 1.1606
+    },
+    {
+      "kernel": "_mask",
+      "pages": 288,
+      "extra_pages": 31,
+      "hit": false,
+      "sha256": "44d449eeb1854673ae1955c3fe68b08b4a0bf733a7a3c04effa25545d1f96425",
+      "seconds": 0.9829
+    },
+    {
+      "kernel": "_partial",
+      "pages": 288,
+      "extra_pages": 31,
+      "hit": false,
+      "sha256": "f31bd8bd7135a9fa0e61dea9f92dc75aa36bc9793ebfbc92bf15244e46910f37",
+      "seconds": 1.1437
+    },
+    {
+      "kernel": "_mask",
+      "pages": 288,
+      "extra_pages": 39,
+      "hit": false,
+      "sha256": "57f733a6fb683a927c26da6bd41ca750a100610234e58b2c9a95ff6de9f058e2",
+      "seconds": 1.0384
+    },
+    {
+      "kernel": "_partial",
+      "pages": 288,
+      "extra_pages": 39,
+      "hit": false,
+      "sha256": "196e097bc582d9eb7f66cc174e9a9fd1d4729028b647767a744afb9782a99931",
+      "seconds": 1.1748
+    },
+    {
+      "kernel": "_mask",
+      "pages": 288,
+      "extra_pages": 52,
+      "hit": false,
+      "sha256": "55c289cd8acbec9fee82fd6106787f8fdc1906c8d0bbf18322ecd739139ee23d",
+      "seconds": 1.0729
+    },
+    {
+      "kernel": "_partial",
+      "pages": 288,
+      "extra_pages": 52,
+      "hit": false,
+      "sha256": "0b957989447a1417f407b788321427698df472e4a7d1928778c112170ded6a18",
+      "seconds": 1.2438
+    },
+    {
+      "kernel": "_mask",
+      "pages": 360,
+      "extra_pages": 16,
+      "hit": false,
+      "sha256": "db15e6d13d15f8e96b8c3991882254e6368c014bd8be0ee486dc3e82b77d0e46",
+      "seconds": 1.1914
+    },
+    {
+      "kernel": "_partial",
+      "pages": 360,
+      "extra_pages": 16,
+      "hit": false,
+      "sha256": "a80e692dbac91390ca8b8ba3b2f159951a0be52d80b9cfa2bf97443844b9c867",
+      "seconds": 1.2381
+    },
+    {
+      "kernel": "_mask",
+      "pages": 360,
+      "extra_pages": 26,
+      "hit": false,
+      "sha256": "7745f45b306b75e8dce0fd55b925a4177ba00c50673b8d8ca4fded639bb72fab",
+      "seconds": 1.1943
+    },
+    {
+      "kernel": "_partial",
+      "pages": 360,
+      "extra_pages": 26,
+      "hit": false,
+      "sha256": "7fb0668cf01fec24802357cf018896193dc1b9b9502385bdd83e06a3553f2c2e",
+      "seconds": 1.1959
+    },
+    {
+      "kernel": "_mask",
+      "pages": 360,
+      "extra_pages": 33,
+      "hit": false,
+      "sha256": "70c0b115c0c4b9da9e182fffaea8a7ee9bd551b2b7da0d155fbf7a70e4ead360",
+      "seconds": 1.1764
+    },
+    {
+      "kernel": "_partial",
+      "pages": 360,
+      "extra_pages": 33,
+      "hit": false,
+      "sha256": "2cac00835ebc9e7601824f7b99f981ed15a6a78cba75d6f66119a772356c807e",
+      "seconds": 1.1609
+    },
+    {
+      "kernel": "_mask",
+      "pages": 360,
+      "extra_pages": 40,
+      "hit": false,
+      "sha256": "1528b3d5e3eecc9fff368cbc084240fabc787ca7c32be6640311c5a42353bd9d",
+      "seconds": 1.1733
+    },
+    {
+      "kernel": "_partial",
+      "pages": 360,
+      "extra_pages": 40,
+      "hit": false,
+      "sha256": "12d83679e05ee5c6130f1fe9997649c2f36051e4a5d1bd1493b77df5d7722caa",
+      "seconds": 1.1908
+    },
+    {
+      "kernel": "_mask",
+      "pages": 360,
+      "extra_pages": 50,
+      "hit": false,
+      "sha256": "17d6184fba4d2dfcf93dbf7c6c054abc2bf5f27aaa13da086b7c018756bd452e",
+      "seconds": 1.1728
+    },
+    {
+      "kernel": "_partial",
+      "pages": 360,
+      "extra_pages": 50,
+      "hit": false,
+      "sha256": "631843928f63327224b24ea367aa5e39979486cb3f60196b96de033008e3132f",
+      "seconds": 1.1918
+    },
+    {
+      "kernel": "_mask",
+      "pages": 360,
+      "extra_pages": 67,
+      "hit": false,
+      "sha256": "68514db399433f2aed4a01db0b2a757209ba048d49788480a8f1d032fbdd8d4d",
+      "seconds": 1.1721
+    },
+    {
+      "kernel": "_partial",
+      "pages": 360,
+      "extra_pages": 67,
+      "hit": false,
+      "sha256": "22fe62d23e64be909979b81bed29af2f942c623ad50cf9457b2eba466bbf0763",
+      "seconds": 1.1684
+    },
+    {
+      "kernel": "_mask",
+      "pages": 432,
+      "extra_pages": 20,
+      "hit": false,
+      "sha256": "0b1018dfbdb799a5e30636a3e3775f2f9670308b15ce3b4b6f154d0dcb4d4bf8",
+      "seconds": 1.1774
+    },
+    {
+      "kernel": "_partial",
+      "pages": 432,
+      "extra_pages": 20,
+      "hit": false,
+      "sha256": "02a2073f689efd1d9b93f3eafedb16a303b12cf3d8a1ae4e5122429bfbc1c1a0",
+      "seconds": 1.1831
+    },
+    {
+      "kernel": "_mask",
+      "pages": 432,
+      "extra_pages": 32,
+      "hit": false,
+      "sha256": "af34f9155f39320fb8e9ae6bb89374a7df3c4a3568b0018fe71ba89f9888c2af",
+      "seconds": 1.178
+    },
+    {
+      "kernel": "_partial",
+      "pages": 432,
+      "extra_pages": 32,
+      "hit": false,
+      "sha256": "558129f0fbd74398185f9bcc996cdcc421c62305cbe2b17db38a133e595a7d66",
+      "seconds": 1.1544
+    },
+    {
+      "kernel": "_mask",
+      "pages": 432,
+      "extra_pages": 40,
+      "hit": false,
+      "sha256": "24cd41d2efa831c8bebc8dded82babb494bb1316d0d603dd05088b3108a1c40f",
+      "seconds": 1.1773
+    },
+    {
+      "kernel": "_partial",
+      "pages": 432,
+      "extra_pages": 40,
+      "hit": false,
+      "sha256": "f9ce80035241d52eb928091ef047d97389062f220bde57408be3a9526b11f891",
+      "seconds": 1.1823
+    },
+    {
+      "kernel": "_mask",
+      "pages": 432,
+      "extra_pages": 48,
+      "hit": false,
+      "sha256": "7519b01a22391bfbf5c126057650fdf538151079070a9effbf1d9619f929b25c",
+      "seconds": 1.2415
+    },
+    {
+      "kernel": "_partial",
+      "pages": 432,
+      "extra_pages": 48,
+      "hit": false,
+      "sha256": "995480ee8e6bd4cc10aa4804c22422ba11310834f300af218406ddfad9c39008",
+      "seconds": 1.2218
+    },
+    {
+      "kernel": "_mask",
+      "pages": 432,
+      "extra_pages": 61,
+      "hit": false,
+      "sha256": "0b73107413561472b7cf2e14b00d95926b46f1ab0e2789b995d05487c69987c2",
+      "seconds": 1.2823
+    },
+    {
+      "kernel": "_partial",
+      "pages": 432,
+      "extra_pages": 61,
+      "hit": false,
+      "sha256": "c22786d864eba9962811e3afd2ecb1e45f2ffc6b746f50da15eafb23cdfad754",
+      "seconds": 1.2553
+    },
+    {
+      "kernel": "_mask",
+      "pages": 432,
+      "extra_pages": 81,
+      "hit": false,
+      "sha256": "0ee12168b10e87809b464ab7d5a614c2000ba241a1349172b9aa893b842a45ae",
+      "seconds": 1.2112
+    },
+    {
+      "kernel": "_partial",
+      "pages": 432,
+      "extra_pages": 81,
+      "hit": false,
+      "sha256": "99bcaeab8ddac30f60a27630be87edf1d521e1858e98e574c05d9ae75d62d635",
+      "seconds": 1.2526
+    },
+    {
+      "kernel": "_reduce",
+      "pages": null,
+      "extra_pages": null,
+      "hit": true,
+      "sha256": "9998cdb421b2738cfe9e2b8c108c520e94f4f064efb059cdea6ae9a7a0a286ec",
+      "seconds": 0.0017
+    }
+  ]
+}
