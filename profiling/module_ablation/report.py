@@ -67,4 +67,10 @@ lines+=['','## 干预口径','',
 '- 未精算块补偿关闭：保留原 risk、配额和换页，用原始精算页 LUT 调用独立双项 BF16 AV 核。省略未精算页的归一化质量与 V 贡献，所选页内重新归一化。耗时含核实现差异。',
 '- 全窗重排：每次稀疏调用在已施加 RoPE 的全部可见 K/V 上计算分组特征与全窗排序，再按锚点／其他历史／当前分开成页。当前 Q 按当前 K 的同头置换重排，输出逆置换回原序。所有页重算摘要，纠偏范围内重算 Reader 编码。完整首帧精算、当前／历史配额、使用原 clean 提交及淘汰规则确定本次调用的输入 token。时间包括排序、摘要、复制和重打包。',
 '- 原先的历史重建仅作缓存等价性对照：按各个原始 clean chunk 重做相同分组，局部与视频指标持平，耗时 8.428 秒。']
-(folder/'RESULTS.zh.md').write_text('\n'.join(lines)+'\n')
+path=folder/'RESULTS.zh.md'
+text=path.read_text()
+start=text.index('| 变体 | 局部 NMSE |')
+end=text.index('\n\n',start)
+table_start=next(i for i,line in enumerate(lines) if line.startswith('| 变体 |'))
+table_end=next(i for i in range(table_start,len(lines)) if not lines[i].startswith('|'))
+path.write_text(text[:start]+'\n'.join(lines[table_start:table_end])+text[end:])

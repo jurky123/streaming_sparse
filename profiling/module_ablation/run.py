@@ -123,4 +123,5 @@ def run(mode,case,long=False):
         (outdir/f'{mode}_{case}{label}.json').write_text(json.dumps(rows))
         print(case,rows[-1],flush=True)
 
-run(*sys.argv[1:3],long='--long' in sys.argv)
+if __name__ == '__main__' or __name__ == '<run_path>':
+    run(*sys.argv[1:3],long='--long' in sys.argv)

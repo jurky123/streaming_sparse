@@ -120,4 +120,5 @@ def run():
         for seed in (721,722):
             rt.reset();gen(emb,seed,5)
             (here/'events.json').write_text(json.dumps(results))
-run()
+if __name__ == '__main__':
+    run()

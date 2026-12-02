@@ -1,0 +1,1 @@
+[{"method": "pair", "frames": 80, "lpips": 0.11653960455441847, "mse": 0.10071266442537308, "seconds": 8.574860587716103, "execution": [1024, 8008, 1981], "opportunities": 17280}, {"method": "pair", "frames": 480, "lpips": 0.5073940589344905, "mse": 0.430197536945343, "seconds": 27.294549202546477, "execution": [9564, 58973, 15467], "opportunities": 134784}]

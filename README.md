@@ -1,6 +1,18 @@
 # Streaming KV Sparse Routing / SlimAV
 
-本项目在 Self-Forcing 1.3B 的流式视频生成中使用页级稀疏注意力。每个查询块选择一部分 KV 页，读取原始 K/V 做精算；其余页通过学习得到的摘要参与注意力。当前 VBench 队列的 **intersection** 使用**原始稀疏模块权重、首帧锚点重定位和 10% 非锚点条件预算**。复现这条路径应从队列 worker 进入：它先创建 intersection 运行时，再调用 `queue_policy.attach(rt, engine, 10)` 安装预算表和重定位逻辑。[生成入口](reproduction/vbench_current/worker.py) · [条件策略](reproduction/vbench_current/queue_policy.py) · [新机器运行说明](reproduction/vbench_current/README.zh.md)
+本项目在 Self-Forcing 1.3B 的流式视频生成中使用页级稀疏注意力。每个查询块选择一部分 KV 页，读取原始 K/V 做精算；其余页通过学习得到的摘要参与注意力。历史 VBench 队列的 **intersection** 使用**原始稀疏模块权重、首帧锚点重定位和 10% 非锚点条件预算**。复现这条路径应从队列 worker 进入：它先创建 intersection 运行时，再调用 `queue_policy.attach(rt, engine, 10)` 安装预算表和重定位逻辑。[生成入口](reproduction/vbench_current/worker.py) · [条件策略](reproduction/vbench_current/queue_policy.py) · [新机器运行说明](reproduction/vbench_current/README.zh.md)
+
+## 当前主算法默认配置 A
+
+自然分页、统一 10% 非锚点预算、首帧精算与 RoPE 重定位。前两块及第 0 层走 Dense，后续块启用 sparse clean。层 1、4、7、9、12、14、26 在全部头、四个去噪步使用步末 latent 逐候选评分器。clean 关闭换页。新队列可使用方法名 `default`；历史队列方法名保留原实验含义。
+
+从仓库根目录用预计算文本嵌入生成视频：
+
+```bash
+bash local_setup/run.sh reproduction/vbench_current/default_policy.py --embedding profiling/clean_forward/embeddings/city_walk.pt --seed 722 --seconds 5 --output city_walk.mp4
+```
+
+[默认生成入口](reproduction/vbench_current/default_policy.py) · [主消融表](profiling/module_ablation/RESULTS.zh.md)
 
 ## H200 内核与验收结果
 
