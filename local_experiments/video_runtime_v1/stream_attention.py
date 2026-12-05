@@ -30,7 +30,7 @@ def update(qk,v,m,l,o,FULL:tl.constexpr,TAIL_MODE:tl.constexpr=4):
 
 @tr.jit
 def mixed_kernel(Q,K,V,SK,SV,IDS,MASK,PART,PLSE,
-                 H:tl.constexpr,N:tl.constexpr,P:tl.constexpr,C:tl.constexpr,S:tl.constexpr,SK0:tl.constexpr,SV0:tl.constexpr,TAIL_MODE:tl.constexpr=4,D:tl.constexpr=128):
+                 H:tl.constexpr,N:tl.constexpr,P:tl.constexpr,C:tl.constexpr,S:tl.constexpr,SK0:tl.constexpr,SV0:tl.constexpr,TAIL_MODE:tl.constexpr=4,D:tl.constexpr=128,VALID=None,SIZES=None):
     tile=tl.program_id(0);head=tl.program_id(1);split=tl.program_id(2);T:tl.constexpr=N//64
     mrow=tile*64+tl.arange(0,64);col=tl.arange(0,64);d=tl.arange(0,D)
     q=tl.load(Q+(mrow[:,None]*H+head)*D+d[None,:])
@@ -42,6 +42,9 @@ def mixed_kernel(Q,K,V,SK,SV,IDS,MASK,PART,PLSE,
         k=tl.load(K+(tok[None,:]*H+head)*D+d[:,None])
         v=tl.load(V+(tok[:,None]*H+head)*D+d[None,:])
         qk=tl.dot(q,k)*(1.4426950408889634/11.313708498984761)
+        if VALID is not None:
+            present=tl.load(VALID+tok)
+            qk=tl.where(present[None,:],qk,-float('inf'))
         qk=tl.where(ci<C,qk,-float('inf'))
         m,l,o=update(qk,v,m,l,o,False)
     for i in range(tr.cdiv(P*4,64*S)):
@@ -49,7 +52,12 @@ def mixed_kernel(Q,K,V,SK,SV,IDS,MASK,PART,PLSE,
         chosen=tl.load(MASK+(head*T+tile)*P+page,page<P,1)
         k=tl.load(SK+head*SK0+token[None,:]*D+d[:,None],token[None,:]<P*4,0)
         v=tl.load(SV+head*SV0+token[:,None]*D+d[None,:],token[:,None]<P*4,0)
-        qk=tl.dot(q,k)*(1.4426950408889634/11.313708498984761)+4.
+        qk=tl.dot(q,k)*(1.4426950408889634/11.313708498984761)
+        if SIZES is None:
+            qk+=4.
+        else:
+            size=tl.load(SIZES+token,token<P*4,0).to(tl.float32)
+            qk+=tl.log2(size)[None,:]
         qk=tl.where((token[None,:]<P*4)&(~chosen[None,:]),qk,-float('inf'))
         m,l,o=update(qk,v,m,l,o,True,TAIL_MODE)
     row=((head*T+tile)*S+split)*64+tl.arange(0,64)
@@ -74,14 +82,14 @@ def full_values(summary,basis,haar_basis=None):
 KERNEL_STATS={}
 
 @torch.no_grad()
-def mixed_attention(q,k,v,summary,values,ids,mask,workspace,splits=4,tail_mode=4,warps=4):
+def mixed_attention(q,k,v,summary,values,ids,mask,workspace,splits=4,tail_mode=4,warps=4,valid=None,sizes=None):
     _,n,h,d=q.shape;p=summary.mean.shape[1];count=ids.shape[-1]
     part=workspace.tensor('mixed_part',(h,n//64,splits,64,d),q.device,torch.float32)
     lse=workspace.tensor('mixed_lse',(h,n//64,splits,64),q.device,torch.float32)
     out=workspace.tensor('mixed_out',q.shape,q.device,q.dtype)
     # Summary slabs may have a larger head stride than the active page prefix.
     sk=summary.keys;sv=values
-    compiled=mixed_kernel[(n//64,h,splits)](q,k,v,sk,sv,ids.contiguous(),mask.contiguous(),part,lse,h,n,p,count,splits,sk.stride(0),sv.stride(0),tail_mode,num_warps=warps,num_stages=2)
+    compiled=mixed_kernel[(n//64,h,splits)](q,k,v,sk,sv,ids.contiguous(),mask.contiguous(),part,lse,h,n,p,count,splits,sk.stride(0),sv.stride(0),tail_mode,VALID=valid,SIZES=sizes,num_warps=warps,num_stages=2)
     KERNEL_STATS[(n,p,splits,tail_mode,warps)]=dict(registers=compiled.n_regs,spills=compiled.n_spills)
     merge_kernel[(n//4,h)](part,lse,out,h,n,splits,num_warps=4)
     return out

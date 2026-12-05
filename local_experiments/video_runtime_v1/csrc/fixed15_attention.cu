@@ -74,15 +74,17 @@ __device__ __forceinline__ void project(C& c,A a,B b){
         :"+f"(c.v[0]),"+f"(c.v[1]),"+f"(c.v[2]),"+f"(c.v[3])
         :"r"(a.v[0]),"r"(a.v[1]),"r"(a.v[2]),"r"(a.v[3]),"r"(b.v[0]),"r"(b.v[1]));
 }
+template<bool transfer=false>
 __device__ __forceinline__ void tail(const bf* Q,const bf* KEY,const bf* MEAN,const bf* DETAIL,const int* ids,
-                     bf* out,const bf* basis,const float* exact,const float* le,uint4* sm,int p,int hp,int count,const unsigned* mask,bool has_anchor){
+                     bf* out,const bf* basis,const float* exact,const float* le,uint4* sm,int p,int hp,int count,const unsigned* mask,bool has_anchor,const float* log_sizes=nullptr){
+    const int heads=transfer ? gridDim.y : 12;
     int h=blockIdx.y,t=blockIdx.x,l=threadIdx.x%32,w=threadIdx.x/32,g=l/4,z=l%4,row=t*64+w*16+g;
     A q[8];C am[16]={},ac={};float mx[2]={-1e30f,-1e30f},den[2]={};
     #pragma unroll
     for(int k=0;k<8;k++)
         #pragma unroll
         for(int j=0;j<4;j++)
-            q[k].v[j]=*reinterpret_cast<const unsigned*>(Q+((row+8*(j%2))*12+h)*128+k*16+j/2*8+z*2);
+            q[k].v[j]=*reinterpret_cast<const unsigned*>(Q+((row+8*(j%2))*heads+h)*128+k*16+j/2*8+z*2);
     // One slab holds a 64-representative K tile, 16 means and three 16x8 detail tiles.
     constexpr int words=summary_words;
     using Slot=uint4[words];
@@ -125,6 +127,10 @@ __device__ __forceinline__ void tail(const bf* Q,const bf* KEY,const bf* MEAN,co
                 for(int j=0;j<2;j++){
                     float v=(first && n<4) || (lane_mask & (1u<<(8*(n/4)+(n%4)/2))) ? -CUDART_INF_F
                         : __fmul_rn(score[n].v[r*2+j],0.12751743082459868f);
+                    if constexpr (transfer){
+                        const int page=pg+2*z+8*(n/4)+(n%4)/2;
+                        v=page<p ? v+log_sizes[4*page+2*(n%2)+j] : -CUDART_INF_F;
+                    }
                     score[n].v[r*2+j]=v;nm=fmaxf(nm,v);
                 }
             nm=fmaxf(nm,__shfl_xor_sync(~0u,nm,1));nm=fmaxf(nm,__shfl_xor_sync(~0u,nm,2));
@@ -228,7 +234,7 @@ __device__ __forceinline__ void tail(const bf* Q,const bf* KEY,const bf* MEAN,co
     for(int i=l;i<256;i+=32) {
         int row_in_warp=i/16, vec=i%16, local=w*16+row_in_warp;
         uint4 data=*reinterpret_cast<uint4*>(stage_words+local*64+((vec*4)^((local&7)*4)));
-        reinterpret_cast<uint4*>(out+((t*64+local)*12+h)*128)[vec]=data;
+        reinterpret_cast<uint4*>(out+((t*64+local)*heads+h)*128)[vec]=data;
     }
 
 }
@@ -245,31 +251,34 @@ __device__ __forceinline__ void copy_page(uint4 (&target)[2][1024],
         asm volatile("cp.async.cg.shared.global [%0],[%1],16;"::"r"(av),"l"(fv+m));
     }
 }
-template<bool has_anchor, bool variable>
+template<bool has_anchor, bool variable, bool transfer=false, bool own_scale=false>
 __global__ void exact(const bf* Q,const bf* K,const bf* V,const int* ids,
-                      bf* O,const bf* summaries,const bf* basis,int* bad,int p,int count) {
+                      bf* O,const bf* summaries,const bf* basis,int* bad,int p,int count, const int* lengths=nullptr, const float* log_sizes=nullptr,const float* own_max=nullptr) {
+    const int heads=transfer ? gridDim.y : 12;
+    const int tiles=transfer ? gridDim.x : 72;
     extern __shared__ uint4 pool[];
     using Slot=uint4[2][1024];
     Slot* slots=reinterpret_cast<Slot*>(pool);
     int t=blockIdx.x,h=blockIdx.y,w=threadIdx.x/32,l=threadIdx.x%32,g=l/4,pair=l%4;
     int row=t*64+w*16+g;
-    __shared__ unsigned mask[16];
+    constexpr int words_mask=transfer ? 32 : 16;
+    __shared__ unsigned mask[words_mask];
     // Padded positions in the final mask word never contribute to compensation.
-    if(threadIdx.x<16)
+    if(threadIdx.x<words_mask)
         mask[threadIdx.x]=(threadIdx.x==p/32 && p%32)?(~0u<<(p%32)):0u;
-    const int* list=ids+(h*72+t)*count;
+    const int* list=ids+(h*tiles+t)*count;
     // Issue the own-page transfer before loading Q and the remaining page offsets.
-    copy_page(slots[count&1], K, V, (list[0]*12+h)*1024);
+    copy_page(slots[count&1], K, V, (list[0]*heads+h)*1024);
     asm volatile("cp.async.commit_group;":::"memory");
     // A Q64 selects 32..64 pages. Each lane retains up to two uint4 offsets.
-    int first_offset=(!variable || l<count)?(list[l]*12+h)*1024:0;
-    int second_offset=l+32<count?(list[l+32]*12+h)*1024:0;
+    int first_offset=(!variable || l<count)?(list[l]*heads+h)*1024:0;
+    int second_offset=l+32<count?(list[l+32]*heads+h)*1024:0;
     A q[8];
     #pragma unroll
     for(int k=0;k<8;k++)
         #pragma unroll
         for(int i=0;i<4;i++)
-            q[k].x[i]=packed(Q+((row+8*(i%2))*12+h)*128+16*k+(i/2)*8+2*pair);
+            q[k].x[i]=packed(Q+((row+8*(i%2))*heads+h)*128+16*k+(i/2)*8+2*pair);
     Four out[16]={},cols[8]={};float anchor[2]={};
     for(int step=0;step<count;step++){
         int pg=step;
@@ -277,7 +286,7 @@ __global__ void exact(const bf* Q,const bf* K,const bf* V,const int* ids,
         __syncthreads();
         if(step+1<count){
             int offset=__shfl_sync(0xffffffff,(step+1)<32?first_offset:second_offset,(step+1)%32);
-            if(variable && step+1>=64)offset=(list[step+1]*12+h)*1024;
+            if(variable && step+1>=64)offset=(list[step+1]*heads+h)*1024;
             int slot=(step+1+count)&1;
             copy_page(slots[slot], K, V, offset);
         }else if(has_anchor){
@@ -319,8 +328,13 @@ __global__ void exact(const bf* Q,const bf* K,const bf* V,const int* ids,
                         m=fmaxf(m,__fmul_rd(score[n].x[j],log2_scale));
                 m=fmaxf(m,__shfl_xor_sync(0xffffffff,m,2));
                 anchor[r]=fmaxf(m,__shfl_xor_sync(0xffffffff,m,1));
+                if constexpr(own_scale) {
+                    float candidate=own_max[(h*tiles+t)*64+w*16+g+8*r];
+                    if(candidate>anchor[r]+48.f) anchor[r]=candidate-1.f;
+                }
             }
         }
+        int valid_tokens=transfer ? lengths[list[step]] : 64;
         A high[4],low[4];
         #pragma unroll
         for(int n=0;n<8;n++)
@@ -328,6 +342,10 @@ __global__ void exact(const bf* Q,const bf* K,const bf* V,const int* ids,
             for(int r=0;r<2;r++) {
                 float x=exp2ptx(__fmaf_rn(score[n].x[r*2],log2_scale,-anchor[r]));
                 float y=exp2ptx(__fmaf_rn(score[n].x[r*2+1],log2_scale,-anchor[r]));
+                if constexpr (transfer){
+                    if(8*n+2*pair>=valid_tokens)x=0;
+                    if(8*n+2*pair+1>=valid_tokens)y=0;
+                }
                 cols[n].x[r*2]+=x; cols[n].x[r*2+1]+=y;
                 high[n/2].x[2*(n%2)+r]=pairbf(x,y);
                 low[n/2].x[2*(n%2)+r]=pairbf(x-__bfloat162float(__float2bfloat16(x)),y-__bfloat162float(__float2bfloat16(y)));
@@ -374,7 +392,7 @@ __global__ void exact(const bf* Q,const bf* K,const bf* V,const int* ids,
             for(int j=0;j<2;j++){float z; asm("div.full.f32 %0,%1,%2;":"=f"(z):"f"(out[n].x[2*r+j]),"f"(s)); E[idx*128+n*8+pair*2+j]=z;}
     }
     int valid=__syncthreads_and(all_ok);
-    if(!threadIdx.x)bad[h*72+t]=!valid;
+    if(!threadIdx.x)bad[h*tiles+t]=!valid;
     if(valid && !has_anchor){
         const uint4* first=reinterpret_cast<const uint4*>(summaries)+h*((p+15)/16)*summary_words;
         for(int i=threadIdx.x;i<summary_words;i+=128){
@@ -383,7 +401,7 @@ __global__ void exact(const bf* Q,const bf* K,const bf* V,const int* ids,
         }
         asm volatile("cp.async.commit_group;":::"memory");
     }
-    if(valid)tailops::tail(Q,summaries,nullptr,nullptr,ids,O,basis,E,L,pool,p,p,count,mask,has_anchor);
+    if(valid)tailops::tail<transfer>(Q,summaries,nullptr,nullptr,ids,O,basis,E,L,pool,p,p,count,mask,has_anchor,log_sizes);
     else asm volatile("cp.async.wait_group 0;":::"memory");
 }
 template<bool has_anchor,bool variable>
@@ -459,17 +477,19 @@ extern "C" int commit_fixed15(const void* kg,const void* vg,void* k,void* v,void
 
 // Pack the current 72 pages and the representative summary for this call.
 using halfbits=unsigned short;
-template<bool PackedK>
-__device__ __forceinline__ void copy_frag(const uint4* k,const uint4* v,uint4* pk,uint4* pv,int first,int id) {
+template<bool PackedK, bool Transfer=false>
+__device__ __forceinline__ void copy_frag(const uint4* k,const uint4* v,uint4* pk,uint4* pv,int first,int id,int heads=12,const int* starts=nullptr,const int* lengths=nullptr) {
     __shared__ __align__(16) halfbits keys[16][136],values[16][136];
-    int page=first+id/48, head=id%12, strip=id/12%4;
+    int page=first+id/(4*heads), head=id%heads, strip=id/heads%4;
     int t=threadIdx.x, lane=t%32;
     #pragma unroll
     for(int i=t;i<256;i+=128) {
         int row=i/16,col=i%16;
-        int src=(((page*64+strip*16+row)*12+head)*16+col);
-        if constexpr (!PackedK) *reinterpret_cast<uint4*>(&keys[row][col*8])=k[src];
-        *reinterpret_cast<uint4*>(&values[row][col*8])=v[src];
+        int token=strip*16+row;
+        bool valid=!Transfer || token<lengths[page];
+        int src=((((Transfer?starts[page]:page*64)+token)*heads+head)*16+col);
+        if constexpr (!PackedK) *reinterpret_cast<uint4*>(&keys[row][col*8])=valid?k[src]:make_uint4(0,0,0,0);
+        *reinterpret_cast<uint4*>(&values[row][col*8])=valid?v[src]:make_uint4(0,0,0,0);
     }
     __syncthreads();
     #pragma unroll
@@ -480,20 +500,31 @@ __device__ __forceinline__ void copy_frag(const uint4* k,const uint4* v,uint4* p
         uint4 a,b;
         if constexpr (!PackedK) asm("ldmatrix.sync.aligned.m8n8.x4.shared.b16 {%0,%1,%2,%3},[%4];":"=r"(a.x),"=r"(a.y),"=r"(a.z),"=r"(a.w):"r"(ka));
         asm("ldmatrix.sync.aligned.m8n8.x4.trans.shared.b16 {%0,%1,%2,%3},[%4];":"=r"(b.x),"=r"(b.y),"=r"(b.z),"=r"(b.w):"r"(va));
-        int base=(page*12+head)*1024;
+        int base=(page*heads+head)*1024;
         if constexpr (!PackedK) pk[base+(j/32)*128+strip*32+lane]=a;
         pv[base+strip*256+j]=b;
     }
 }
 
-template<bool ReuseHistory, bool PackedK=false>
+__global__ void pack_transfer(const uint4* k,const uint4* v,uint4* pk,uint4* pv,const int* starts,const int* lengths,int first,int heads) {
+    copy_frag<false,true>(k,v,pk,pv,first,blockIdx.x,heads,starts,lengths);
+}
+extern "C" int transfer_pack(const uint4* k,const uint4* v,uint4* pk,uint4* pv,const int* starts,const int* lengths,int first,int pages,int heads,cudaStream_t stream) {
+    pack_transfer<<<(pages-first)*heads*4,128,0,stream>>>(k,v,pk,pv,starts,lengths,first,heads);
+    return cudaGetLastError();
+}
+template<bool ReuseHistory, bool PackedK=false, bool Transfer=false>
 __device__ __forceinline__ void prepare_tiles(const uint4* k,const uint4* v,uint4* pk,uint4* pv,
                         const uint4* reps,const uint4* mean,const halfbits* detail,
-                        uint4* summary,int pages,int hp) {
+                        uint4* summary,int pages,int hp,int first_page=0,int heads=12,const int* starts=nullptr,const int* lengths=nullptr) {
     int id=blockIdx.x, t=threadIdx.x,tiles=(pages+15)/16;
-    if(id<72*48){copy_frag<PackedK>(k,v,pk,pv,pages-72,id);return;}
-    id-=72*48;
-    int first=ReuseHistory ? (pages-72)/16 : 0;
+    int dirty=Transfer?(pages-first_page)*heads*4:72*48;
+    if(id<dirty){
+        copy_frag<PackedK,Transfer>(k,v,pk,pv,Transfer?first_page:pages-72,id,heads,starts,lengths);
+        return;
+    }
+    id-=dirty;
+    int first=Transfer?first_page/16:(ReuseHistory ? (pages-72)/16 : 0);
     int active=tiles-first;
     int h=id/(active*5),tile=first+id/5%active,strip=id%5;
     uint4* dst=summary+(h*tiles+tile)*1328;
@@ -574,5 +605,41 @@ extern "C" int prepare_v_fixed15(const uint4* k,const uint4* v,uint4* pk,uint4* 
     int blocks=72*48+12*tiles*5;
     if(reuse) prepare_packed_k<true><<<blocks,128,0,stream>>>(k,v,pk,pv,reps,mean,detail,summary,pages,hp);
     else prepare_packed_k<false><<<blocks,128,0,stream>>>(k,v,pk,pv,reps,mean,detail,summary,pages,hp);
+    return cudaGetLastError();
+}
+
+extern "C" int transfer_attention(const bf* q,const bf* k,const bf* v,const int* ids,
+        bf* out,const bf* summary,const bf* basis,int* flags,const int* lengths,
+        const float* log_sizes,int heads,int tiles,int pages,int count,cudaStream_t stream) {
+    constexpr int shared_bytes=2656*16+(8192+64)*4;
+    auto status=cudaFuncSetAttribute(exact<false,true,true>,cudaFuncAttributeMaxDynamicSharedMemorySize,shared_bytes);
+    if(status!=cudaSuccess)return status;
+    exact<false,true,true><<<dim3(tiles,heads),128,shared_bytes,stream>>>(q,k,v,ids,out,summary,basis,flags,
+        pages,count,lengths,log_sizes);
+    return cudaGetLastError();
+}
+
+extern "C" int transfer_scaled_attention(const bf* q,const bf* k,const bf* v,const int* ids,
+        bf* out,const bf* summary,const bf* basis,int* flags,const int* lengths,
+        const float* log_sizes,const float* own_max,int heads,int tiles,int pages,int count,cudaStream_t stream) {
+    constexpr int shared_bytes=2656*16+(8192+64)*4;
+    auto status=cudaFuncSetAttribute(exact<false,true,true,true>,cudaFuncAttributeMaxDynamicSharedMemorySize,shared_bytes);
+    if(status!=cudaSuccess)return status;
+    exact<false,true,true,true><<<dim3(tiles,heads),128,shared_bytes,stream>>>(q,k,v,ids,out,summary,basis,flags,
+        pages,count,lengths,log_sizes,own_max);
+    return cudaGetLastError();
+}
+
+
+__global__ void transfer_encode_kernel(const uint4* k,const uint4* v,uint4* pk,uint4* pv,
+        const uint4* keys,const uint4* mean,const halfbits* detail,uint4* summary,
+        const int* starts,const int* lengths,int first,int pages,int heads){
+    prepare_tiles<false,false,true>(k,v,pk,pv,keys,mean,detail,summary,pages,pages,first,heads,starts,lengths);
+}
+extern "C" int transfer_encode(const uint4* k,const uint4* v,uint4* pk,uint4* pv,
+        const uint4* keys,const uint4* mean,const halfbits* detail,uint4* summary,
+        const int* starts,const int* lengths,int first,int pages,int heads,cudaStream_t stream){
+    int blocks=heads*((pages-first)*4+5*((pages+15)/16-first/16));
+    transfer_encode_kernel<<<blocks,128,0,stream>>>(k,v,pk,pv,keys,mean,detail,summary,starts,lengths,first,pages,heads);
     return cudaGetLastError();
 }

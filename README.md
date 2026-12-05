@@ -14,6 +14,8 @@ bash local_setup/run.sh reproduction/vbench_current/default_policy.py --embeddin
 
 [默认生成入口](reproduction/vbench_current/default_policy.py) · [主消融表](profiling/module_ablation/RESULTS.zh.md)
 
+LongLive 2.0 5B 和 CausVid-Plus 14B 的迁移实验按各自主干重新标定摘要、Risk、补偿、预算和集合纠偏。[标定与推理入口](reproduction/model_transfer/README.zh.md)
+
 ## H200 内核与验收结果
 
 intersection 在 H200 上可选用 SM90 普通加载或 TMA 加载，两者共用原有路由、摘要和训练权重。按 24 种配额的 812 次调用加权，TMA attention 相对同卡 Dense 加速 **3.152×**，达到按 Dense 实测吞吐折算的理论加速的 **90.8%**。在 `horse_field`（seed 101，105 帧）中，TMA 相对 Dense 的纯生成加速为 **1.234×**，计入 VAE 为 **1.144×**。两种新内核生成的完整 latent 逐位一致。[内核源码](local_experiments/video_runtime_v1/sm90_attention.py) · [验收报告与逐帧指标](artifacts/sm90_kernel_20261201/REPORT.zh.md) · [Dense、旧稀疏实现与 TMA 的并排视频](artifacts/sm90_kernel_20261201/horse_field_s101_9chunks/sm90_s2_w4_st2_tma/early_comparison.mp4)

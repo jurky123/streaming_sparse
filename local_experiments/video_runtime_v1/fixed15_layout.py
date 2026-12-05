@@ -2,7 +2,7 @@ import triton as tr
 import triton.language as tl
 
 @tr.jit
-def pack_range(K,V,PK,PV,START):
+def pack_range(K,V,PK,PV,START,HEADS:tl.constexpr=12,OFFSETS=None,LENGTHS=None):
     # Use a single specialization for both portions of a wrapped history commit.
     page=tl.program_id(0)+START
     h=tl.program_id(1)
@@ -12,10 +12,18 @@ def pack_range(K,V,PK,PV,START):
     col=8*(i//4%2)+lane//4
     kc=16*(i//256%4)+col;kr=16*(i//1024)+red
     vr=16*(i//2048)+red;vc=16*(i//256%8)+col
-    base=(page*64*12+h)*128
-    dest=(page*12+h)*8192+i
-    tl.store(PK+dest,tl.load(K+base+kc*1536+kr))
-    tl.store(PV+dest,tl.load(V+base+vr*1536+vc))
+    start=page*64 if OFFSETS is None else tl.load(OFFSETS+page)
+    base=(start*HEADS+h)*128
+    dest=(page*HEADS+h)*8192+i
+    if LENGTHS is None:
+        key=tl.load(K+base+kc*HEADS*128+kr)
+        val=tl.load(V+base+vr*HEADS*128+vc)
+    else:
+        length=tl.load(LENGTHS+page)
+        key=tl.load(K+base+kc*HEADS*128+kr,kc<length,0)
+        val=tl.load(V+base+vr*HEADS*128+vc,vr<length,0)
+    tl.store(PK+dest,key)
+    tl.store(PV+dest,val)
 
 @tr.jit
 def encode(KEY,MEAN,DETAIL,OUT,P:tl.constexpr,HP:tl.constexpr,NT:tl.constexpr,DIRECT_MASS:tl.constexpr=False):

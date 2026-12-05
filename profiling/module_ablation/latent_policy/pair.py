@@ -2,11 +2,11 @@
 import numpy as np
 import torch
 
-def proposals(risk,base,reader,own,l,s):
+def proposals(risk,base,reader,own,l,s,anchor_pages=24,current_pages=72,last_layer=29,special_heads=(8,11)):
     page=torch.arange(risk.size(-1),device=risk.device)
-    cur=page>=risk.size(-1)-72
+    cur=page>=risk.size(-1)-current_pages
     actions=[]
-    for region in ((page>=24)&~cur,cur):
+    for region in ((page>=anchor_pages)&~cur,cur):
         rm=base & region & (page!=own[...,None])
         ad=~base & region
         r=risk.masked_fill(~rm,torch.inf).argmin(-1)
@@ -20,20 +20,20 @@ def proposals(risk,base,reader,own,l,s):
     gap=(low-high)/scale
     mean=risk.mean(-1,keepdim=True)
     isreader=((a==a[:,:,2:]) & (r==r[:,:,2:]) & valid[:,:,2:]).float()
-    current=(a>=risk.size(-1)-72).float()
-    head=torch.arange(12,device=risk.device)[:,None,None].expand_as(gap)
+    current=(a>=risk.size(-1)-current_pages).float()
+    head=torch.arange(risk.size(0),device=risk.device)[:,None,None].expand_as(gap)
     feat=torch.stack([torch.ones_like(gap),gap,(high-mean)/scale,isreader,current,
-                      gap*isreader,gap*current,torch.full_like(gap,l/29),
-                      (head==8).float(),(head==11).float()],-1)
+                      gap*isreader,gap*current,torch.full_like(gap,l/last_layer),
+                      (head==special_heads[0]).float(),(head==special_heads[1]).float()],-1)
     return r,a,valid,feat
 
 class Swap:
     def __init__(self,model=None):
         self.model=model;self.target=None;self.option=None;self.record=None;self.counts=None;self.total=0
-    def route(self,risk,m,reader,own,l,s):
+    def route(self,risk,m,reader,own,l,s,*,anchor_pages=24,current_pages=72,last_layer=29,special_heads=(8,11)):
         if self.model is None and self.target is None:return m
         if self.model is None and l!=self.target[0]:return m
-        r,a,ok,f=proposals(risk,m,reader,own,l,s)
+        r,a,ok,f=proposals(risk,m,reader,own,l,s,anchor_pages,current_pages,last_layer,special_heads)
         if self.model is None:
             _,h,t=self.target
             self.record=(f[h,t].tolist(),ok[h,t].tolist())

@@ -112,7 +112,7 @@ def _rep_stats(AUX,PK,MU,DETAIL,BASIS,ST,P:tl.constexpr,KH:tl.constexpr,KP:tl.co
  tl.store(ST+dst_rep*12+rank,var);tl.store(ST+dst_rep*12+8,lib.sqrt_rn(tl.sum(dk*dk,0)));tl.store(ST+dst_rep*12+9,lib.sqrt_rn(tl.sum(dv*dv,0)));tl.store(ST+dst_rep*12+10,sv)
 @torch.no_grad()
 def build(model,k,v,cheap=False,*,three_term_features=False,aligned_aux=False,project_features=False,fuse_stats=False,partial_page=False,feature_page=False,pool_warps=4,match_pool=False,cuda_pool=False,out=None):
- h,p,t,d=k.shape;aux_stride=272 if aligned_aux else 266 if partial_page else 265;aux=torch.empty(h*p*4,aux_stride,device=k.device,dtype=torch.float32);assert (h,t,d)==(12,64,128) and k.dtype==v.dtype==torch.bfloat16 and k.stride(-1)==v.stride(-1)==1
+ h,p,t,d=k.shape;aux_stride=272 if aligned_aux else 266 if partial_page else 265;aux=torch.empty(h*p*4,aux_stride,device=k.device,dtype=torch.float32);assert (t,d)==(64,128) and (not cuda_pool or h==12) and k.dtype==v.dtype==torch.bfloat16 and k.stride(-1)==v.stride(-1)==1
  feat=torch.empty(h,p,64,1 if project_features else 32,device=k.device,dtype=torch.float32);raw=torch.empty(h,p,4,128,device=k.device);pv=torch.empty_like(raw)
  if out is None:
   pk=torch.empty(h,p,4,128,device=k.device,dtype=torch.bfloat16);mu=torch.empty(h,p,128,device=k.device,dtype=torch.bfloat16);detail=torch.empty(h,p,3,8,device=k.device,dtype=torch.bfloat16);stats=torch.empty(h,p,4,12,device=k.device,dtype=torch.bfloat16)
