@@ -1,0 +1,73 @@
+{"file": "bird_flight_919_80_all.json", "lpips": 0.2298795846523717, "psnr": 11.98827241047046, "latent_mse": 0.557803750038147, "latent_mse_from9": 0.9192231297492981, "seconds": 342.2029075184837, "frames": 80, "chunks": 7}
+{"file": "bird_flight_919_80_full.json", "lpips": 0.2347645380999893, "psnr": 11.925683777001632, "latent_mse": 0.5674800276756287, "latent_mse_from9": 0.9318751692771912, "seconds": 144.2676006136462, "frames": 80, "chunks": 7}
+{"file": "bird_flight_919_80_off.json", "lpips": 0.23037270191125572, "psnr": 11.93352631737574, "latent_mse": 0.5611512660980225, "latent_mse_from9": 0.921779453754425, "seconds": 90.81235891021788, "frames": 80, "chunks": 7}
+{"file": "bird_flight_919_80_reader.json", "lpips": 0.23047028703149408, "psnr": 12.030907465988934, "latent_mse": 0.5562257766723633, "latent_mse_from9": 0.9154866337776184, "seconds": 120.28903714939952, "frames": 80, "chunks": 7}
+{"file": "bird_flight_919_80_reader_step1.json", "lpips": 0.22798846825025976, "psnr": 11.988186531238656, "latent_mse": 0.5550750494003296, "latent_mse_from9": 0.9139401316642761, "seconds": 100.43054032232612, "frames": 80, "chunks": 7}
+{"file": "city_walk_721_80_full.json", "lpips": 0.11634921140503138, "psnr": 15.265677224202285, "latent_mse": 0.2740877568721771, "latent_mse_from9": 0.44570431113243103, "seconds": 142.8980181980878, "frames": 80, "chunks": 7}
+{"file": "city_walk_721_80_full.local.json", "sse": 5894099.921056708, "energy": 286335098.31029135, "nmse": 0.020584622548331388}
+{"file": "city_walk_721_80_mass.json", "lpips": 0.13575781253166497, "psnr": 14.93090220470759, "latent_mse": 0.3278566002845764, "latent_mse_from9": 0.5355755090713501, "seconds": 157.55066307354718, "frames": 80, "chunks": 7}
+{"file": "city_walk_721_80_mass.local.json", "sse": 6148801.866836549, "energy": 286335098.31029135, "nmse": 0.021474146561569294}
+{"file": "city_walk_721_80_mean.json", "lpips": 0.16881775120273232, "psnr": 13.947343362716612, "latent_mse": 0.45217105746269226, "latent_mse_from9": 0.7435682415962219, "seconds": 142.6272875284776, "frames": 80, "chunks": 7}
+{"file": "city_walk_721_80_mean.local.json", "sse": 7354967.291130881, "energy": 286335098.31029135, "nmse": 0.0256865726015906}
+{"file": "city_walk_721_80_mean_tail.json", "lpips": 0.15867761764675378, "psnr": 14.221946648465773, "latent_mse": 0.4124060869216919, "latent_mse_from9": 0.674200713634491, "seconds": 144.71793911233544, "frames": 80, "chunks": 7}
+{"file": "city_walk_721_80_mean_tail.local.json", "sse": 6726067.59272377, "energy": 286335098.31029135, "nmse": 0.023490196040986094}
+{"file": "city_walk_721_80_no_tail.json", "lpips": 0.13419908108189701, "psnr": 14.332040067857166, "latent_mse": 0.37408724427223206, "latent_mse_from9": 0.6049637794494629, "seconds": 157.26194468326867, "frames": 80, "chunks": 7}
+{"file": "city_walk_721_80_no_tail.local.json", "sse": 14530823.152868459, "energy": 286335098.31029135, "nmse": 0.05074761438125169}
+{"file": "city_walk_721_80_off.json", "lpips": 0.11246985953766853, "psnr": 15.385014079988956, "latent_mse": 0.2653154730796814, "latent_mse_from9": 0.4333677291870117, "seconds": 90.69780180230737, "frames": 80, "chunks": 7}
+{"file": "city_walk_721_80_off.local.json", "sse": 5890256.229718635, "energy": 286335098.31029135, "nmse": 0.020571198796368196}
+{"file": "city_walk_721_80_whole_window.json", "lpips": 0.11032142112962902, "psnr": 15.557256090262456, "latent_mse": 0.2567981481552124, "latent_mse_from9": 0.42110803723335266, "seconds": 229.9977325918153, "frames": 80, "chunks": 7}
+{"file": "city_walk_721_80_whole_window.local.json", "sse": 11460491.19484156, "energy": 286335098.31029135, "nmse": 0.040024751637056474}
+{"file": "city_walk_722_480_full.json", "lpips": 0.4693063115235418, "psnr": 9.022617999769713, "latent_mse": 1.3950854539871216, "latent_mse_from9": 1.4969897270202637, "seconds": 1011.5143393594772, "frames": 480, "chunks": 41}
+{"file": "city_walk_722_80_all.json", "lpips": 0.14763946291059254, "psnr": 14.11000409634132, "latent_mse": 0.37514281272888184, "latent_mse_from9": 0.6009613871574402, "seconds": 336.81363740656525, "frames": 80, "chunks": 7}
+{"file": "city_walk_722_80_full.json", "lpips": 0.14983919537626206, "psnr": 14.10250672249386, "latent_mse": 0.37066179513931274, "latent_mse_from9": 0.5923373103141785, "seconds": 142.95051505044103, "frames": 80, "chunks": 7}
+{"file": "city_walk_722_80_full.local.json", "sse": 6808655.858540738, "energy": 286729785.7927894, "nmse": 0.02374589664521683}
+{"file": "city_walk_722_80_mass.json", "lpips": 0.1507348591927439, "psnr": 13.962171851923763, "latent_mse": 0.37903454899787903, "latent_mse_from9": 0.6043395400047302, "seconds": 150.09667519759387, "frames": 80, "chunks": 7}
+{"file": "city_walk_722_80_mass.local.json", "sse": 7056997.3985065045, "energy": 286729785.7927894, "nmse": 0.024612013638535532}
+{"file": "city_walk_722_80_mean.json", "lpips": 0.17968351766467094, "psnr": 13.415433442590853, "latent_mse": 0.456455796957016, "latent_mse_from9": 0.735192060470581, "seconds": 149.08582347258925, "frames": 80, "chunks": 7}
+{"file": "city_walk_722_80_mean.local.json", "sse": 8341614.829755159, "energy": 286729785.7927894, "nmse": 0.029092250763872094}
+{"file": "city_walk_722_80_mean_tail.json", "lpips": 0.16958932809066027, "psnr": 13.555614813783436, "latent_mse": 0.4228675365447998, "latent_mse_from9": 0.677639365196228, "seconds": 146.78076846897602, "frames": 80, "chunks": 7}
+{"file": "city_walk_722_80_mean_tail.local.json", "sse": 7647109.435007686, "energy": 286729785.7927894, "nmse": 0.026670090844813768}
+{"file": "city_walk_722_80_no_tail.json", "lpips": 0.14864369262941182, "psnr": 14.156616284024413, "latent_mse": 0.3938506543636322, "latent_mse_from9": 0.6360141634941101, "seconds": 146.60975404642522, "frames": 80, "chunks": 7}
+{"file": "city_walk_722_80_no_tail.local.json", "sse": 15444140.916301087, "energy": 286729785.7927894, "nmse": 0.05386305044520935}
+{"file": "city_walk_722_80_off.json", "lpips": 0.14707458482589572, "psnr": 14.13139824567365, "latent_mse": 0.3703821897506714, "latent_mse_from9": 0.5919090509414673, "seconds": 92.1047752359882, "frames": 80, "chunks": 7}
+{"file": "city_walk_722_80_off.local.json", "sse": 6803292.467783449, "energy": 286729785.7927894, "nmse": 0.02372719126118266}
+{"file": "city_walk_722_80_reader.json", "lpips": 0.15260856412351131, "psnr": 14.076674737102206, "latent_mse": 0.381196528673172, "latent_mse_from9": 0.6094863414764404, "seconds": 118.75454079266638, "frames": 80, "chunks": 7}
+{"file": "city_walk_722_80_reader_step1.json", "lpips": 0.14715311313048005, "psnr": 14.236303539524007, "latent_mse": 0.3626725971698761, "latent_mse_from9": 0.580620527267456, "seconds": 104.90433859173208, "frames": 80, "chunks": 7}
+{"file": "city_walk_722_80_whole_window.json", "lpips": 0.161534530390054, "psnr": 13.956896672300621, "latent_mse": 0.3865739405155182, "latent_mse_from9": 0.6354935765266418, "seconds": 221.49011004529893, "frames": 80, "chunks": 7}
+{"file": "city_walk_722_80_whole_window.local.json", "sse": 12392075.442172296, "energy": 286729785.7927894, "nmse": 0.04321865413427142}
+{"file": "short_721_721_80_full.json", "lpips": 0.11468252197373659, "psnr": 13.776324594051154, "latent_mse": 0.39267203211784363, "latent_mse_from9": 0.6796157956123352, "seconds": 143.4879802139476, "frames": 80, "chunks": 7}
+{"file": "short_721_721_80_full.local.json", "sse": 4014894.114303134, "energy": 257789502.2197215, "nmse": 0.015574311908485407}
+{"file": "short_721_721_80_mass.json", "lpips": 0.11283924835734069, "psnr": 13.862048496709104, "latent_mse": 0.37087005376815796, "latent_mse_from9": 0.6413727402687073, "seconds": 150.51176218036562, "frames": 80, "chunks": 7}
+{"file": "short_721_721_80_mass.local.json", "sse": 4144934.95641399, "energy": 257789502.2197215, "nmse": 0.016078757748952635}
+{"file": "short_721_721_80_mean.json", "lpips": 0.11793819949962199, "psnr": 13.752666154198911, "latent_mse": 0.38609713315963745, "latent_mse_from9": 0.6681482791900635, "seconds": 142.58812173549086, "frames": 80, "chunks": 7}
+{"file": "short_721_721_80_mean.local.json", "sse": 5241808.217944444, "energy": 257789502.2197215, "nmse": 0.02033367601399338}
+{"file": "short_721_721_80_mean_tail.json", "lpips": 0.11343852169811726, "psnr": 13.909301552829207, "latent_mse": 0.3396390378475189, "latent_mse_from9": 0.5866012573242188, "seconds": 145.35242732148618, "frames": 80, "chunks": 7}
+{"file": "short_721_721_80_mean_tail.local.json", "sse": 4704649.237177471, "energy": 257789502.2197215, "nmse": 0.01824996439601936}
+{"file": "short_721_721_80_no_tail.json", "lpips": 0.09561402890831232, "psnr": 14.456011737479672, "latent_mse": 0.2622499465942383, "latent_mse_from9": 0.4438358545303345, "seconds": 145.64091091509908, "frames": 80, "chunks": 7}
+{"file": "short_721_721_80_no_tail.local.json", "sse": 12332560.052038016, "energy": 257789502.2197215, "nmse": 0.04783965190920232}
+{"file": "short_721_721_80_off.json", "lpips": 0.11267697436269372, "psnr": 13.873565286489914, "latent_mse": 0.3789385259151459, "latent_mse_from9": 0.6554493308067322, "seconds": 90.27749930135906, "frames": 80, "chunks": 7}
+{"file": "short_721_721_80_off.local.json", "sse": 4010154.2758693015, "energy": 257789502.2197215, "nmse": 0.015555925440483337}
+{"file": "short_721_721_80_whole_window.json", "lpips": 0.09801943160127849, "psnr": 14.402990469254338, "latent_mse": 0.2511141300201416, "latent_mse_from9": 0.4315733313560486, "seconds": 222.1598875876516, "frames": 80, "chunks": 7}
+{"file": "short_721_721_80_whole_window.local.json", "sse": 7641550.028412023, "energy": 257789502.2197215, "nmse": 0.02964259584899197}
+{"file": "short_721_722_80_all.json", "lpips": 0.1193805334623903, "psnr": 12.754869676299363, "latent_mse": 0.32951945066452026, "latent_mse_from9": 0.5482746958732605, "seconds": 342.0588272595778, "frames": 80, "chunks": 7}
+{"file": "short_721_722_80_full.json", "lpips": 0.12079589515924453, "psnr": 12.820226964179724, "latent_mse": 0.3348568081855774, "latent_mse_from9": 0.560337245464325, "seconds": 142.9310548240319, "frames": 80, "chunks": 7}
+{"file": "short_721_722_80_full.local.json", "sse": 4426402.672919973, "energy": 265997270.73769268, "nmse": 0.01664078229315733}
+{"file": "short_721_722_80_mass.json", "lpips": 0.11713781082071364, "psnr": 12.841827262355057, "latent_mse": 0.3173806667327881, "latent_mse_from9": 0.5308541655540466, "seconds": 149.87906314898282, "frames": 80, "chunks": 7}
+{"file": "short_721_722_80_mass.local.json", "sse": 4561235.362441225, "energy": 265997270.73769268, "nmse": 0.017147677304325374}
+{"file": "short_721_722_80_mean.json", "lpips": 0.13284090072847904, "psnr": 12.579584430521951, "latent_mse": 0.35972458124160767, "latent_mse_from9": 0.6009347438812256, "seconds": 143.99198692757636, "frames": 80, "chunks": 7}
+{"file": "short_721_722_80_mean.local.json", "sse": 5820490.350101615, "energy": 265997270.73769268, "nmse": 0.021881767184902295}
+{"file": "short_721_722_80_mean_tail.json", "lpips": 0.12631166172213854, "psnr": 12.825359030827915, "latent_mse": 0.33599334955215454, "latent_mse_from9": 0.5671122670173645, "seconds": 145.06479667220265, "frames": 80, "chunks": 7}
+{"file": "short_721_722_80_mean_tail.local.json", "sse": 5163429.540383459, "energy": 265997270.73769268, "nmse": 0.019411588419925033}
+{"file": "short_721_722_80_no_tail.json", "lpips": 0.13981714425608516, "psnr": 12.673561908139938, "latent_mse": 0.379056841135025, "latent_mse_from9": 0.626206636428833, "seconds": 146.25187064427882, "frames": 80, "chunks": 7}
+{"file": "short_721_722_80_no_tail.local.json", "sse": 13061619.404665027, "energy": 265997270.73769268, "nmse": 0.04910433617774016}
+{"file": "short_721_722_80_off.json", "lpips": 0.12319594086147845, "psnr": 12.61849641166174, "latent_mse": 0.34793776273727417, "latent_mse_from9": 0.5797263979911804, "seconds": 91.4927733456716, "frames": 80, "chunks": 7}
+{"file": "short_721_722_80_off.local.json", "sse": 4417702.534867588, "energy": 265997270.73769268, "nmse": 0.016608074671653334}
+{"file": "short_721_722_80_reader.json", "lpips": 0.12336571400519461, "psnr": 12.635645036721332, "latent_mse": 0.34818410873413086, "latent_mse_from9": 0.5836280584335327, "seconds": 120.16097126994282, "frames": 80, "chunks": 7}
+{"file": "short_721_722_80_reader_step1.json", "lpips": 0.12570222965441644, "psnr": 12.669670966055694, "latent_mse": 0.3466540575027466, "latent_mse_from9": 0.5788147449493408, "seconds": 100.67176782060415, "frames": 80, "chunks": 7}
+{"file": "short_721_722_80_whole_window.json", "lpips": 0.1336530029773712, "psnr": 12.659117114744902, "latent_mse": 0.3511558473110199, "latent_mse_from9": 0.5845779180526733, "seconds": 221.19282861985266, "frames": 80, "chunks": 7}
+{"file": "short_721_722_80_whole_window.local.json", "sse": 8581992.281971041, "energy": 265997270.73769268, "nmse": 0.03226345991509809}
+{"file": "snow_ski_919_80_all.json", "lpips": 0.19357894929125904, "psnr": 10.756805169610086, "latent_mse": 0.650557816028595, "latent_mse_from9": 1.071044683456421, "seconds": 342.72082846518606, "frames": 80, "chunks": 7}
+{"file": "snow_ski_919_80_full.json", "lpips": 0.1963584974873811, "psnr": 10.70929380420925, "latent_mse": 0.6564814448356628, "latent_mse_from9": 1.0793997049331665, "seconds": 143.72951291222125, "frames": 80, "chunks": 7}
+{"file": "snow_ski_919_80_off.json", "lpips": 0.19289942691102624, "psnr": 10.898360143415333, "latent_mse": 0.625324010848999, "latent_mse_from9": 1.0273313522338867, "seconds": 90.55523366387933, "frames": 80, "chunks": 7}
+{"file": "snow_ski_919_80_reader.json", "lpips": 0.1984338201349601, "psnr": 10.741326884443216, "latent_mse": 0.656735897064209, "latent_mse_from9": 1.079655647277832, "seconds": 119.0521353604272, "frames": 80, "chunks": 7}
+{"file": "snow_ski_919_80_reader_step1.json", "lpips": 0.19405419272370636, "psnr": 10.762636220246378, "latent_mse": 0.651732861995697, "latent_mse_from9": 1.073406457901001, "seconds": 100.4442390780896, "frames": 80, "chunks": 7}

@@ -1,0 +1,114 @@
+{
+  "groups": {
+    "all": {
+      "n": 288,
+      "percent_relative_step_end_mse_reduction": {
+        "old_refit_gain": -0.014107142300498612,
+        "paired_rank_at_old_gate": 0.02611723092551858,
+        "gain": 0.061421483586850706,
+        "oracle": 0.21606008192277198
+      }
+    },
+    "step_0": {
+      "n": 72,
+      "percent_relative_step_end_mse_reduction": {
+        "old_refit_gain": -0.00974621450299145,
+        "paired_rank_at_old_gate": 0.15550922107736959,
+        "gain": 0.25321353147042863,
+        "oracle": 0.6627435626999313
+      }
+    },
+    "step_1": {
+      "n": 72,
+      "percent_relative_step_end_mse_reduction": {
+        "old_refit_gain": -0.03826845248917707,
+        "paired_rank_at_old_gate": -0.043389536867566095,
+        "gain": 0.002260984806275506,
+        "oracle": 0.1435499926602988
+      }
+    },
+    "step_2": {
+      "n": 72,
+      "percent_relative_step_end_mse_reduction": {
+        "old_refit_gain": -0.0186849333307341,
+        "paired_rank_at_old_gate": -0.018614038132953082,
+        "gain": -0.020403022712441307,
+        "oracle": 0.034656552092568606
+      }
+    },
+    "step_3": {
+      "n": 72,
+      "percent_relative_step_end_mse_reduction": {
+        "old_refit_gain": 0.010271031120908164,
+        "paired_rank_at_old_gate": 0.010963277625223906,
+        "gain": 0.010614440783139972,
+        "oracle": 0.023290220238289253
+      }
+    },
+    "layer_7": {
+      "n": 96,
+      "percent_relative_step_end_mse_reduction": {
+        "old_refit_gain": 0.07268461670972745,
+        "paired_rank_at_old_gate": 0.10838284267358875,
+        "gain": 0.10994481008005545,
+        "oracle": 0.27673028352147677
+      }
+    },
+    "layer_8": {
+      "n": 96,
+      "percent_relative_step_end_mse_reduction": {
+        "old_refit_gain": -0.0406896605731099,
+        "paired_rank_at_old_gate": -0.04340273931668904,
+        "gain": 0.018326206305878362,
+        "oracle": 0.2030948844601169
+      }
+    },
+    "other_sampled_layers": {
+      "n": 96,
+      "percent_relative_step_end_mse_reduction": {
+        "old_refit_gain": -0.07431638303811339,
+        "paired_rank_at_old_gate": 0.013371589419656028,
+        "gain": 0.055993434374618276,
+        "oracle": 0.16835507778672232
+      }
+    }
+  },
+  "held_out_scenes": {
+    "forest_run": {
+      "n": 72,
+      "percent_relative_step_end_mse_reduction": {
+        "old_refit_gain": -0.036571942966904275,
+        "paired_rank_at_old_gate": 0.01440344798253454,
+        "gain": 0.024918450668536363,
+        "oracle": 0.13005207506528343
+      }
+    },
+    "kitchen_cook": {
+      "n": 72,
+      "percent_relative_step_end_mse_reduction": {
+        "old_refit_gain": -0.03885495265573398,
+        "paired_rank_at_old_gate": 0.0765626234180223,
+        "gain": 0.08160306037338998,
+        "oracle": 0.289565894713844
+      }
+    },
+    "pottery": {
+      "n": 72,
+      "percent_relative_step_end_mse_reduction": {
+        "old_refit_gain": 0.07420126192164299,
+        "paired_rank_at_old_gate": 0.07734262188531707,
+        "gain": 0.09054177953299317,
+        "oracle": 0.2770350363987433
+      }
+    },
+    "river_boat": {
+      "n": 72,
+      "percent_relative_step_end_mse_reduction": {
+        "old_refit_gain": -0.05520293550099919,
+        "paired_rank_at_old_gate": -0.06383976958379958,
+        "gain": 0.048622643772483314,
+        "oracle": 0.16758732151321729
+      }
+    }
+  }
+}

@@ -92,3 +92,11 @@ A100 SXM4 80GB，森林和厨房各两个 seed。第 1 个稀疏层使用每步�
 14B 单独启用历史打包缓存时，在 PCIe 上四条轨迹的两窗口兑现率也分别达到 89.91% 和 92.05%，80 次局部输出及回退标志与原多头 SM80 逐位相同。5B 使用新缩放生成四条 157 帧视频时，相对 Dense 的平均 LPIPS 从 0.09172 到 0.09140，同输入的新旧稀疏视频之间为 0.03689。这些开关默认关闭。
 
 一次独立的森林视频全层复核中，在相同输入上分别记录所有稀疏层的 SM80 及 Dense CUDA 时间，首稀疏／满窗的兑现率为 5B 86.48%／87.76%（每窗 145 次），14B 88.56%／90.40%（每窗 390 次）。14B 四条 93 帧轨迹的全片 LPIPS 对 Dense 从 0.16328 变为 0.16163，两条改善，两条变差。新旧多头 SM80 之间的 LPIPS 平均 0.07693，最高 0.12299。
+
+### 迁移模型的纠偏验证与主消融
+
+5B 的开发集选出原七层评分器，四条独立滚窗视频上相对关闭纠偏的平均 ΔLPIPS 为 −0.000362，2/4 改善。14B 在四条开发轨迹上逐层扫描，从 39 个单层中选出九层；四条 93 帧留出视频上九层组合的平均 ΔLPIPS 为 +0.000108，2/4 改善。[5B 留出结果](correction_joint85/longlive/holdout.json) · [14B 逐样本结果](correction_joint85/causvid/scope_results.csv)
+
+模块消融使用原表的 prompt、seed、80／480 帧和配对方式。快照按配置列出已完成的配对数。逐样本 JSONL 中的 file 为运行目录中的原始文件名，局部行保存了 SSE 和 dense 能量。[测试口径](table_dec05/PROTOCOL.zh.md) · [5B 快照](table_dec05/snapshot/longlive.md) · [14B 快照](table_dec05/snapshot/causvid.md)
+
+在原实验机器复跑时，脚本沿用工作区布局 `/home/iflab/models/model_transfer_runs/{table_dec05,correction_joint85}`。把相应目录中的入口脚本放入运行目录，准备模型权重、各模型标定产物、文本 embedding 和两个模型各自的结果子目录；GPU 绑定和 Python 环境在启动 shell 中指定。在 table_dec05 运行目录执行 `bash longlive.sh` 或 `bash causvid.sh` 启动主表，设置 `TABLE_SUPPLEMENT=1` 可运行跨场景与单头分步补充实验。

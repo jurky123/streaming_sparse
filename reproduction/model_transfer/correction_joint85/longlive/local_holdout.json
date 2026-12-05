@@ -1,0 +1,5186 @@
+[
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      2,
+      0,
+      8,
+      7,
+      41
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.012788228303302765
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      2,
+      0,
+      9,
+      8,
+      44
+    ],
+    "old_refit_gain": 0.004065024103265587,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.005666006401148869,
+    "gain": 0.005666006401148869,
+    "fired": true,
+    "uniform": 0.005412305459884535,
+    "oracle": 0.006505885875239147
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      2,
+      0,
+      7,
+      6,
+      38
+    ],
+    "old_refit_gain": 0.00418583949574243,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00987192042059562,
+    "gain": 0.00987192042059562,
+    "fired": true,
+    "uniform": 0.008105297389089914,
+    "oracle": 0.010258132250931692
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      2,
+      1,
+      8,
+      12,
+      54
+    ],
+    "old_refit_gain": 0.000579177857654371,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.000579177857654371,
+    "gain": 0.000579177857654371,
+    "fired": true,
+    "uniform": -0.002277568849024567,
+    "oracle": 0.000579177857654371
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      2,
+      1,
+      29,
+      9,
+      7
+    ],
+    "old_refit_gain": 4.6411036844162906e-07,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 4.6411036844162906e-07,
+    "gain": 4.6411036844162906e-07,
+    "fired": true,
+    "uniform": 4.0747475886707306e-08,
+    "oracle": 4.6411036844162906e-07
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      2,
+      1,
+      7,
+      11,
+      51
+    ],
+    "old_refit_gain": -7.884654893382314e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -7.884654893382314e-05,
+    "gain": -7.884654893382314e-05,
+    "fired": true,
+    "uniform": -0.0007349374074927855,
+    "oracle": 0
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      2,
+      2,
+      8,
+      17,
+      67
+    ],
+    "old_refit_gain": 0.0015689078701647773,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0015689078701647773,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0015689078701647773
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      2,
+      2,
+      5,
+      14,
+      58
+    ],
+    "old_refit_gain": -8.674415856329507e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -8.674415856329507e-05,
+    "gain": -8.674415856329507e-05,
+    "fired": true,
+    "uniform": 0.0004221508620135698,
+    "oracle": 0.001073196981212551
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      2,
+      2,
+      7,
+      16,
+      64
+    ],
+    "old_refit_gain": 0.0006075709266724837,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0006075709266724837,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0006075709266724837
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      2,
+      3,
+      8,
+      22,
+      80
+    ],
+    "old_refit_gain": -0.0006522438881432079,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0006522438881432079,
+    "gain": -0.0006522438881432079,
+    "fired": true,
+    "uniform": -0.0006366104159022895,
+    "oracle": 0
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      2,
+      3,
+      12,
+      2,
+      92
+    ],
+    "old_refit_gain": 7.7557369321395e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 7.7557369321395e-05,
+    "gain": 7.7557369321395e-05,
+    "fired": true,
+    "uniform": -0.0002938581024621038,
+    "oracle": 7.7557369321395e-05
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      2,
+      3,
+      7,
+      21,
+      77
+    ],
+    "old_refit_gain": -0.00018968364065513114,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00018968364065513114,
+    "gain": -0.00018968364065513114,
+    "fired": true,
+    "uniform": -0.00023562243272195904,
+    "oracle": 0
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      3,
+      0,
+      8,
+      10,
+      48
+    ],
+    "old_refit_gain": 0.00232140629097692,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00232140629097692,
+    "gain": 0.00232140629097692,
+    "fired": true,
+    "uniform": 0.0019341645555752001,
+    "oracle": 0.0024923545135043753
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      3,
+      0,
+      12,
+      14,
+      60
+    ],
+    "old_refit_gain": -0.0008233685594872922,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 7.387327070376594e-05,
+    "gain": 7.387327070376594e-05,
+    "fired": true,
+    "uniform": -0.00019924850894976177,
+    "oracle": 0.00015174976193424097
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      3,
+      0,
+      7,
+      9,
+      45
+    ],
+    "old_refit_gain": 0.0012819464779426355,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0012819464779426355,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0012819464779426355
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      3,
+      1,
+      8,
+      15,
+      61
+    ],
+    "old_refit_gain": -8.655931217252108e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -3.858791329114478e-05,
+    "gain": -3.858791329114478e-05,
+    "fired": true,
+    "uniform": 0.00046200957540174403,
+    "oracle": 0.001511175951668898
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      3,
+      1,
+      4,
+      11,
+      49
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.001757929189933778
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      3,
+      1,
+      7,
+      14,
+      58
+    ],
+    "old_refit_gain": -0.00024019706069178872,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0010066761146386941,
+    "gain": 0.0010066761146386941,
+    "fired": true,
+    "uniform": 0.0002505571887718393,
+    "oracle": 0.0010066761146386941
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      3,
+      2,
+      8,
+      20,
+      74
+    ],
+    "old_refit_gain": -0.0004483500407694792,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0005783698347886644,
+    "gain": -0.0005783698347886644,
+    "fired": true,
+    "uniform": -0.0005302617056128031,
+    "oracle": 0
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      3,
+      2,
+      9,
+      21,
+      77
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.00037741252085583295
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      3,
+      2,
+      7,
+      19,
+      71
+    ],
+    "old_refit_gain": -2.1976574671807236e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00023286957784674143,
+    "gain": -0.00023286957784674143,
+    "fired": true,
+    "uniform": -0.00018988349662006727,
+    "oracle": 0
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      3,
+      3,
+      8,
+      1,
+      87
+    ],
+    "old_refit_gain": 5.2343090770115555e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 5.2343090770115555e-05,
+    "gain": 5.2343090770115555e-05,
+    "fired": true,
+    "uniform": 0.0001613367509070391,
+    "oracle": 0.00038330142597624983
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      3,
+      3,
+      29,
+      22,
+      40
+    ],
+    "old_refit_gain": -6.713353604490766e-07,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -6.713353604490766e-07,
+    "gain": -6.713353604490766e-07,
+    "fired": true,
+    "uniform": -3.39304393961191e-07,
+    "oracle": 1.5997767495509308e-07
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      3,
+      3,
+      7,
+      0,
+      84
+    ],
+    "old_refit_gain": 7.981642800838562e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 4.839413942685333e-05,
+    "gain": 4.839413942685333e-05,
+    "fired": true,
+    "uniform": 5.886823562069743e-05,
+    "oracle": 7.981642800838562e-05
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      4,
+      0,
+      8,
+      13,
+      55
+    ],
+    "old_refit_gain": -0.0013064461140759372,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0013064461140759372,
+    "gain": -0.0013064461140759372,
+    "fired": true,
+    "uniform": -1.768306771795158e-05,
+    "oracle": 0.0006759125549617227
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      4,
+      0,
+      29,
+      10,
+      8
+    ],
+    "old_refit_gain": -1.5656283581632866e-06,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 1.6294221437824354e-06,
+    "gain": 1.6294221437824354e-06,
+    "fired": true,
+    "uniform": -1.6709005202632398e-06,
+    "oracle": 1.6294221437824354e-06
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      4,
+      0,
+      7,
+      12,
+      52
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.00013523596172990317
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      4,
+      1,
+      8,
+      18,
+      68
+    ],
+    "old_refit_gain": 0.0010660764212227906,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0007301839297165438,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0010660764212227906
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      4,
+      1,
+      5,
+      15,
+      59
+    ],
+    "old_refit_gain": -0.0005430229856055371,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0005430229856055371,
+    "gain": -0.0005430229856055371,
+    "fired": true,
+    "uniform": 0.0008571937328175783,
+    "oracle": 0.001898022605044276
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      4,
+      1,
+      7,
+      17,
+      65
+    ],
+    "old_refit_gain": 5.411663314335009e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 5.411663314335009e-05,
+    "gain": 5.411663314335009e-05,
+    "fired": true,
+    "uniform": -0.00018161030602168726,
+    "oracle": 5.411663314335009e-05
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      4,
+      2,
+      8,
+      23,
+      81
+    ],
+    "old_refit_gain": -0.00025798543979002733,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00025798543979002733,
+    "gain": -0.00025798543979002733,
+    "fired": true,
+    "uniform": -0.0002279260596149509,
+    "oracle": 0
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      4,
+      2,
+      12,
+      3,
+      93
+    ],
+    "old_refit_gain": -1.8201274191728754e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -1.8201274191728754e-05,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 6.643218147863587e-05
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      4,
+      2,
+      7,
+      22,
+      78
+    ],
+    "old_refit_gain": -0.00010338934699460762,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00025205542596170097,
+    "gain": -0.00025205542596170097,
+    "fired": true,
+    "uniform": -0.00010054076815697269,
+    "oracle": 5.38224684853905e-05
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      4,
+      3,
+      8,
+      4,
+      94
+    ],
+    "old_refit_gain": -0.00026093034465726826,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00026093034465726826,
+    "gain": -0.00026093034465726826,
+    "fired": true,
+    "uniform": -7.128524584833272e-05,
+    "oracle": 9.060522258056064e-05
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      4,
+      3,
+      4,
+      0,
+      82
+    ],
+    "old_refit_gain": -0.00023529548124984556,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00023529548124984556,
+    "gain": -0.00023529548124984556,
+    "fired": true,
+    "uniform": -0.0001311507341408583,
+    "oracle": 2.498617994779117e-05
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      113,
+      4,
+      3,
+      7,
+      3,
+      91
+    ],
+    "old_refit_gain": -0.00011533334708978061,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00011533334708978061,
+    "gain": -0.00011533334708978061,
+    "fired": true,
+    "uniform": -6.261576244712515e-05,
+    "oracle": 7.722013423215227e-06
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      2,
+      0,
+      8,
+      19,
+      45
+    ],
+    "old_refit_gain": -0.0005870851869651851,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0005870851869651851,
+    "gain": -0.0005870851869651851,
+    "fired": true,
+    "uniform": -0.0030640243080262,
+    "oracle": 0.0019333235048698337
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      2,
+      0,
+      12,
+      23,
+      57
+    ],
+    "old_refit_gain": -0.006110504482155873,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.005446842866569038,
+    "gain": 0.005446842866569038,
+    "fired": true,
+    "uniform": -0.0024414016915143165,
+    "oracle": 0.005446842866569038
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      2,
+      0,
+      7,
+      18,
+      42
+    ],
+    "old_refit_gain": -0.009091764028551042,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.004766716659555281,
+    "gain": 0.004766716659555281,
+    "fired": true,
+    "uniform": 0.003078786180701971,
+    "oracle": 0.013561405911101675
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      2,
+      1,
+      8,
+      0,
+      58
+    ],
+    "old_refit_gain": -0.004154333136943383,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0020624261329714147,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      2,
+      1,
+      4,
+      20,
+      46
+    ],
+    "old_refit_gain": -0.007776757430201885,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.007776757430201885,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      2,
+      1,
+      7,
+      23,
+      55
+    ],
+    "old_refit_gain": -0.006244034260205907,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.006244034260205907,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0022016151233882337
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      2,
+      2,
+      8,
+      5,
+      71
+    ],
+    "old_refit_gain": -0.0038428647356851843,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0038428647356851843,
+    "gain": -0.0038428647356851843,
+    "fired": true,
+    "uniform": -0.0015764216124547266,
+    "oracle": 0
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      2,
+      2,
+      9,
+      6,
+      74
+    ],
+    "old_refit_gain": -0.0014451797969245322,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0014451797969245322,
+    "gain": -0.0014451797969245322,
+    "fired": true,
+    "uniform": -0.00042233699809197917,
+    "oracle": 0.0005703914724866416
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      2,
+      2,
+      7,
+      4,
+      68
+    ],
+    "old_refit_gain": -0.0015855215951437694,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0015855215951437694,
+    "gain": -0.0015855215951437694,
+    "fired": true,
+    "uniform": -0.001054333693052808,
+    "oracle": 0
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      2,
+      3,
+      8,
+      10,
+      84
+    ],
+    "old_refit_gain": 0.0004634631970331104,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0004634631970331104,
+    "gain": 0.0004634631970331104,
+    "fired": true,
+    "uniform": 0.0001951129610953434,
+    "oracle": 0.0004634631970331104
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      2,
+      3,
+      29,
+      7,
+      37
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      2,
+      3,
+      7,
+      9,
+      81
+    ],
+    "old_refit_gain": 4.431313202454427e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 4.431313202454427e-05,
+    "gain": 4.431313202454427e-05,
+    "fired": true,
+    "uniform": 8.285453589884694e-05,
+    "oracle": 0.000396686296543707
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      3,
+      0,
+      8,
+      22,
+      52
+    ],
+    "old_refit_gain": 0.002945247512910759,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.001276584717838865,
+    "gain": -0.001276584717838865,
+    "fired": true,
+    "uniform": 0.0012060994657275574,
+    "oracle": 0.002945247512910759
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      3,
+      0,
+      29,
+      19,
+      5
+    ],
+    "old_refit_gain": -1.7254363641859638e-06,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -2.6614975944074434e-07,
+    "gain": -2.6614975944074434e-07,
+    "fired": true,
+    "uniform": -1.3446300798255039e-06,
+    "oracle": 0
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      3,
+      0,
+      7,
+      21,
+      49
+    ],
+    "old_refit_gain": 6.589860931607876e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.001148627329105429,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 6.589860931607876e-05
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      3,
+      1,
+      8,
+      3,
+      65
+    ],
+    "old_refit_gain": -0.0024104461579131276,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0008358864057174777,
+    "gain": -0.0008358864057174777,
+    "fired": true,
+    "uniform": -0.0005972829083243845,
+    "oracle": 0.0014544838386574518
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      3,
+      1,
+      5,
+      0,
+      56
+    ],
+    "old_refit_gain": 0.002140759609211105,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.002140759609211105,
+    "gain": 0.002140759609211105,
+    "fired": true,
+    "uniform": -0.00020373474353473997,
+    "oracle": 0.002140759609211105
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      3,
+      1,
+      7,
+      2,
+      62
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      3,
+      2,
+      8,
+      8,
+      78
+    ],
+    "old_refit_gain": -0.0011784170408354261,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0011784170408354261,
+    "gain": -0.0011784170408354261,
+    "fired": true,
+    "uniform": -0.0009193437069262596,
+    "oracle": 0
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      3,
+      2,
+      12,
+      12,
+      90
+    ],
+    "old_refit_gain": -0.00045844684549815293,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00046742799362238074,
+    "gain": 0.00046742799362238074,
+    "fired": true,
+    "uniform": 8.783138622952793e-05,
+    "oracle": 0.00046742799362238074
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      3,
+      2,
+      7,
+      7,
+      75
+    ],
+    "old_refit_gain": -0.0013442834316529449,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0013442834316529449,
+    "gain": -0.0013442834316529449,
+    "fired": true,
+    "uniform": -0.0012628958484211734,
+    "oracle": 0
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      3,
+      3,
+      8,
+      13,
+      91
+    ],
+    "old_refit_gain": 0.00012368084623870003,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00012368084623870003,
+    "gain": 0.00012368084623870003,
+    "fired": true,
+    "uniform": 0.00016351334898413714,
+    "oracle": 0.0003691166344762311
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      3,
+      3,
+      4,
+      9,
+      79
+    ],
+    "old_refit_gain": 0.0002059887976200725,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0002059887976200725,
+    "gain": 0.0002059887976200725,
+    "fired": true,
+    "uniform": 0.00012107044720081031,
+    "oracle": 0.0002059887976200725
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      3,
+      3,
+      7,
+      12,
+      88
+    ],
+    "old_refit_gain": 0.00022726148116237774,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00022726148116237774,
+    "gain": 0.00022726148116237774,
+    "fired": true,
+    "uniform": 0.00026919617639197755,
+    "oracle": 0.0004683346505811813
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      4,
+      0,
+      8,
+      1,
+      59
+    ],
+    "old_refit_gain": -0.00023771413435850843,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.003003176787055964,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.003003176787055964
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      4,
+      0,
+      4,
+      21,
+      47
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.005271128920093683
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      4,
+      0,
+      7,
+      0,
+      56
+    ],
+    "old_refit_gain": 0.002620328235197396,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.002620328235197396,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.002620328235197396
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      4,
+      1,
+      8,
+      6,
+      72
+    ],
+    "old_refit_gain": -0.0005865031794468399,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00027544439636781207,
+    "gain": 0.00027544439636781207,
+    "fired": true,
+    "uniform": -0.0001313048068627561,
+    "oracle": 0.00027544439636781207
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      4,
+      1,
+      9,
+      7,
+      75
+    ],
+    "old_refit_gain": 0.001314966850633767,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.001314966850633767,
+    "gain": 0.001314966850633767,
+    "fired": true,
+    "uniform": 0.00019433274066904356,
+    "oracle": 0.001314966850633767
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      4,
+      1,
+      7,
+      5,
+      69
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.00022502132770381704,
+    "fired": true,
+    "uniform": 0.0008452837619103323,
+    "oracle": 0.001268929842617107
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      4,
+      2,
+      8,
+      11,
+      85
+    ],
+    "old_refit_gain": -0.00029302692867781693,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0008923057132563379,
+    "gain": -0.0008923057132563379,
+    "fired": true,
+    "uniform": -0.00039241035861874705,
+    "oracle": 8.101566077913684e-06
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      4,
+      2,
+      29,
+      8,
+      38
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 9.448846751849476e-08
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      4,
+      2,
+      7,
+      10,
+      82
+    ],
+    "old_refit_gain": 9.2151593709066e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 9.2151593709066e-05,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0003048183584346093
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      4,
+      3,
+      8,
+      16,
+      98
+    ],
+    "old_refit_gain": 0.00014595134940620442,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00014595134940620442,
+    "gain": 0.00014595134940620442,
+    "fired": true,
+    "uniform": -9.324473570437863e-05,
+    "oracle": 0.00014595134940620442
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      4,
+      3,
+      5,
+      13,
+      89
+    ],
+    "old_refit_gain": 9.286596298034947e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 9.286596298034947e-05,
+    "gain": 9.286596298034947e-05,
+    "fired": true,
+    "uniform": -8.091128826513939e-05,
+    "oracle": 9.286596298034947e-05
+  },
+  {
+    "scene": "forest_run",
+    "position": [
+      557,
+      4,
+      3,
+      7,
+      15,
+      95
+    ],
+    "old_refit_gain": 6.449570011716263e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 6.449570011716263e-05,
+    "gain": 6.449570011716263e-05,
+    "fired": true,
+    "uniform": -0.00011069443399969443,
+    "oracle": 6.449570011716263e-05
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      2,
+      0,
+      8,
+      7,
+      41
+    ],
+    "old_refit_gain": -0.0013933469874516716,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0013933469874516716,
+    "gain": -0.0013933469874516716,
+    "fired": true,
+    "uniform": 0.004300592919685319,
+    "oracle": 0.016458014169402752
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      2,
+      0,
+      29,
+      4,
+      104
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      2,
+      0,
+      7,
+      6,
+      38
+    ],
+    "old_refit_gain": 0.0013428353636079251,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.05558768351867406,
+    "gain": 0.05558768351867406,
+    "fired": true,
+    "uniform": 0.03048869201506269,
+    "oracle": 0.05558768351867406
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      2,
+      1,
+      8,
+      12,
+      54
+    ],
+    "old_refit_gain": 0.0009937639525749466,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0009937639525749466,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0017825987973448707
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      2,
+      1,
+      5,
+      9,
+      45
+    ],
+    "old_refit_gain": -0.0006535940134383636,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0006535940134383636,
+    "gain": -0.0006535940134383636,
+    "fired": true,
+    "uniform": -9.092493300639556e-05,
+    "oracle": 0.002957039899840979
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      2,
+      1,
+      7,
+      11,
+      51
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": -0.002120982683553058,
+    "fired": true,
+    "uniform": -0.0025227396546519307,
+    "oracle": 0
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      2,
+      2,
+      8,
+      17,
+      67
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.000101581425453825
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      2,
+      2,
+      12,
+      21,
+      79
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      2,
+      2,
+      7,
+      16,
+      64
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      2,
+      3,
+      8,
+      22,
+      80
+    ],
+    "old_refit_gain": -0.00015122430237318504,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00015122430237318504,
+    "gain": -0.00015122430237318504,
+    "fired": true,
+    "uniform": -0.00013953876248938994,
+    "oracle": 0
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      2,
+      3,
+      4,
+      18,
+      68
+    ],
+    "old_refit_gain": -0.00031643414853355485,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00031643414853355485,
+    "gain": -0.00031643414853355485,
+    "fired": true,
+    "uniform": -0.00018245859727351182,
+    "oracle": 0
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      2,
+      3,
+      7,
+      21,
+      77
+    ],
+    "old_refit_gain": -0.0005404119231457974,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0005404119231457974,
+    "gain": -0.0005404119231457974,
+    "fired": true,
+    "uniform": -0.00024310639092010603,
+    "oracle": 0.00027792268275043507
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      3,
+      0,
+      8,
+      10,
+      48
+    ],
+    "old_refit_gain": 0.0009093715078495655,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0009093715078495655,
+    "gain": 0.0009093715078495655,
+    "fired": true,
+    "uniform": 0.00013804720776127593,
+    "oracle": 0.001317504890275295
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      3,
+      0,
+      4,
+      6,
+      36
+    ],
+    "old_refit_gain": -0.00028476232601212055,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00028476232601212055,
+    "gain": -0.00028476232601212055,
+    "fired": true,
+    "uniform": 0.0012566335185950218,
+    "oracle": 0.00459124949534844
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      3,
+      0,
+      7,
+      9,
+      45
+    ],
+    "old_refit_gain": 0.0006477764396261862,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0006477764396261862,
+    "gain": 0.0006477764396261862,
+    "fired": true,
+    "uniform": -0.0006872924150729444,
+    "oracle": 0.0006477764396261862
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      3,
+      1,
+      8,
+      15,
+      61
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0006099431849076406,
+    "fired": true,
+    "uniform": 0.00032300202314351393,
+    "oracle": 0.0006099431849076406
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      3,
+      1,
+      9,
+      16,
+      64
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.00028671636118617945
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      3,
+      1,
+      7,
+      14,
+      58
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": -0.0006502362571567495,
+    "fired": true,
+    "uniform": 0.000148303394901084,
+    "oracle": 0.0012023734150872632
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      3,
+      2,
+      8,
+      20,
+      74
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.00017441041470379673
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      3,
+      2,
+      29,
+      17,
+      27
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 2.3141163219314506e-06
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      3,
+      2,
+      7,
+      19,
+      71
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0002792246142217454
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      3,
+      3,
+      8,
+      1,
+      87
+    ],
+    "old_refit_gain": 0.00015818217804993657,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00015818217804993657,
+    "gain": 0.00015818217804993657,
+    "fired": true,
+    "uniform": 7.547289699458814e-05,
+    "oracle": 0.00015818217804993657
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      3,
+      3,
+      5,
+      22,
+      78
+    ],
+    "old_refit_gain": 7.130634294027814e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 7.130634294027814e-05,
+    "gain": 7.130634294027814e-05,
+    "fired": true,
+    "uniform": 1.6950309267088923e-06,
+    "oracle": 7.130634294027814e-05
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      3,
+      3,
+      7,
+      0,
+      84
+    ],
+    "old_refit_gain": -1.78994731988684e-06,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -1.78994731988684e-06,
+    "gain": -1.78994731988684e-06,
+    "fired": true,
+    "uniform": 2.8236324803517692e-05,
+    "oracle": 5.127795059246841e-05
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      4,
+      0,
+      8,
+      13,
+      55
+    ],
+    "old_refit_gain": 0.004300060578682435,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.004300060578682435,
+    "gain": 0.004300060578682435,
+    "fired": true,
+    "uniform": -0.005470673969094754,
+    "oracle": 0.004300060578682435
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      4,
+      0,
+      5,
+      10,
+      46
+    ],
+    "old_refit_gain": -0.05859047975414604,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.032521803030085755,
+    "gain": -0.032521803030085755,
+    "fired": true,
+    "uniform": -0.037347745527781924,
+    "oracle": 0
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      4,
+      0,
+      7,
+      12,
+      52
+    ],
+    "old_refit_gain": -0.0028161571202060184,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0028161571202060184,
+    "gain": -0.0028161571202060184,
+    "fired": true,
+    "uniform": -0.0285994443650442,
+    "oracle": 0
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      4,
+      1,
+      8,
+      18,
+      68
+    ],
+    "old_refit_gain": 0.0010082010424310776,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0010082010424310776,
+    "gain": 0.0010082010424310776,
+    "fired": true,
+    "uniform": 0.0005916922040452285,
+    "oracle": 0.0010082010424310776
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      4,
+      1,
+      12,
+      22,
+      80
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0005672067641825115
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      4,
+      1,
+      7,
+      17,
+      65
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.000678214008206057
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      4,
+      2,
+      8,
+      23,
+      81
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.00010103446720417817
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      4,
+      2,
+      4,
+      19,
+      69
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.00039823988577770134
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      4,
+      2,
+      7,
+      22,
+      78
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.00014544531570464628
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      4,
+      3,
+      8,
+      4,
+      94
+    ],
+    "old_refit_gain": -4.427901447523414e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -4.427901447523414e-05,
+    "gain": -4.427901447523414e-05,
+    "fired": true,
+    "uniform": -8.690244839746338e-06,
+    "oracle": 0.00013544189923082357
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      4,
+      3,
+      9,
+      5,
+      97
+    ],
+    "old_refit_gain": -0.0001180714484472736,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0001180714484472736,
+    "gain": -0.0001180714484472736,
+    "fired": true,
+    "uniform": -9.997554119654715e-05,
+    "oracle": 2.3472296404258957e-05
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      113,
+      4,
+      3,
+      7,
+      3,
+      91
+    ],
+    "old_refit_gain": -0.0001344639788284289,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0001344639788284289,
+    "gain": -0.0001344639788284289,
+    "fired": true,
+    "uniform": -0.0001818167295476901,
+    "oracle": 0
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      2,
+      0,
+      8,
+      19,
+      45
+    ],
+    "old_refit_gain": 0.01061591493542891,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.01061591493542891,
+    "gain": 0.01061591493542891,
+    "fired": true,
+    "uniform": -0.002507881979139547,
+    "oracle": 0.01061591493542891
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      2,
+      0,
+      4,
+      15,
+      33
+    ],
+    "old_refit_gain": -0.010000562122810112,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.030716919890606088,
+    "gain": 0.030716919890606088,
+    "fired": true,
+    "uniform": 0.016888661133649355,
+    "oracle": 0.030716919890606088
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      2,
+      0,
+      7,
+      18,
+      42
+    ],
+    "old_refit_gain": 0.041391165359506515,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0034608132400684084,
+    "gain": 0.0034608132400684084,
+    "fired": true,
+    "uniform": 0.01950459775918933,
+    "oracle": 0.041391165359506515
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      2,
+      1,
+      8,
+      0,
+      58
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      2,
+      1,
+      9,
+      1,
+      61
+    ],
+    "old_refit_gain": -0.0018915124842817596,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0018915124842817596,
+    "gain": -0.0018915124842817596,
+    "fired": true,
+    "uniform": -0.0015631729855269654,
+    "oracle": 0
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      2,
+      1,
+      7,
+      23,
+      55
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 9.588122054941037e-05
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      2,
+      2,
+      8,
+      5,
+      71
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0005011554007087059
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      2,
+      2,
+      29,
+      2,
+      24
+    ],
+    "old_refit_gain": 2.3080920862865365e-09,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 2.3080920862865365e-09,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 3.1750949785856045e-07
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      2,
+      2,
+      7,
+      4,
+      68
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0006079739493019206
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      2,
+      3,
+      8,
+      10,
+      84
+    ],
+    "old_refit_gain": 0.0001556014228500641,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0001556014228500641,
+    "gain": 0.0001556014228500641,
+    "fired": true,
+    "uniform": 0.00033031306792508536,
+    "oracle": 0.0006232424574837171
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      2,
+      3,
+      5,
+      7,
+      75
+    ],
+    "old_refit_gain": 0.0001991392174257241,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0001991392174257241,
+    "gain": 0.0001991392174257241,
+    "fired": true,
+    "uniform": 0.00020121093708509114,
+    "oracle": 0.00020791161152688362
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      2,
+      3,
+      7,
+      9,
+      81
+    ],
+    "old_refit_gain": 0.0002129236591305746,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0002129236591305746,
+    "gain": 0.0002129236591305746,
+    "fired": true,
+    "uniform": 0.00027645235324006513,
+    "oracle": 0.0005022098619211354
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      3,
+      0,
+      8,
+      22,
+      52
+    ],
+    "old_refit_gain": -0.008537470748100663,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.008537470748100663,
+    "gain": -0.008537470748100663,
+    "fired": true,
+    "uniform": -0.0049793056118209375,
+    "oracle": 0.001100024958466123
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      3,
+      0,
+      5,
+      19,
+      43
+    ],
+    "old_refit_gain": -0.00094864818111701,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00094864818111701,
+    "gain": -0.00094864818111701,
+    "fired": true,
+    "uniform": -0.002578101689751802,
+    "oracle": 0.0003828285372645455
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      3,
+      0,
+      7,
+      21,
+      49
+    ],
+    "old_refit_gain": 0.0042326392553140735,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0042326392553140735,
+    "gain": 0.0042326392553140735,
+    "fired": true,
+    "uniform": -0.0010128937483733236,
+    "oracle": 0.0042326392553140735
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      3,
+      1,
+      8,
+      3,
+      65
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.00561380622237126,
+    "fired": true,
+    "uniform": 0.005397049350116948,
+    "oracle": 0.0063106856620099416
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      3,
+      1,
+      12,
+      7,
+      77
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.00015863964324898887,
+    "fired": true,
+    "uniform": 0.00044041266815714127,
+    "oracle": 0.0007909386817242201
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      3,
+      1,
+      7,
+      2,
+      62
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.00342267462248302
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      3,
+      2,
+      8,
+      8,
+      78
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.00017194099629542665
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      3,
+      2,
+      4,
+      4,
+      66
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0009617163914363542
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      3,
+      2,
+      7,
+      7,
+      75
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0001712700592097719
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      3,
+      3,
+      8,
+      13,
+      91
+    ],
+    "old_refit_gain": 8.625247570604794e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 8.625247570604794e-05,
+    "gain": 8.625247570604794e-05,
+    "fired": true,
+    "uniform": 1.1689631582213176e-05,
+    "oracle": 8.625247570604794e-05
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      3,
+      3,
+      9,
+      14,
+      94
+    ],
+    "old_refit_gain": -0.00023670483113737053,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00023670483113737053,
+    "gain": -0.00023670483113737053,
+    "fired": true,
+    "uniform": -0.00019188957476207004,
+    "oracle": 0
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      3,
+      3,
+      7,
+      12,
+      88
+    ],
+    "old_refit_gain": -5.146541829500718e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -5.146541829500718e-05,
+    "gain": -5.146541829500718e-05,
+    "fired": true,
+    "uniform": -0.0001326777292294808,
+    "oracle": 0
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      4,
+      0,
+      8,
+      1,
+      59
+    ],
+    "old_refit_gain": -0.006569843727914592,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.006569843727914592,
+    "gain": -0.006569843727914592,
+    "fired": true,
+    "uniform": -0.0017755860916961266,
+    "oracle": 0.004142915312265794
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      4,
+      0,
+      9,
+      2,
+      62
+    ],
+    "old_refit_gain": 0.0040194344016779605,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0040194344016779605,
+    "gain": 0.0040194344016779605,
+    "fired": true,
+    "uniform": 0.0028518402320114136,
+    "oracle": 0.0040194344016779605
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      4,
+      0,
+      7,
+      0,
+      56
+    ],
+    "old_refit_gain": -0.0056989214730974805,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0056989214730974805,
+    "gain": -0.0056989214730974805,
+    "fired": true,
+    "uniform": -0.005238883888411799,
+    "oracle": 0
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      4,
+      1,
+      8,
+      6,
+      72
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0013166569587759194,
+    "fired": true,
+    "uniform": 0.0005521448687349554,
+    "oracle": 0.0013166569587759194
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      4,
+      1,
+      29,
+      3,
+      25
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 7.465958849603173e-08
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      4,
+      1,
+      7,
+      5,
+      69
+    ],
+    "old_refit_gain": 0.00021387522792527285,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00021387522792527285,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0005730533814232185
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      4,
+      2,
+      8,
+      11,
+      85
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0006103377994991834
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      4,
+      2,
+      5,
+      8,
+      76
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": -9.107097213695852e-05,
+    "fired": true,
+    "uniform": -1.363264997970158e-05,
+    "oracle": 0.0002561241113865297
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      4,
+      2,
+      7,
+      10,
+      82
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0002382509994744608
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      4,
+      3,
+      8,
+      16,
+      98
+    ],
+    "old_refit_gain": 0.00033205281844748524,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00033205281844748524,
+    "gain": 0.00033205281844748524,
+    "fired": true,
+    "uniform": 0.00012497260154719744,
+    "oracle": 0.00033205281844748524
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      4,
+      3,
+      12,
+      20,
+      0
+    ],
+    "old_refit_gain": 1.7342538291454374e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 1.7342538291454374e-05,
+    "gain": 1.7342538291454374e-05,
+    "fired": true,
+    "uniform": -1.8852980052899135e-05,
+    "oracle": 1.7342538291454374e-05
+  },
+  {
+    "scene": "kitchen_cook",
+    "position": [
+      557,
+      4,
+      3,
+      7,
+      15,
+      95
+    ],
+    "old_refit_gain": 9.673701344458227e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 9.673701344458227e-05,
+    "gain": 9.673701344458227e-05,
+    "fired": true,
+    "uniform": 0.0001252036731597881,
+    "oracle": 0.0001731012221446934
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      2,
+      0,
+      8,
+      7,
+      41
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.026215879595522774
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      2,
+      0,
+      12,
+      11,
+      53
+    ],
+    "old_refit_gain": 0.009929991824660799,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.009929991824660799,
+    "gain": 0.009929991824660799,
+    "fired": true,
+    "uniform": 0.004208001050646133,
+    "oracle": 0.009929991824660799
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      2,
+      0,
+      7,
+      6,
+      38
+    ],
+    "old_refit_gain": 0.033465445851147885,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.033465445851147885,
+    "gain": 0.033465445851147885,
+    "fired": true,
+    "uniform": 0.029308449490606254,
+    "oracle": 0.03608634634543601
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      2,
+      1,
+      8,
+      12,
+      54
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.00489121122773651
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      2,
+      1,
+      4,
+      8,
+      42
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.008088037631761616,
+    "fired": true,
+    "uniform": 0.0018101824889608271,
+    "oracle": 0.008088037631761616
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      2,
+      1,
+      7,
+      11,
+      51
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.000558074248510063,
+    "fired": true,
+    "uniform": 0.002221247582125723,
+    "oracle": 0.0044457105798199
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      2,
+      2,
+      8,
+      17,
+      67
+    ],
+    "old_refit_gain": -0.001329049022191342,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.001329049022191342,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      2,
+      2,
+      9,
+      18,
+      70
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": -0.0007334767583983085,
+    "fired": true,
+    "uniform": -0.001235514342134734,
+    "oracle": 0
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      2,
+      2,
+      7,
+      16,
+      64
+    ],
+    "old_refit_gain": -0.000706324165162922,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.000706324165162922,
+    "gain": -0.000706324165162922,
+    "fired": true,
+    "uniform": -0.0002805112150103646,
+    "oracle": 0.00019924740556065643
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      2,
+      3,
+      8,
+      22,
+      80
+    ],
+    "old_refit_gain": 5.8592992041193914e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 5.8592992041193914e-05,
+    "gain": 5.8592992041193914e-05,
+    "fired": true,
+    "uniform": 0.00016108683895297673,
+    "oracle": 0.00031771136596067814
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      2,
+      3,
+      29,
+      19,
+      33
+    ],
+    "old_refit_gain": -2.451521655751871e-06,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -2.451521655751871e-06,
+    "gain": -2.451521655751871e-06,
+    "fired": true,
+    "uniform": 3.2831221658323936e-07,
+    "oracle": 3.5280176331331145e-06
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      2,
+      3,
+      7,
+      21,
+      77
+    ],
+    "old_refit_gain": 0.00041222996097522936,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00041222996097522936,
+    "gain": 0.00041222996097522936,
+    "fired": true,
+    "uniform": 0.00029414812484193306,
+    "oracle": 0.00041222996097522936
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      3,
+      0,
+      8,
+      10,
+      48
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.003980344726493888,
+    "fired": true,
+    "uniform": 0.004210669371675276,
+    "oracle": 0.005125447782599687
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      3,
+      0,
+      29,
+      7,
+      1
+    ],
+    "old_refit_gain": -1.6180822479326553e-07,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -1.6180822479326553e-07,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      3,
+      0,
+      7,
+      9,
+      45
+    ],
+    "old_refit_gain": 0.006367796943607733,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.005293182796196279,
+    "gain": 0.005293182796196279,
+    "fired": true,
+    "uniform": 0.005968424009321242,
+    "oracle": 0.006367796943607733
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      3,
+      1,
+      8,
+      15,
+      61
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": -0.002389660883040865,
+    "fired": true,
+    "uniform": -0.0021772642046938144,
+    "oracle": 0
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      3,
+      1,
+      5,
+      12,
+      52
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0021868656335957584
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      3,
+      1,
+      7,
+      14,
+      58
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      3,
+      2,
+      8,
+      20,
+      74
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": -0.000903971855879145,
+    "fired": true,
+    "uniform": -0.0002190546151608042,
+    "oracle": 0.0004934892136300328
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      3,
+      2,
+      12,
+      0,
+      86
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.00037172138663073306
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      3,
+      2,
+      7,
+      19,
+      71
+    ],
+    "old_refit_gain": -0.00011246006245672491,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00011246006245672491,
+    "gain": -0.00011246006245672491,
+    "fired": true,
+    "uniform": -0.0004914755544706261,
+    "oracle": 0
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      3,
+      3,
+      8,
+      1,
+      87
+    ],
+    "old_refit_gain": 0.0003621416792253303,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 6.354251575894892e-05,
+    "gain": 6.354251575894892e-05,
+    "fired": true,
+    "uniform": 0.00017448871124551538,
+    "oracle": 0.0003621416792253303
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      3,
+      3,
+      4,
+      21,
+      75
+    ],
+    "old_refit_gain": 0.0004050074055783086,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0004050074055783086,
+    "gain": 0.0004050074055783086,
+    "fired": true,
+    "uniform": 0.00018718058467531446,
+    "oracle": 0.0004050074055783086
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      3,
+      3,
+      7,
+      0,
+      84
+    ],
+    "old_refit_gain": 0.00016543870692925866,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00016543870692925866,
+    "gain": 0.00016543870692925866,
+    "fired": true,
+    "uniform": 0.0001456821740358781,
+    "oracle": 0.0002874783698300635
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      4,
+      0,
+      8,
+      13,
+      55
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0004883868357454554
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      4,
+      0,
+      4,
+      9,
+      43
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0021675388608674113,
+    "fired": true,
+    "uniform": 0.003639193703475542,
+    "oracle": 0.004476279596523901
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      4,
+      0,
+      7,
+      12,
+      52
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0025073412659360407
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      4,
+      1,
+      8,
+      18,
+      68
+    ],
+    "old_refit_gain": 0.001285888334637308,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.001285888334637308,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.00426516593389569
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      4,
+      1,
+      9,
+      19,
+      71
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0023904101498168945
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      4,
+      1,
+      7,
+      17,
+      65
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0021548752948785175
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      4,
+      2,
+      8,
+      23,
+      81
+    ],
+    "old_refit_gain": -1.6410391482483828e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -1.6410391482483828e-05,
+    "gain": -1.6410391482483828e-05,
+    "fired": true,
+    "uniform": 0.00011649587905625298,
+    "oracle": 0.00041072027936686276
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      4,
+      2,
+      29,
+      20,
+      34
+    ],
+    "old_refit_gain": 1.1448181563072977e-06,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 1.1448181563072977e-06,
+    "gain": 1.1448181563072977e-06,
+    "fired": true,
+    "uniform": 6.842233888890613e-07,
+    "oracle": 1.1448181563072977e-06
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      4,
+      2,
+      7,
+      22,
+      78
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": -0.0005321590650504255,
+    "fired": true,
+    "uniform": -0.0004159262104738717,
+    "oracle": 0
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      4,
+      3,
+      8,
+      4,
+      94
+    ],
+    "old_refit_gain": -2.294331528655329e-06,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -2.294331528655329e-06,
+    "gain": -2.294331528655329e-06,
+    "fired": true,
+    "uniform": -8.11694519581255e-05,
+    "oracle": 0
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      4,
+      3,
+      5,
+      1,
+      85
+    ],
+    "old_refit_gain": 4.5051251558231215e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 4.5051251558231215e-05,
+    "gain": 4.5051251558231215e-05,
+    "fired": true,
+    "uniform": 8.986491304709485e-05,
+    "oracle": 0.00024072014401484832
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      113,
+      4,
+      3,
+      7,
+      3,
+      91
+    ],
+    "old_refit_gain": 0.00037312547403071727,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00037312547403071727,
+    "gain": 0.00037312547403071727,
+    "fired": true,
+    "uniform": 0.00023739376423910288,
+    "oracle": 0.00037312547403071727
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      2,
+      0,
+      8,
+      19,
+      45
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.011598231769825515
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      2,
+      0,
+      29,
+      16,
+      108
+    ],
+    "old_refit_gain": 1.4515448715453342e-06,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 1.4515448715453342e-06,
+    "gain": 1.4515448715453342e-06,
+    "fired": true,
+    "uniform": -4.650670603269257e-06,
+    "oracle": 1.4515448715453342e-06
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      2,
+      0,
+      7,
+      18,
+      42
+    ],
+    "old_refit_gain": 0.0033884497999632397,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.010243129077600369,
+    "gain": 0.010243129077600369,
+    "fired": true,
+    "uniform": 0.008998626627018164,
+    "oracle": 0.01336430100349088
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      2,
+      1,
+      8,
+      0,
+      58
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0007813951378525596
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      2,
+      1,
+      5,
+      21,
+      49
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.008571939280636492
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      2,
+      1,
+      7,
+      23,
+      55
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.00643222379110273
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      2,
+      2,
+      8,
+      5,
+      71
+    ],
+    "old_refit_gain": -0.0018605888853337996,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0018605888853337996,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0013773444737515679
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      2,
+      2,
+      12,
+      9,
+      83
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.001323601926577743
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      2,
+      2,
+      7,
+      4,
+      68
+    ],
+    "old_refit_gain": 8.134688847591817e-06,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 8.134688847591817e-06,
+    "gain": 8.134688847591817e-06,
+    "fired": true,
+    "uniform": 0.00032100800495920537,
+    "oracle": 0.0016051574302206298
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      2,
+      3,
+      8,
+      10,
+      84
+    ],
+    "old_refit_gain": 0.0005277940964484782,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0005277940964484782,
+    "gain": 0.0005277940964484782,
+    "fired": true,
+    "uniform": 0.0004363225895514157,
+    "oracle": 0.0005277940964484782
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      2,
+      3,
+      4,
+      6,
+      72
+    ],
+    "old_refit_gain": 0.0009391899128764307,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0009391899128764307,
+    "gain": 0.0009391899128764307,
+    "fired": true,
+    "uniform": 0.0001812139943632923,
+    "oracle": 0.0009391899128764307
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      2,
+      3,
+      7,
+      9,
+      81
+    ],
+    "old_refit_gain": 0.00012439831326709527,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0004627588084831542,
+    "gain": 0.0004627588084831542,
+    "fired": true,
+    "uniform": 0.00043909547425205215,
+    "oracle": 0.000730129301005907
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      3,
+      0,
+      8,
+      22,
+      52
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": -0.003747437440207658,
+    "fired": true,
+    "uniform": -0.0019865301131799405,
+    "oracle": 0.0002077212403217175
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      3,
+      0,
+      4,
+      18,
+      40
+    ],
+    "old_refit_gain": 0.001870980080853785,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.001870980080853785,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0038459805593581945
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      3,
+      0,
+      7,
+      21,
+      49
+    ],
+    "old_refit_gain": -0.000204886329892779,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0037629336180227922,
+    "gain": -0.0037629336180227922,
+    "fired": true,
+    "uniform": -0.002130064920811077,
+    "oracle": 0
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      3,
+      1,
+      8,
+      3,
+      65
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0014909689716912063,
+    "fired": true,
+    "uniform": 0.00241403985145062,
+    "oracle": 0.0028974857228921138
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      3,
+      1,
+      9,
+      4,
+      68
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0014946241531066408,
+    "fired": true,
+    "uniform": 0.0016005316231064617,
+    "oracle": 0.0017431596625866314
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      3,
+      1,
+      7,
+      2,
+      62
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0012483755176762833
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      3,
+      2,
+      8,
+      8,
+      78
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 9.310036647513992e-05
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      3,
+      2,
+      29,
+      5,
+      31
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 1.831830100125768e-07
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      3,
+      2,
+      7,
+      7,
+      75
+    ],
+    "old_refit_gain": -0.00011833023876976744,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00011833023876976744,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.000385242219602131
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      3,
+      3,
+      8,
+      13,
+      91
+    ],
+    "old_refit_gain": 0.0006596075355924001,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0006596075355924001,
+    "gain": 0.0006596075355924001,
+    "fired": true,
+    "uniform": 0.0004584417463681684,
+    "oracle": 0.0006596075355924001
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      3,
+      3,
+      5,
+      10,
+      82
+    ],
+    "old_refit_gain": 0.000564902070392061,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.000564902070392061,
+    "gain": 0.000564902070392061,
+    "fired": true,
+    "uniform": 0.00036371268945640183,
+    "oracle": 0.000564902070392061
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      3,
+      3,
+      7,
+      12,
+      88
+    ],
+    "old_refit_gain": 0.00038623412722696703,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00038623412722696703,
+    "gain": 0.00038623412722696703,
+    "fired": true,
+    "uniform": 0.0003997159792743945,
+    "oracle": 0.0005083052098663741
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      4,
+      0,
+      8,
+      1,
+      59
+    ],
+    "old_refit_gain": -0.003143254408897242,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.003143254408897242,
+    "gain": -0.003143254408897242,
+    "fired": true,
+    "uniform": -0.0024409664595331786,
+    "oracle": 0.003685938653237358
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      4,
+      0,
+      5,
+      22,
+      50
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0013708432202000245,
+    "fired": true,
+    "uniform": 0.002759813142284457,
+    "oracle": 0.007344609594314131
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      4,
+      0,
+      7,
+      0,
+      56
+    ],
+    "old_refit_gain": 0.002018888375556897,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.002018888375556897,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.002018888375556897
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      4,
+      1,
+      8,
+      6,
+      72
+    ],
+    "old_refit_gain": -0.0022525453482897654,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0022525453482897654,
+    "gain": -0.0022525453482897654,
+    "fired": true,
+    "uniform": -0.000793635205715752,
+    "oracle": 5.248218957428276e-05
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      4,
+      1,
+      12,
+      10,
+      84
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": -0.0014867174789320492,
+    "fired": true,
+    "uniform": -0.001276326929691718,
+    "oracle": 0
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      4,
+      1,
+      7,
+      5,
+      69
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0021195322658169274,
+    "fired": true,
+    "uniform": 5.760942947127956e-05,
+    "oracle": 0.0021195322658169274
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      4,
+      2,
+      8,
+      11,
+      85
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": -4.729696117162472e-05,
+    "fired": true,
+    "uniform": -7.35741524340863e-05,
+    "oracle": 0.00020793601310132524
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      4,
+      2,
+      4,
+      7,
+      73
+    ],
+    "old_refit_gain": 5.822329291263222e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 5.822329291263222e-05,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.000433580892246342
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      4,
+      2,
+      7,
+      10,
+      82
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0004928239314446734
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      4,
+      3,
+      8,
+      16,
+      98
+    ],
+    "old_refit_gain": 3.396016586766126e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 3.396016586766126e-05,
+    "gain": 3.396016586766126e-05,
+    "fired": true,
+    "uniform": -0.00014090595584017492,
+    "oracle": 3.396016586766126e-05
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      4,
+      3,
+      9,
+      17,
+      101
+    ],
+    "old_refit_gain": -0.00021188954493702543,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00021188954493702543,
+    "gain": -0.00021188954493702543,
+    "fired": true,
+    "uniform": -6.126063156320225e-05,
+    "oracle": 4.9186334152944945e-05
+  },
+  {
+    "scene": "pottery",
+    "position": [
+      557,
+      4,
+      3,
+      7,
+      15,
+      95
+    ],
+    "old_refit_gain": -6.851460481908123e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -6.851460481908123e-05,
+    "gain": -6.851460481908123e-05,
+    "fired": true,
+    "uniform": 5.5689082126835106e-05,
+    "oracle": 0.0001214526732188888
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      2,
+      0,
+      8,
+      7,
+      41
+    ],
+    "old_refit_gain": -0.02497717099959499,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.02497717099959499,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      2,
+      0,
+      5,
+      4,
+      32
+    ],
+    "old_refit_gain": -0.0057236564804458955,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0057236564804458955,
+    "gain": -0.0057236564804458955,
+    "fired": true,
+    "uniform": -0.018874955834871227,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      2,
+      0,
+      7,
+      6,
+      38
+    ],
+    "old_refit_gain": -0.02032490522675407,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.02032490522675407,
+    "gain": -0.02032490522675407,
+    "fired": true,
+    "uniform": -0.013499067738469067,
+    "oracle": 0.0003458277471495694
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      2,
+      1,
+      8,
+      12,
+      54
+    ],
+    "old_refit_gain": -0.007340474568722389,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.007340474568722389,
+    "gain": -0.007340474568722389,
+    "fired": true,
+    "uniform": -0.005945835631733773,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      2,
+      1,
+      12,
+      16,
+      66
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      2,
+      1,
+      7,
+      11,
+      51
+    ],
+    "old_refit_gain": -0.006724329682468034,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.006724329682468034,
+    "gain": -0.006724329682468034,
+    "fired": true,
+    "uniform": -0.006582345835771126,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      2,
+      2,
+      8,
+      17,
+      67
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.000641008843713515
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      2,
+      2,
+      4,
+      13,
+      55
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0015575849835028283
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      2,
+      2,
+      7,
+      16,
+      64
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0008051823355634002
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      2,
+      3,
+      8,
+      22,
+      80
+    ],
+    "old_refit_gain": 0.00017223456218976504,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0002511625263004324,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0002511625263004324
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      2,
+      3,
+      9,
+      23,
+      83
+    ],
+    "old_refit_gain": 0.00029097253359682993,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00029097253359682993,
+    "gain": 0.00029097253359682993,
+    "fired": true,
+    "uniform": 0.0004500093485825431,
+    "oracle": 0.0005328281803988183
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      2,
+      3,
+      7,
+      21,
+      77
+    ],
+    "old_refit_gain": 0.00023115381233727693,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00023115381233727693,
+    "gain": 0.00023115381233727693,
+    "fired": true,
+    "uniform": 0.00010371572874812304,
+    "oracle": 0.00023115381233727693
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      3,
+      0,
+      8,
+      10,
+      48
+    ],
+    "old_refit_gain": -0.0013669247358832047,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0013669247358832047,
+    "gain": -0.0013669247358832047,
+    "fired": true,
+    "uniform": -0.002039147191895123,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      3,
+      0,
+      9,
+      11,
+      51
+    ],
+    "old_refit_gain": -0.0027795596348313646,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0027795596348313646,
+    "gain": -0.0027795596348313646,
+    "fired": true,
+    "uniform": -0.0018234456543418185,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      3,
+      0,
+      7,
+      9,
+      45
+    ],
+    "old_refit_gain": -0.0021508154997537505,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0021508154997537505,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      3,
+      1,
+      8,
+      15,
+      61
+    ],
+    "old_refit_gain": 0.00301114528814245,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00301114528814245,
+    "gain": 0.00301114528814245,
+    "fired": true,
+    "uniform": 0.0021197093444854215,
+    "oracle": 0.00301114528814245
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      3,
+      1,
+      29,
+      12,
+      14
+    ],
+    "old_refit_gain": 1.0751311604058015e-06,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 1.0751311604058015e-06,
+    "gain": 1.0751311604058015e-06,
+    "fired": true,
+    "uniform": 1.1930966956177325e-06,
+    "oracle": 1.5676779076381197e-06
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      3,
+      1,
+      7,
+      14,
+      58
+    ],
+    "old_refit_gain": 0.001944053489403872,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.001944053489403872,
+    "gain": 0.001944053489403872,
+    "fired": true,
+    "uniform": 0.0023386874828875068,
+    "oracle": 0.00312223072748499
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      3,
+      2,
+      8,
+      20,
+      74
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0004636656746818575
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      3,
+      2,
+      5,
+      17,
+      65
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.000726882355884618
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      3,
+      2,
+      7,
+      19,
+      71
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0007050901279952204
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      3,
+      3,
+      8,
+      1,
+      87
+    ],
+    "old_refit_gain": -0.00018505829888509643,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00018505829888509643,
+    "gain": -0.00018505829888509643,
+    "fired": true,
+    "uniform": -0.00018181022703517017,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      3,
+      3,
+      12,
+      5,
+      99
+    ],
+    "old_refit_gain": -5.9691866476147676e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -5.9691866476147676e-05,
+    "gain": -5.9691866476147676e-05,
+    "fired": true,
+    "uniform": 2.0019841867889903e-05,
+    "oracle": 0.00015688745139373864
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      3,
+      3,
+      7,
+      0,
+      84
+    ],
+    "old_refit_gain": -2.5621738553420655e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -2.5621738553420655e-05,
+    "gain": -2.5621738553420655e-05,
+    "fired": true,
+    "uniform": -0.000128404568458778,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      4,
+      0,
+      8,
+      13,
+      55
+    ],
+    "old_refit_gain": 0.0017376074675247626,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0017376074675247626,
+    "gain": 0.0017376074675247626,
+    "fired": true,
+    "uniform": 0.0046157171151336865,
+    "oracle": 0.006713915246772494
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      4,
+      0,
+      12,
+      17,
+      67
+    ],
+    "old_refit_gain": 0.000813920929463199,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0030658417530141733,
+    "gain": 0.0030658417530141733,
+    "fired": true,
+    "uniform": 0.0021500810070881945,
+    "oracle": 0.0030658417530141733
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      4,
+      0,
+      7,
+      12,
+      52
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.004337434466551034,
+    "fired": true,
+    "uniform": 0.004689093795879989,
+    "oracle": 0.0084391515745531
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      4,
+      1,
+      8,
+      18,
+      68
+    ],
+    "old_refit_gain": -1.1372740429267305e-06,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -1.1372740429267305e-06,
+    "gain": -1.1372740429267305e-06,
+    "fired": true,
+    "uniform": -0.0003405535170895449,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      4,
+      1,
+      4,
+      14,
+      56
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": -0.000384305442709814,
+    "fired": true,
+    "uniform": -0.00022733519491752294,
+    "oracle": 0.00013251857792009945
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      4,
+      1,
+      7,
+      17,
+      65
+    ],
+    "old_refit_gain": -0.0005378398825344398,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.0005378398825344398,
+    "gain": -0.0005378398825344398,
+    "fired": true,
+    "uniform": -0.00017895193653932686,
+    "oracle": 0.0003061580665255954
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      4,
+      2,
+      8,
+      23,
+      81
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      4,
+      2,
+      9,
+      0,
+      84
+    ],
+    "old_refit_gain": -0.00045161643838053923,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00045161643838053923,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      4,
+      2,
+      7,
+      22,
+      78
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      4,
+      3,
+      8,
+      4,
+      94
+    ],
+    "old_refit_gain": -1.2595447453275506e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -1.2595447453275506e-05,
+    "gain": -1.2595447453275506e-05,
+    "fired": true,
+    "uniform": 3.3765773040644565e-05,
+    "oracle": 7.79953294167526e-05
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      4,
+      3,
+      29,
+      1,
+      47
+    ],
+    "old_refit_gain": 1.168228043897691e-06,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 1.168228043897691e-06,
+    "gain": 1.168228043897691e-06,
+    "fired": true,
+    "uniform": 6.431062844330297e-07,
+    "oracle": 1.168228043897691e-06
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      113,
+      4,
+      3,
+      7,
+      3,
+      91
+    ],
+    "old_refit_gain": 7.514769210716745e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 7.514769210716745e-05,
+    "gain": 7.514769210716745e-05,
+    "fired": true,
+    "uniform": 2.1883445570166514e-05,
+    "oracle": 7.514769210716745e-05
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      2,
+      0,
+      8,
+      19,
+      45
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0209192629624293,
+    "fired": true,
+    "uniform": 0.010174798709094336,
+    "oracle": 0.0209192629624293
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      2,
+      0,
+      9,
+      20,
+      48
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.02342675170270667,
+    "fired": true,
+    "uniform": 0.018618524712885196,
+    "oracle": 0.02342675170270667
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      2,
+      0,
+      7,
+      18,
+      42
+    ],
+    "old_refit_gain": 0.013761290236586284,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.013761290236586284,
+    "gain": 0.013761290236586284,
+    "fired": true,
+    "uniform": -0.0016918822506377612,
+    "oracle": 0.013761290236586284
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      2,
+      1,
+      8,
+      0,
+      58
+    ],
+    "old_refit_gain": -3.90206468440503e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00495415839274885,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0038592759601773366
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      2,
+      1,
+      29,
+      21,
+      11
+    ],
+    "old_refit_gain": -9.728848220905366e-07,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -9.728848220905366e-07,
+    "gain": -9.728848220905366e-07,
+    "fired": true,
+    "uniform": -4.190017478518246e-07,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      2,
+      1,
+      7,
+      23,
+      55
+    ],
+    "old_refit_gain": -0.00011602315952252956,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.003906528086300361,
+    "gain": -0.003906528086300361,
+    "fired": true,
+    "uniform": -0.0021668286142140225,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      2,
+      2,
+      8,
+      5,
+      71
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0001413751129666883
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      2,
+      2,
+      5,
+      2,
+      62
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": -0.00032711687139680277,
+    "fired": true,
+    "uniform": -0.00023884487298383357,
+    "oracle": 0.00011165721926925837
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      2,
+      2,
+      7,
+      4,
+      68
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0011335402032926368
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      2,
+      3,
+      8,
+      10,
+      84
+    ],
+    "old_refit_gain": 0.0008103488394630768,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0008103488394630768,
+    "gain": 0.0008103488394630768,
+    "fired": true,
+    "uniform": 0.0007939866081143188,
+    "oracle": 0.001166550391629607
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      2,
+      3,
+      12,
+      14,
+      96
+    ],
+    "old_refit_gain": 0.000472572127942513,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.000883722603771035,
+    "gain": 0.000883722603771035,
+    "fired": true,
+    "uniform": 0.0007006819139392021,
+    "oracle": 0.000883722603771035
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      2,
+      3,
+      7,
+      9,
+      81
+    ],
+    "old_refit_gain": 0.0005683245277385128,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0005683245277385128,
+    "gain": 0.0005683245277385128,
+    "fired": true,
+    "uniform": 0.0005516197992003646,
+    "oracle": 0.0007042503904240164
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      3,
+      0,
+      8,
+      22,
+      52
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.005606600645862953,
+    "fired": true,
+    "uniform": 0.005843075263391707,
+    "oracle": 0.006443674732542977
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      3,
+      0,
+      12,
+      2,
+      64
+    ],
+    "old_refit_gain": 0.0009528016856953698,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0009528016856953698,
+    "gain": 0.0009528016856953698,
+    "fired": true,
+    "uniform": 0.0014040930970084563,
+    "oracle": 0.002675228963230781
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      3,
+      0,
+      7,
+      21,
+      49
+    ],
+    "old_refit_gain": 0.005264242083444665,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.005264242083444665,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.005264242083444665
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      3,
+      1,
+      8,
+      3,
+      65
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": -0.0006084792014243764,
+    "fired": true,
+    "uniform": -0.0005247390728498986,
+    "oracle": 0.0003533520385787472
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      3,
+      1,
+      4,
+      23,
+      53
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.00036640089176420704,
+    "fired": true,
+    "uniform": 0.00047720815075157096,
+    "oracle": 0.001030460227663464
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      3,
+      1,
+      7,
+      2,
+      62
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      3,
+      2,
+      8,
+      8,
+      78
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.000263976763807481
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      3,
+      2,
+      9,
+      9,
+      81
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.00024920111616206364
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      3,
+      2,
+      7,
+      7,
+      75
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0001450101422507433
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      3,
+      3,
+      8,
+      13,
+      91
+    ],
+    "old_refit_gain": -2.249334017982885e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -2.249334017982885e-05,
+    "gain": -2.249334017982885e-05,
+    "fired": true,
+    "uniform": -0.0001086788334781806,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      3,
+      3,
+      29,
+      10,
+      44
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 1.2583979159064878e-07
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      3,
+      3,
+      7,
+      12,
+      88
+    ],
+    "old_refit_gain": 1.988892457536723e-05,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 1.988892457536723e-05,
+    "gain": 1.988892457536723e-05,
+    "fired": true,
+    "uniform": -6.243725696003234e-05,
+    "oracle": 1.988892457536723e-05
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      4,
+      0,
+      8,
+      1,
+      59
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 6.8740434465783e-05,
+    "fired": true,
+    "uniform": 0.0009189232395582831,
+    "oracle": 0.001507856889545242
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      4,
+      0,
+      29,
+      22,
+      12
+    ],
+    "old_refit_gain": 1.8969299450617038e-07,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 1.8969299450617038e-07,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 7.258959957673391e-07
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      4,
+      0,
+      7,
+      0,
+      56
+    ],
+    "old_refit_gain": 0.002136481609880093,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.002136481609880093,
+    "gain": 0.002136481609880093,
+    "fired": true,
+    "uniform": 0.001614703038909986,
+    "oracle": 0.0027044432136269824
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      4,
+      1,
+      8,
+      6,
+      72
+    ],
+    "old_refit_gain": -0.00010113444551123123,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.00010113444551123123,
+    "gain": -0.00010113444551123123,
+    "fired": true,
+    "uniform": -0.00011963198501863207,
+    "oracle": 0.0003414014186000586
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      4,
+      1,
+      5,
+      3,
+      63
+    ],
+    "old_refit_gain": -0.00018448278660524058,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": -0.000653387281050588,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      4,
+      1,
+      7,
+      5,
+      69
+    ],
+    "old_refit_gain": 0.0007969175084809867,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0007969175084809867,
+    "gain": 0.0007969175084809867,
+    "fired": true,
+    "uniform": -0.00017814984071225023,
+    "oracle": 0.0007969175084809867
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      4,
+      2,
+      8,
+      11,
+      85
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.00025174487392130363
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      4,
+      2,
+      12,
+      15,
+      97
+    ],
+    "old_refit_gain": -0.00011012108350714645,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00010390628051438901,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.0002895487827634568
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      4,
+      2,
+      7,
+      10,
+      82
+    ],
+    "old_refit_gain": 0.0,
+    "old_refit_fired": false,
+    "paired_rank_at_old_gate": 0.0,
+    "gain": 0.0,
+    "fired": false,
+    "uniform": 0.0,
+    "oracle": 0.00025244114694339767
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      4,
+      3,
+      8,
+      16,
+      98
+    ],
+    "old_refit_gain": 0.00010217210587338894,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00010217210587338894,
+    "gain": 0.00010217210587338894,
+    "fired": true,
+    "uniform": 8.67215778250453e-05,
+    "oracle": 0.00015837201919714053
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      4,
+      3,
+      4,
+      12,
+      86
+    ],
+    "old_refit_gain": 0.0001696349145966398,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.0001696349145966398,
+    "gain": 0.0001696349145966398,
+    "fired": true,
+    "uniform": 0.00014190036546961018,
+    "oracle": 0.0001696349145966398
+  },
+  {
+    "scene": "river_boat",
+    "position": [
+      557,
+      4,
+      3,
+      7,
+      15,
+      95
+    ],
+    "old_refit_gain": 0.00015618916981121844,
+    "old_refit_fired": true,
+    "paired_rank_at_old_gate": 0.00015618916981121844,
+    "gain": 0.00015618916981121844,
+    "fired": true,
+    "uniform": 0.00019507044978585842,
+    "oracle": 0.00027283300973513847
+  }
+]
