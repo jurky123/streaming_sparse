@@ -11,6 +11,19 @@
 
 首帧、其他历史、当前块独立分页，部分页使用有效 token 数参与归一化。历史 clean 块保留页边界。前两块及第 0 层走原生 dense，clean 禁用集合纠偏。以原配置的非锚点 10% 为计算上限，使用 5%、7.5%、10% 三档统一总预算，联合重选当前／历史份额。
 
+### 下载已标定的稀疏模块权重
+
+从仓库根目录运行推理时，按下表给 `teacher.py` 传入 `--modules` 和 `--policy`（表内路径相对于 `reproduction/model_transfer/`）。这两组权重对应 12 月 7 日最终消融，包含逐层摘要、补偿、Risk、输出投影和模型共享的 AdaptivePhi、LocalReader。第 0 层使用 Dense。
+
+| 模型 | `--modules` | `--policy` |
+|---|---|---|
+| LongLive 2.0 5B | [weights/longlive/modules](weights/longlive/modules) | [七层最终策略](correction_joint85/longlive/validated_candidate.json) |
+| CausVid-Plus 14B | [weights/causvid/modules](weights/causvid/modules) | [九层最终策略](correction_joint85/causvid/policy.json) |
+
+各模型的 `weights/<模型名>/quota.json` 保存预算标定结果。在 `reproduction/model_transfer/weights/` 下运行 `sha256sum -c SHA256SUMS` 可校验全部 70 个权重文件和两份预算文件。完整推理另需上游生成器权重；固定输入内核回放另需文末所述的真实 Q/K/V。
+
+### 从头标定
+
 用 collect_training.sh 启动单模型流程，位置参数依次为模型名（longlive 或 causvid）、上游源码绝对路径（LongLive 传 LongLive2.0 子目录）、生成器权重绝对路径、结果目录绝对路径。通过 CUDA_VISIBLE_DEVICES 指定单卡。闭环 LPIPS 筛选需要放到上游预期路径的对应 VAE。UMT5 文本条件直接读取仓库实验使用的 embedding。
 
 1. 用 forest_run 和 kitchen_cook，各取 seed 113、557，采集 Dense 的真实 Q/K/V、输出和各步预测 latent。每个采样单元保留一个 Q64 tile 及其完整 KV 窗口。长片滚窗后也采集一块。
