@@ -97,6 +97,23 @@ A100 SXM4 80GB，森林和厨房各两个 seed。第 1 个稀疏层使用每步�
 
 5B 的开发集选出原七层评分器，四条独立滚窗视频上相对关闭纠偏的平均 ΔLPIPS 为 −0.000362，2/4 改善。14B 在四条开发轨迹上逐层扫描，从 39 个单层中选出九层；四条 93 帧留出视频上九层组合的平均 ΔLPIPS 为 +0.000108，2/4 改善。[5B 留出结果](correction_joint85/longlive/holdout.json) · [14B 逐样本结果](correction_joint85/causvid/scope_results.csv)
 
-模块消融使用原表的 prompt、seed、80／480 帧和配对方式。快照按配置列出已完成的配对数。逐样本 JSONL 中的 file 为运行目录中的原始文件名，局部行保存了 SSE 和 dense 能量。[测试口径](table_dec05/PROTOCOL.zh.md) · [5B 快照](table_dec05/snapshot/longlive.md) · [14B 快照](table_dec05/snapshot/causvid.md)
+模块消融使用原表的 prompt、seed、80／480 帧和配对方式。截至 2026-12-07，5B 归档 164 条闭环和 68 条局部记录，14B 归档 190 条闭环和 94 条局部记录，共 516 条。逐样本 JSONL 中的 file 为运行目录中的原始文件名，局部行保存了 SSE 和 dense 能量。[测试口径](table_dec05/PROTOCOL.zh.md) · [5B 最终表](table_dec05/snapshot/longlive.md) · [14B 最终表](table_dec05/snapshot/causvid.md)
 
 在原实验机器复跑时，脚本沿用工作区布局 `/home/iflab/models/model_transfer_runs/{table_dec05,correction_joint85}`。把相应目录中的入口脚本放入运行目录，准备模型权重、各模型标定产物、文本 embedding 和两个模型各自的结果子目录；GPU 绑定和 Python 环境在启动 shell 中指定。在 table_dec05 运行目录执行 `bash longlive.sh` 或 `bash causvid.sh` 启动主表，设置 `TABLE_SUPPLEMENT=1` 可运行跨场景与单头分步补充实验。
+
+
+### 在另一台 A100 上单独优化内核
+
+从本机复制目录 `/home/iflab/models/model_transfer_runs/kernel_inputs_dec07/` 到目标机任意位置。目录包含 forest_run、seed 113 的真实完整 Q/K/V、第一稀疏层标定参数与预算，5B 约 3.23 GiB，14B 约 9.82 GiB。可只复制所需模型子目录，保留 longlive 或 causvid 这一层目录名。这组实验输入单独传输，Git 中保存代码与数值结果。
+
+从仓库根目录执行下面的命令，将路径替换为目标机数据目录。使用支持 BF16 Flash SDPA 的 PyTorch、Triton 和仓库 Python 依赖，SM80 CUDA 构建入口使用 `/usr/local/cuda/bin/nvcc`。模块测速直接读取已标定输入，无需加载视频生成器或 VAE。
+
+```bash
+data=/path/to/kernel_inputs_dec07
+python reproduction/model_transfer/bench_kernel.py longlive --data "$data"
+python reproduction/model_transfer/bench_kernel.py causvid --data "$data"
+```
+
+默认候选路径使用本次主消融的原数值缩放和历史打包复用，并核对输出与回退标志与原 SM80 路径逐位一致。加 `--own-scale` 可测试 12 月 4 日的峰值缩放与联合打包实验，输出额外列出相对原 SM80 的 NMSE。每个模型测首稀疏和满窗，覆盖全部去噪步与 clean；各步在同一输入上交替测 Dense、原 SM80、候选实现，首步计入全窗打包。摘要构建和 Risk 选页在计时段外。
+
+[模块测速入口](bench_kernel.py) · [CUDA 精算、补偿与打包](../../local_experiments/video_runtime_v1/csrc/fixed15_attention.cu) · [打包调度](packed.py) · [异常回退](packed_retry.py) · [多头摘要与 Risk](multihead.py)
