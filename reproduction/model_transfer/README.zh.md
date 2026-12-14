@@ -2,7 +2,13 @@
 
 [实验目录与本机数据](FILES.zh.md) · [长片配对与逐窗耗时](vbench_pilot/hot_pcie/reports/RANKED_VIDEO.zh.md) · [Reader 乘加融合归档](vbench_pilot/hot_pcie/archive/reader_fma/RESULTS.zh.md)
 
-最新 A100 PCIe 实验见[共享主干和同卡长片](vbench_pilot/hot_pcie/RESULTS.zh.md)、[稀疏实现逐窗归因](vbench_pilot/hot_pcie/reports/SPARSE.zh.md)和[复现命令](vbench_pilot/hot_pcie/PROTOCOL.zh.md)。前一轮为[稀疏热点续测](vbench_pilot/hot_next/RESULTS.zh.md)。新开关保留为实验选项。历史结果见[同卡 30 秒四方法对照](vbench_pilot/long_dec12/RESULTS.zh.md)和[前四轮优化](vbench_pilot/hot_dec12/RESULTS.zh.md)。
+**5B 和 14B 的 A100 默认稀疏实现为 sxm**，与[原生主干 LightForcing 对照](vbench_pilot/hot_next/native_light/RESULTS.zh.md)中验证的实现一致。[默认开关](transfer_preset.py)在构建模型之前生效。LongLive 额外使用 4.83 GiB 缓存旋转后的 K。CausVid-Plus 只对六个方阵应用特定的 cuBLASLt 配置。两模型均沿用已标定的算法与权重。
+
+- 单条推理用 `teacher.py --modules … --policy …`，VBench 用 `run.sh 模型 时长 --methods ours`。两者在 A100 上自动选择默认实现，加 `--legacy` 可按原环境复跑。显式环境开关优先。Dense 教师采集和换页标定保留原路径。
+- 长片测速用 `run.sh --benchmark-long 模型 输出目录 --hot default`，与 `--hot sxm` 相同。历史四方法及各阶段对照保留原命令，单独测原生主干 LightForcing 时用 `--hot lightforcing --native-light`。
+- 计时和逐项核对来自 A100 SXM4 80GB。其他 A100 的吞吐随显卡和功耗条件变化，非 A100 继续沿用原始入口。
+
+早期 A100 PCIe 实验见[共享主干和同卡长片](vbench_pilot/hot_pcie/RESULTS.zh.md)、[稀疏实现逐窗归因](vbench_pilot/hot_pcie/reports/SPARSE.zh.md)和[复现命令](vbench_pilot/hot_pcie/PROTOCOL.zh.md)。前一轮为[稀疏热点续测](vbench_pilot/hot_next/RESULTS.zh.md)。历史结果见[同卡 30 秒四方法对照](vbench_pilot/long_dec12/RESULTS.zh.md)和[前四轮优化](vbench_pilot/hot_dec12/RESULTS.zh.md)。
 
 以 803e400 的自然 Page64 配置 A 为起点。LongLive 使用 NVlabs/LongLive 的 LongLive2.0（7c662b8），CausVid-Plus 使用 GoatWu/CausVid-Plus（b3e1ff9）和 lightx2v 发布的九步因果蒸馏权重。两套模型各自拟合稀疏模块。
 
@@ -177,7 +183,7 @@ A100 PCIe 上，LongLive 5B 的四条 509 帧配对平均由上一版 71.098 秒
 
 ### A100 打包、摘要写入与主核预取实验
 
-以下开关在多头 SM80 迁移路径上独立选择，均默认关闭。
+以下为早期独立开关的实现说明。A100 完整推理的当前默认值见[配置](transfer_preset.py)。
 
 - `TRANSFER_PACK_IO=1` 使用原有 CUDA 融合准备核，跨去噪步保留打包后的历史摘要，并在查询长度已对齐时直接传入 Q。首帧、缩放策略和数值回退由原配置控制。
 - `TRANSFER_DIRECT_SUMMARY=1` 为当前 chunk 保留每层全窗摘要，历史只写一次，当前完整页重算后直接写入相应区域，尾页仍沿用有效 token 的原计算。

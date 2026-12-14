@@ -25,36 +25,11 @@ from generate import (
     capture_dense,
 )
 from baselines import baseline
+from transfer_preset import HOT_STAGES, sxm_switches
 
 # Every method occupies each position once and each ordered adjacency occurs once.
 ORDER = ("forcingkv", "ours", "dense", "lightforcing")
 SCHEDULE = [(0, 1, 3, 2), (1, 2, 0, 3), (2, 3, 1, 0), (3, 0, 2, 1)]
-
-
-# Each named experiment includes all earlier implementation switches.
-HOT_STAGES = {
-    "new": ("POOL_PROJECTED", "TAIL8", "RISK_LAYOUT", "DIRECT_LOGITS", "FALLBACK_COEFF"),
-    "optimized": ("RISK_INPUT", "READER_FEATURES", "WARP_READER", "NATIVE_KV", "TAIL_STATS", "LATE_V"),
-    "tuned": ("RISK_COLS", "PAIR_GAINS", "PRECISE_READER"),
-    "fast": ("RISK_NORM", "QUERY_GRID", "JOINT_READER"),
-    "fused": ("PROBE_MM", "PAGE_ENCODING"),
-    "warp": ("WARP_FOLD", "WARP_GAINS", "PAGE_FEATURES"),
-    "compact": ("SHORT_TAIL", "SPLIT_RETRY"),
-    "direct": ("DIRECT_SUMMARY", "RETRY_TWO"),
-    "aligned": ("ALIGNED8", "HISTORY_TAIL", "DEFER_RETRY"),
-    "joint": ("JOINT_RISK",),
-    "native": ("NATIVE_5B",),
-    "tiled": ("NATIVE_ALL", "QUERY_COPY", "INLINE_TAIL", "STAGE_TAIL", "TILED_READER", "CURRENT_VALUES"),
-    "stream": ("SHORT_RETRY",),
-    "fold": ("PAIRED_GAINS", "LOCAL_RISK"),
-    "vector": ("VECTOR_PROBES", "VECTOR_FEATURES"),
-    "narrow": ("NARROW_STATES",),
-    "ranked": ("WARP_RANK", "STATE_DIV"),
-    "split_risk": ("SPLIT_RISK",),
-    "planes": ("PLANES_14B",),
-    "grouped": ("GROUP_POLICY",),
-    "online": ("ONLINE_RETRY",),
-}
 
 
 def hot_switches(method):
@@ -125,7 +100,7 @@ def main():
                       help="Enable the same SM80 backbone kernels for all methods.")
     args.add_argument("--linear", action="store_true",
                       help="Include --shared and shape-specific BF16 cuBLASLt kernels for all methods.")
-    args.add_argument("--hot", nargs="+", choices=("old", *HOT_STAGES, "sxm", "dense", "lightforcing", "forcingkv", "stream_torch"),
+    args.add_argument("--hot", nargs="+", choices=("old", *HOT_STAGES, "sxm", "default", "dense", "lightforcing", "forcingkv", "stream_torch"),
                       help="One 30 s input, ID 7 seed 701. Warm up through the first full window.")
     args.add_argument("--hot-pairs", action="store_true",
                       help="Use two prompts and two seeds in alternating order for noisy hot timings.")
@@ -134,6 +109,8 @@ def main():
     args.add_argument("--separate-backbones", action="store_true",
                       help="Alternate independent 5B backbones for online, sxm and unoptimized LightForcing.")
     opt = args.parse_args()
+    if opt.hot:
+        opt.hot = ["sxm" if method == "default" else method for method in opt.hot]
     if opt.separate_backbones:
         if (opt.model != "longlive" or not opt.hot or opt.linear or opt.native_light or
                 not set(opt.hot).issubset({"online", "sxm", "lightforcing"})):
@@ -194,8 +171,6 @@ def main():
         if path == "lightforcing":
             switches.clear()
         if path == "sxm":
-            from transfer_backbone import sxm_switches
-
             switches.update(sxm_switches(name == "longlive"))
         apply_transfer(switches)
         backbones[path] = (switches, setup(name, embedding(ids[0])))

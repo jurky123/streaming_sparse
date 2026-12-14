@@ -233,7 +233,12 @@ def main():
         type=Path,
         help="also decode the generated latent with the native VAE",
     )
+    parser.add_argument("--legacy", action="store_true", help="Use the earlier inference backend")
     a = parser.parse_args()
+    optimized = False
+    if a.modules and a.policy and not a.legacy and not a.fit_swaps:
+        from transfer_preset import install_default
+        optimized = install_default(a.model == "longlive")
     root = a.root.resolve()
     sys.path.insert(0, str(root))
     weights = torch.load(a.checkpoint, map_location="cpu", mmap=True, weights_only=True)
@@ -258,6 +263,8 @@ def main():
         )
         import json
 
+        if optimized and a.model == "causvid":
+            adapter.packed_cache_last_layer = 2
         quota = a.modules.parent / "quota.json"
         if quota.is_file():
             selected = json.loads(quota.read_text())

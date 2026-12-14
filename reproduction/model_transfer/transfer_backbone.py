@@ -293,13 +293,6 @@ def _text_cache(attn, module):
     return forward
 
 
-def sxm_switches(five):
-    """Screened on an A100 SXM4. Keep other A100 backbones opt-in."""
-    if five:
-        return dict(TRANSFER_ROTATED_K5="1", TRANSFER_PANEL5="1")
-    return dict(TRANSFER_SQUARE="1")
-
-
 def install(generator, five):
     blocks = generator.model.blocks
     module = sys.modules[type(blocks[0].self_attn).__module__]

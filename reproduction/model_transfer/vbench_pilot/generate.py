@@ -32,7 +32,16 @@ def main():
     parser.add_argument('kind',choices=('short','long'))
     parser.add_argument('--methods',nargs='+',default=list(METHODS),choices=METHODS)
     parser.add_argument('--limit',type=int)
+    parser.add_argument('--legacy', action='store_true', help='Replay the original VBench implementation')
     a=parser.parse_args()
+    # Backbone kernels bind at construction. Run ours in its own process.
+    if 'ours' in a.methods and len(a.methods)>1 and not a.legacy:
+        common=[sys.executable,__file__,a.model,a.kind]
+        if a.limit is not None:
+            common.extend(['--limit',str(a.limit)])
+        for methods in (['ours'],[m for m in a.methods if m!='ours']):
+            subprocess.run([*common,'--methods',*methods],check=True)
+        return
     five=a.model=='longlive'
     root=BASE/('LongLive/LongLive2.0' if five else 'CausVid-Plus')
     sys.path.insert(0,str(root))
@@ -43,6 +52,15 @@ def main():
     def embedding(p):
         return TextEmbedding(HIST/'embeddings'/f"{a.kind}_{p['i']}.pt")
     if all(dest(p,m).is_file() for p in rows for m in a.methods): return
+    if not a.legacy and 'ours' not in a.methods:
+        for key in list(os.environ):
+            if key.startswith('TRANSFER_'):
+                del os.environ[key]
+    preset='legacy'
+    if a.methods==['ours'] and not a.legacy:
+        from transfer_preset import install_default
+        if install_default(five):
+            preset='sxm'
     torch.backends.cuda.matmul.allow_tf32=False
     torch.backends.cudnn.allow_tf32=False
     weights=torch.load(BASE/('LongLive-2.0-5B/verified.pt' if five else 'CausVid-Plus-14B/causal_model.pt'),
@@ -102,7 +120,7 @@ def main():
             pix=((pix+1)*127.5).clamp(0,255).byte().permute(0,2,3,1).cpu()
             vae.cpu()
             write_video(path,pix)
-            path.with_suffix('.json').write_text(json.dumps(dict(model=a.model,method=method,prompt=p,seed=701,frames=n,chunks=chunks,
+            path.with_suffix('.json').write_text(json.dumps(dict(model=a.model,method=method,backend=preset,prompt=p,seed=701,frames=n,chunks=chunks,
                                                         width=pix.shape[2],height=pix.shape[1],fps=16,generation_seconds=sec)))
             print('DONE',path,round(sec,2),flush=True)
 if __name__=='__main__':

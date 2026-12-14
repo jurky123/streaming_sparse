@@ -14,7 +14,8 @@ import torch
 from generate import BASE
 from teacher import configure_cross_attention
 from transfer_pointwise import install_rms, native_rope14
-from transfer_backbone import install, sxm_switches
+from transfer_backbone import install
+from transfer_preset import sxm_switches
 from long_profile import KernelCounts
 
 

@@ -35,7 +35,7 @@ bash "$run" --benchmark-long longlive "$out/paired" \
 bash "$run" --benchmark-long causvid "$out/square" --hot online sxm --shared
 ```
 
-单独运行实验版使用 `--benchmark-long 模型 目录 --hot sxm`。常规推理、既有 `--shared` 与 `--hot online` 的行为不变。
+单独运行实验版使用 `--benchmark-long 模型 目录 --hot sxm`。A100 完整稀疏推理现已默认使用该版本，计时可用别名 `--hot default`。既有 `--shared` 与 `--hot online` 的行为不变。
 
 [测速入口](../../long_benchmark.py)在构造原生主干之前清除 `TRANSFER_*` 环境变量。配置在每轮前单独恢复，因为 RMSNorm 和部分 KV 实现在模型加载时就已经绑定。在预热阶段，[KernelCounts](../../long_profile.py)记录实际调用，原生 LightForcing 应为零。单独省略 `--shared` 仍会继承旧脚本开启的 RMSNorm 和 RoPE，复现实验时使用上面的显式入口。
 
