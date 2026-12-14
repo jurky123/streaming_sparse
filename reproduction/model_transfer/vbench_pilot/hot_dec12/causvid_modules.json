@@ -1,0 +1,365 @@
+{
+  "model": "causvid",
+  "case": "forest_run_113",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "uuid": "da1193ff-b914-8634-a66f-436638b0a318",
+  "torch": "2.8.0+cu128",
+  "records": {
+    "chunk2_layer1": {
+      "first": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "repeat": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "warm_ms": {
+        "old": 5.483007907867432,
+        "new": 4.711423873901367,
+        "optimized": 4.4912638664245605,
+        "tuned": 4.453887939453125,
+        "fast": 4.4415998458862305
+      },
+      "pages": [
+        25,
+        123,
+        74
+      ],
+      "full_q": true,
+      "corrected": false
+    },
+    "chunk2_layer7": {
+      "first": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "repeat": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "warm_ms": {
+        "old": 12.408320426940918,
+        "new": 11.53996753692627,
+        "optimized": 9.998847961425781,
+        "tuned": 10.046976089477539,
+        "fast": 8.886783599853516
+      },
+      "pages": [
+        25,
+        123,
+        74
+      ],
+      "full_q": false,
+      "corrected": true
+    },
+    "chunk7_layer1": {
+      "first": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "repeat": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "warm_ms": {
+        "old": 8.813055992126465,
+        "new": 8.005632400512695,
+        "optimized": 7.7900800704956055,
+        "tuned": 7.617023944854736,
+        "fast": 7.5187201499938965
+      },
+      "pages": [
+        25,
+        419,
+        74
+      ],
+      "full_q": true,
+      "corrected": false
+    },
+    "chunk7_layer7": {
+      "first": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "repeat": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "warm_ms": {
+        "old": 20.769792556762695,
+        "new": 19.667455673217773,
+        "optimized": 15.28115177154541,
+        "tuned": 14.883328437805176,
+        "fast": 13.486592292785645
+      },
+      "pages": [
+        25,
+        419,
+        74
+      ],
+      "full_q": false,
+      "corrected": true
+    },
+    "chunk7_layer3": {
+      "first": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "repeat": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "warm_ms": {
+        "old": 9.489919662475586,
+        "new": 8.671232223510742,
+        "optimized": 7.621119976043701,
+        "tuned": 7.539711952209473,
+        "fast": 7.4306559562683105
+      },
+      "pages": [
+        25,
+        419,
+        74
+      ],
+      "full_q": false,
+      "corrected": false
+    }
+  }
+}

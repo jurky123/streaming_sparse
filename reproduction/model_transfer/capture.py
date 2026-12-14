@@ -1,8 +1,9 @@
 """Capture BF16 dense teacher data from the native, single-prompt inference pipelines."""
 
-from contextlib import contextmanager
+from contextlib import contextmanager, nullcontext
 from pathlib import Path
 from unittest.mock import patch
+import os
 import sys
 
 import torch
@@ -10,7 +11,8 @@ import torch
 
 @contextmanager
 def capture_dense(
-    generator, directory, chunks, steps, layers, adapter=None, save_predictions=False
+    generator, directory, chunks, steps, layers, adapter=None, save_predictions=False,
+    first_sparse_layer=1, first_sparse_chunk=2,
 ):
     """Record one Q64 tile per selected call, with its full visible KV and dense output.
 
@@ -46,7 +48,7 @@ def capture_dense(
 
     def capture(q, k, v, *args, **kwargs):
         l, c, s = state["layer"], state["chunk"], state["step"]
-        if adapter is not None and l is not None and l > 0 and c >= 2:
+        if adapter is not None and l is not None and l >= first_sparse_layer and c >= first_sparse_chunk:
             y = adapter(q, k, v, l, c, s)
         else:
             y = dense(q, k, v, *args, **kwargs)
@@ -93,7 +95,12 @@ def capture_dense(
             attn = blocks[layer].self_attn
             hooks.append(attn.register_forward_pre_hook(enter(layer)))
             hooks.append(attn.register_forward_hook(leave))
-        with patch.object(module, "attention", capture):
+        history_context = nullcontext()
+        if (adapter is not None and hasattr(adapter, "reuse_history")
+                and getattr(generator, "whole_block_history_shift", False)
+                and os.getenv("TRANSFER_REUSE_HISTORY") == "1"):
+            history_context = patch.object(adapter, "reuse_history", True)
+        with patch.object(module, "attention", capture), history_context:
             yield
     finally:
         for hook in hooks:

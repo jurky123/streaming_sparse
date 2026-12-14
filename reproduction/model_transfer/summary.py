@@ -7,7 +7,7 @@ import torch
 from local_experiments.review_v1.ops import Summary, haar
 
 
-def build(model, keys, values, valid, current_pages):
+def build(model, keys, values, valid, current_pages, *, haar_matrix=None):
     # H,P,64,D. All means, variances, softmaxes and ranges exclude padding.
     k = keys.float()
     v = values.float()
@@ -59,9 +59,11 @@ def build(model, keys, values, valid, current_pages):
     # Empty quadrants contribute no mass. Fill their value with the page mean.
     pv = torch.where((sizes > 0)[None, :, :, None], pv, vm)
     code = torch.einsum("hpgd,hdk->hpgk", pv, basis)
-    detail = (torch.einsum("ag,hpgk->hpak", haar(k), code) / 4).bfloat16()
+    if haar_matrix is None:
+        haar_matrix = haar(k)
+    detail = (torch.einsum("ag,hpgk->hpak", haar_matrix, code) / 4).bfloat16()
     approx = mean.float()[:, :, None] + torch.einsum(
-        "ag,hpak,hdk->hpgd", haar(k), detail.float(), basis
+        "ag,hpak,hdk->hpgd", haar_matrix, detail.float(), basis
     )
     stats = k.new_zeros(k.size(0), k.size(1), 4, 12)
     stats[..., :8] = (

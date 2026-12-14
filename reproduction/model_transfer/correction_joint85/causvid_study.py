@@ -16,8 +16,8 @@ if (here / "causvid/scope_results.csv").exists():
 os.environ["CUDA_VISIBLE_DEVICES"] = "GPU-8df5e331-8f9a-3cdc-af30-42b94f908018"
 import torch
 print("14B GPU", os.environ["CUDA_VISIBLE_DEVICES"], "pid", os.getpid(), flush=True)
-base = here.parents[1]
-repo = base / "streaming_sparse"
+repo = here.parents[2]
+base = repo.parent
 sys.path.insert(0, str(repo / "reproduction/model_transfer"))
 import select_layers as study
 from teacher import TextEmbedding

@@ -1,0 +1,1526 @@
+{
+  "longlive_cur": {
+    "ms": 0.45696,
+    "kernel_us": 413.068,
+    "kernels": [
+      [
+        "_features",
+        1.0,
+        230.926
+      ],
+      [
+        "projected(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float*, float*, float*, ",
+        1.0,
+        120.439
+      ],
+      [
+        "_page_summary",
+        1.0,
+        56.343
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        1.0,
+        5.36
+      ]
+    ]
+  },
+  "longlive_hist": {
+    "ms": 2.953328,
+    "kernel_us": 2831.132,
+    "kernels": [
+      [
+        "_features",
+        4.0,
+        998.201
+      ],
+      [
+        "projected(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float*, float*, float*, ",
+        4.0,
+        362.373
+      ],
+      [
+        "_page_summary",
+        4.0,
+        173.495
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, a",
+        22.0,
+        136.832
+      ],
+      [
+        "void at::native::reduce_kernel<128, 4, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_fun",
+        18.0,
+        102.127
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, a",
+        20.0,
+        89.176
+      ],
+      [
+        "ampere_sgemm_128x128_tn",
+        2.0,
+        70.647
+      ],
+      [
+        "ampere_sgemm_128x128_nn",
+        2.0,
+        70.279
+      ],
+      [
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+        14.0,
+        67.072
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::",
+        20.0,
+        64.151
+      ],
+      [
+        "Memcpy DtoD (Device -> Device)",
+        24.0,
+        61.935
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_fun",
+        8.0,
+        60.679
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        20.0,
+        60.575
+      ],
+      [
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueTyp",
+        2.0,
+        34.183
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",
+        10.0,
+        31.0
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::NormTwoOps<float, float, float>, unsigned",
+        8.0,
+        30.952
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<long, at::native::func_wrapper_t<long, at::native::sum_funct",
+        8.0,
+        27.479
+      ],
+      [
+        "void at::native::(anonymous namespace)::cunn_SpatialSoftMaxForward<float, float, float, int, at::native::(anonymous name",
+        2.0,
+        25.383
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        4.0,
+        24.736
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul> >(int, at::",
+        12.0,
+        24.0
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambd",
+        10.0,
+        19.727
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::(anonymous namespace)::pow_tensor_scalar_kernel_impl<float",
+        8.0,
+        17.704
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::(anonymous namespace)::masked",
+        6.0,
+        16.424
+      ],
+      [
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+        6.0,
+        15.769
+      ]
+    ]
+  },
+  "longlive_riskraw": {
+    "ms": 1.139408,
+    "kernel_us": 1168.052,
+    "kernels": [
+      [
+        "_risk",
+        1.0,
+        489.035
+      ],
+      [
+        "void cutlass::Kernel2<cutlass_80_tensorop_s16816gemm_bf16_256x128_32x3_tn_align2>(cutlass_80_tensorop_s16816gemm_bf16_25",
+        1.0,
+        327.237
+      ],
+      [
+        "_normalize",
+        1.0,
+        246.758
+      ],
+      [
+        "_initial",
+        1.0,
+        50.631
+      ],
+      [
+        "risk_probes_impl::probes(__nv_bfloat16 const*, long long const*, __nv_bfloat16*, float*, float*, int, int, int)",
+        1.0,
+        30.688
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIt",
+        1.0,
+        7.88
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        1.0,
+        6.44
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::MaxNanF",
+        1.0,
+        5.943
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::",
+        1.0,
+        3.44
+      ]
+    ]
+  },
+  "longlive_risk": {
+    "ms": 1.225488,
+    "kernel_us": 1246.153,
+    "kernels": [
+      [
+        "_risk",
+        1.0,
+        457.138
+      ],
+      [
+        "_normalize",
+        1.0,
+        351.58
+      ],
+      [
+        "void cutlass::Kernel2<cutlass_80_tensorop_s16816gemm_bf16_256x128_32x3_tn_align2>(cutlass_80_tensorop_s16816gemm_bf16_25",
+        1.0,
+        330.82
+      ],
+      [
+        "_initial",
+        1.0,
+        51.311
+      ],
+      [
+        "risk_probes_impl::probes(__nv_bfloat16 const*, long long const*, __nv_bfloat16*, float*, float*, int, int, int)",
+        1.0,
+        31.136
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIt",
+        1.0,
+        8.176
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        1.0,
+        6.568
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::MaxNanF",
+        1.0,
+        5.912
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::",
+        1.0,
+        3.512
+      ]
+    ]
+  },
+  "longlive_whole": {
+    "ms": 6.094392,
+    "kernel_us": 5814.929,
+    "kernels": [
+      [
+        "void exact<false, true, true, false, false>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, int const*",
+        1.0,
+        3283.628
+      ],
+      [
+        "retry",
+        1.0,
+        793.081
+      ],
+      [
+        "_risk",
+        1.0,
+        480.772
+      ],
+      [
+        "void cutlass::Kernel2<cutlass_80_tensorop_s16816gemm_bf16_256x128_32x3_tn_align2>(cutlass_80_tensorop_s16816gemm_bf16_25",
+        1.0,
+        319.789
+      ],
+      [
+        "_normalize",
+        1.0,
+        242.07
+      ],
+      [
+        "_features",
+        1.0,
+        200.478
+      ],
+      [
+        "projected(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float*, float*, float*, ",
+        1.0,
+        107.359
+      ],
+      [
+        "pack_transfer(uint4 const*, uint4 const*, uint4*, uint4*, int const*, int const*, int, int)",
+        1.0,
+        98.968
+      ],
+      [
+        "_initial",
+        1.0,
+        49.504
+      ],
+      [
+        "_page_summary",
+        1.0,
+        48.256
+      ],
+      [
+        "Memcpy DtoD (Device -> Device)",
+        1.0,
+        41.016
+      ],
+      [
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueTyp",
+        3.0,
+        37.248
+      ],
+      [
+        "risk_probes_impl::probes(__nv_bfloat16 const*, long long const*, __nv_bfloat16*, float*, float*, int, int, int)",
+        1.0,
+        33.384
+      ],
+      [
+        "encode",
+        1.0,
+        29.104
+      ],
+      [
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueTyp",
+        1.0,
+        8.296
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIt",
+        1.0,
+        7.584
+      ],
+      [
+        "void at::native::_scatter_gather_elementwise_kernel<128, 8, at::native::_cuda_scatter_fill_internal_kernel<at::native::O",
+        1.0,
+        7.072
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        1.0,
+        6.424
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::MaxNanF",
+        1.0,
+        5.784
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        1.0,
+        4.656
+      ],
+      [
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+        1.0,
+        4.504
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::",
+        1.0,
+        3.36
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<bool>, std::array<char*, 1ul> >(int, at::nativ",
+        1.0,
+        2.592
+      ]
+    ]
+  },
+  "longlive_reader7": {
+    "ms": 5.589136,
+    "flags": [
+      true,
+      true,
+      true
+    ],
+    "kernel_us": 5555.814,
+    "kernels": [
+      [
+        "reader_states_impl::states(float const*, __nv_bfloat162 const*, float2 const*, float4 const*, bool const*, int const*, f",
+        3.0,
+        2260.869
+      ],
+      [
+        "_grouped_gains",
+        6.0,
+        1688.195
+      ],
+      [
+        "Memcpy DtoD (Device -> Device)",
+        18.0,
+        441.9
+      ],
+      [
+        "ampere_sgemm_32x128_tn",
+        5.0,
+        355.245
+      ],
+      [
+        "void gemmSN_NN_kernel<float, 128, 2, 4, 8, 4, 4, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStr",
+        1.0,
+        127.743
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        5.0,
+        105.375
+      ],
+      [
+        "_pool",
+        6.0,
+        99.831
+      ],
+      [
+        "_merge",
+        3.0,
+        68.711
+      ],
+      [
+        "reader_features_impl::pages(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, floa",
+        1.0,
+        61.336
+      ],
+      [
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+        1.0,
+        32.0
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kerne",
+        4.0,
+        26.753
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::WelfordOps<float, float, int, thrust::THR",
+        3.0,
+        21.32
+      ],
+      [
+        "ampere_sgemm_128x32_nn",
+        1.0,
+        20.04
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsi",
+        3.0,
+        19.392
+      ],
+      [
+        "void at::native::_scatter_gather_elementwise_kernel<128, 8, at::native::_cuda_scatter_gather_internal_kernel<true, at::n",
+        3.0,
+        18.008
+      ],
+      [
+        "_actions",
+        3.0,
+        17.616
+      ],
+      [
+        "_coef",
+        3.0,
+        14.903
+      ],
+      [
+        "void at::native::_scatter_gather_elementwise_kernel<128, 8, at::native::_cuda_scatter_fill_internal_kernel<at::native::O",
+        2.0,
+        12.848
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MaxOps<float>, unsigned int, float, 4, 4>",
+        3.0,
+        12.384
+      ],
+      [
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueTyp",
+        3.0,
+        11.448
+      ],
+      [
+        "_features",
+        3.0,
+        10.336
+      ],
+      [
+        "std::enable_if<!(false), void>::type internal::gemvx::kernel<int, int, float, float, float, float, false, true, true, fa",
+        3.0,
+        9.913
+      ],
+      [
+        "_apply",
+        3.0,
+        9.832
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::Ge",
+        2.0,
+        8.328
+      ]
+    ]
+  },
+  "longlive_reader29": {
+    "ms": 5.953216,
+    "flags": [
+      true,
+      true,
+      true
+    ],
+    "kernel_us": 5512.551,
+    "kernels": [
+      [
+        "reader_states_impl::states(float const*, __nv_bfloat162 const*, float2 const*, float4 const*, bool const*, int const*, f",
+        3.0,
+        2229.426
+      ],
+      [
+        "_grouped_gains",
+        6.0,
+        1670.974
+      ],
+      [
+        "Memcpy DtoD (Device -> Device)",
+        18.0,
+        442.47
+      ],
+      [
+        "ampere_sgemm_32x128_tn",
+        5.0,
+        344.574
+      ],
+      [
+        "void gemmSN_NN_kernel<float, 128, 2, 4, 8, 4, 4, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStr",
+        1.0,
+        126.36
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        5.0,
+        103.631
+      ],
+      [
+        "_pool",
+        6.0,
+        97.416
+      ],
+      [
+        "_merge",
+        3.0,
+        68.16
+      ],
+      [
+        "reader_features_impl::pages(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, floa",
+        1.0,
+        60.304
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::WelfordOps<float, float, int, thrust::THR",
+        3.0,
+        42.648
+      ],
+      [
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+        1.0,
+        31.464
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kerne",
+        4.0,
+        26.56
+      ],
+      [
+        "ampere_sgemm_128x32_nn",
+        1.0,
+        19.671
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsi",
+        3.0,
+        19.153
+      ],
+      [
+        "void at::native::_scatter_gather_elementwise_kernel<128, 8, at::native::_cuda_scatter_gather_internal_kernel<true, at::n",
+        3.0,
+        17.832
+      ],
+      [
+        "_actions",
+        3.0,
+        17.024
+      ],
+      [
+        "_coef",
+        3.0,
+        14.712
+      ],
+      [
+        "_apply",
+        3.0,
+        14.336
+      ],
+      [
+        "void at::native::_scatter_gather_elementwise_kernel<128, 8, at::native::_cuda_scatter_fill_internal_kernel<at::native::O",
+        2.0,
+        12.64
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MaxOps<float>, unsigned int, float, 4, 4>",
+        3.0,
+        12.175
+      ],
+      [
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueTyp",
+        3.0,
+        11.295
+      ],
+      [
+        "_features",
+        3.0,
+        10.144
+      ],
+      [
+        "std::enable_if<!(false), void>::type internal::gemvx::kernel<int, int, float, float, float, float, false, true, true, fa",
+        3.0,
+        9.728
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::Ge",
+        2.0,
+        8.256
+      ]
+    ]
+  },
+  "longlive_reader-1": {
+    "ms": 23.271551,
+    "flags": [
+      false,
+      false,
+      true
+    ],
+    "kernel_us": 22295.03,
+    "kernels": [
+      [
+        "reader_kernel",
+        2.0,
+        7922.076
+      ],
+      [
+        "action_kernel",
+        4.0,
+        2442.75
+      ],
+      [
+        "reader_states_impl::states(float const*, __nv_bfloat162 const*, float2 const*, float4 const*, bool const*, int const*, f",
+        3.0,
+        1943.057
+      ],
+      [
+        "_grouped_gains",
+        6.0,
+        1588.604
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        64.0,
+        1410.621
+      ],
+      [
+        "void gemmSN_NN_kernel<double, 128, 2, 4, 8, 4, 4, false, cublasGemvTensorStridedBatched<double const>, cublasGemvTensorS",
+        4.0,
+        610.755
+      ],
+      [
+        "void cutlass::Kernel2<cutlass_80_tensorop_d884gemm_32x32_16x5_nn_align1>(cutlass_80_tensorop_d884gemm_32x32_16x5_nn_alig",
+        4.0,
+        570.548
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<double> >(at:",
+        28.0,
+        414.676
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::MaxNanF",
+        2.0,
+        404.925
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_fun",
+        2.0,
+        365.813
+      ],
+      [
+        "ampere_sgemm_32x32_sliced1x4_tn",
+        4.0,
+        359.894
+      ],
+      [
+        "Memcpy DtoD (Device -> Device)",
+        24.0,
+        350.037
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::logaddexp_kernel_cuda(at::Ten",
+        16.0,
+        335.357
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<double, at::native::func_wrapper_t<double, at::native::MaxNa",
+        16.0,
+        297.279
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<double, at::native::func_wrapper_t<double, at::native::sum_f",
+        12.0,
+        246.775
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::",
+        7.0,
+        230.429
+      ],
+      [
+        "void (anonymous namespace)::softmax_warp_forward<double, double, double, 4, false, false>(double*, double const*, int, i",
+        4.0,
+        217.301
+      ],
+      [
+        "void gemmSN_NN_kernel<float, 128, 2, 4, 8, 4, 4, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStr",
+        2.0,
+        191.51
+      ],
+      [
+        "ampere_sgemm_32x128_tn",
+        6.0,
+        186.11
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<2, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::op",
+        12.0,
+        175.71
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::(anonymous namespace)::masked",
+        8.0,
+        163.094
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::op",
+        2.0,
+        161.679
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        9.0,
+        158.471
+      ],
+      [
+        "_pool",
+        10.0,
+        105.367
+      ]
+    ]
+  },
+  "causvid_cur": {
+    "ms": 0.698984,
+    "kernel_us": 647.737,
+    "kernels": [
+      [
+        "_features",
+        1.0,
+        212.278
+      ],
+      [
+        "projected(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float*, float*, float*, ",
+        1.0,
+        114.455
+      ],
+      [
+        "_page_summary",
+        1.0,
+        50.583
+      ],
+      [
+        "ampere_sgemm_128x128_tn",
+        1.0,
+        28.864
+      ],
+      [
+        "Memcpy DtoD (Device -> Device)",
+        12.0,
+        27.0
+      ],
+      [
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+        5.0,
+        19.616
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::",
+        7.0,
+        18.967
+      ],
+      [
+        "void at::native::reduce_kernel<128, 4, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_fun",
+        4.0,
+        18.568
+      ],
+      [
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueTyp",
+        2.0,
+        15.264
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        4.0,
+        13.463
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_fun",
+        2.0,
+        10.376
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        2.0,
+        9.72
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",
+        5.0,
+        8.144
+      ],
+      [
+        "tail8_stats_impl::stats8(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, __nv_bfloat16 const*, f",
+        1.0,
+        7.664
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",
+        2.0,
+        7.136
+      ],
+      [
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned ",
+        2.0,
+        6.952
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambd",
+        4.0,
+        6.568
+      ],
+      [
+        "void gemv2T_kernel_val<int, int, float, float, float, float, 128, 16, 2, 2, false, false, cublasGemvParamsEx<int, cublas",
+        2.0,
+        5.968
+      ],
+      [
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy<at::native::(anonymous namespace)::OpaqueType<2u>, unsigned ",
+        1.0,
+        5.904
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::BUnaryFunctor<float, float, float, at::native::binary_inte",
+        3.0,
+        5.287
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::FillFunctor<float> >(at::Tens",
+        3.0,
+        5.239
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul> >(int, at::",
+        3.0,
+        5.12
+      ],
+      [
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueTyp",
+        1.0,
+        4.456
+      ],
+      [
+        "ampere_sgemm_32x32_sliced1x4_nt",
+        1.0,
+        4.456
+      ]
+    ]
+  },
+  "causvid_hist": {
+    "ms": 5.650184,
+    "kernel_us": 5551.898,
+    "kernels": [
+      [
+        "_features",
+        7.0,
+        1808.53
+      ],
+      [
+        "projected(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float*, float*, float*, ",
+        7.0,
+        691.899
+      ],
+      [
+        "_page_summary",
+        7.0,
+        308.582
+      ],
+      [
+        "ampere_sgemm_128x128_tn",
+        7.0,
+        202.607
+      ],
+      [
+        "void at::native::reduce_kernel<128, 4, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_fun",
+        43.0,
+        202.464
+      ],
+      [
+        "ampere_sgemm_128x128_nn",
+        7.0,
+        202.015
+      ],
+      [
+        "Memcpy DtoD (Device -> Device)",
+        90.0,
+        198.141
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::",
+        60.0,
+        165.342
+      ],
+      [
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+        39.0,
+        154.59
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_fun",
+        23.0,
+        138.711
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, a",
+        22.0,
+        115.479
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        38.0,
+        111.232
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl<at::native::BinaryFunctor<float, float, float, a",
+        20.0,
+        75.905
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",
+        25.0,
+        75.383
+      ],
+      [
+        "void at::native::(anonymous namespace)::cunn_SpatialSoftMaxForward<float, float, float, int, at::native::(anonymous name",
+        7.0,
+        73.295
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        14.0,
+        69.823
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",
+        37.0,
+        60.447
+      ],
+      [
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueTyp",
+        2.0,
+        58.848
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul> >(int, at::",
+        32.0,
+        55.487
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambd",
+        30.0,
+        48.624
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::BUnaryFunctor<float, float, float, at::native::binary_inte",
+        26.0,
+        44.198
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, f",
+        14.0,
+        43.583
+      ],
+      [
+        "void gemv2T_kernel_val<int, int, float, float, float, float, 128, 16, 2, 2, false, false, cublasGemvParamsEx<int, cublas",
+        14.0,
+        42.583
+      ],
+      [
+        "tail8_stats_impl::stats8(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, __nv_bfloat16 const*, f",
+        5.0,
+        37.208
+      ]
+    ]
+  },
+  "causvid_riskraw": {
+    "ms": 1.497808,
+    "kernel_us": 1550.655,
+    "kernels": [
+      [
+        "_risk",
+        1.0,
+        674.897
+      ],
+      [
+        "ampere_s1688gemm_bf16_256x128_ldg8_stages_32x1_tn",
+        1.0,
+        401.475
+      ],
+      [
+        "_normalize",
+        1.0,
+        346.036
+      ],
+      [
+        "_initial",
+        1.0,
+        65.087
+      ],
+      [
+        "risk_probes_impl::probes(__nv_bfloat16 const*, long long const*, __nv_bfloat16*, float*, float*, int, int, int)",
+        1.0,
+        35.272
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        1.0,
+        9.872
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIt",
+        1.0,
+        8.192
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::MaxNanF",
+        1.0,
+        6.072
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::",
+        1.0,
+        3.752
+      ]
+    ]
+  },
+  "causvid_risk": {
+    "ms": 1.585848,
+    "kernel_us": 1635.668,
+    "kernels": [
+      [
+        "_risk",
+        1.0,
+        625.472
+      ],
+      [
+        "_normalize",
+        1.0,
+        459.354
+      ],
+      [
+        "ampere_s1688gemm_bf16_256x128_ldg8_stages_32x1_tn",
+        1.0,
+        416.987
+      ],
+      [
+        "_initial",
+        1.0,
+        67.359
+      ],
+      [
+        "risk_probes_impl::probes(__nv_bfloat16 const*, long long const*, __nv_bfloat16*, float*, float*, int, int, int)",
+        1.0,
+        36.368
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        1.0,
+        10.592
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIt",
+        1.0,
+        9.08
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::MaxNanF",
+        1.0,
+        6.576
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::",
+        1.0,
+        3.88
+      ]
+    ]
+  },
+  "causvid_whole": {
+    "ms": 7.731448,
+    "kernel_us": 7611.898,
+    "kernels": [
+      [
+        "void exact<false, true, true, false, false>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, int const*",
+        1.0,
+        4966.7
+      ],
+      [
+        "_risk",
+        1.0,
+        676.643
+      ],
+      [
+        "ampere_s1688gemm_bf16_256x128_ldg8_stages_32x1_tn",
+        1.0,
+        404.933
+      ],
+      [
+        "_normalize",
+        1.0,
+        348.582
+      ],
+      [
+        "_features",
+        1.0,
+        234.854
+      ],
+      [
+        "projected(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float*, float*, float*, ",
+        1.0,
+        124.007
+      ],
+      [
+        "pack_transfer(uint4 const*, uint4 const*, uint4*, uint4*, int const*, int const*, int, int)",
+        1.0,
+        109.695
+      ],
+      [
+        "Memcpy DtoD (Device -> Device)",
+        13.0,
+        85.761
+      ],
+      [
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueTyp",
+        5.0,
+        80.119
+      ],
+      [
+        "_initial",
+        1.0,
+        65.271
+      ],
+      [
+        "encode",
+        1.0,
+        57.536
+      ],
+      [
+        "_page_summary",
+        1.0,
+        57.023
+      ],
+      [
+        "risk_probes_impl::probes(__nv_bfloat16 const*, long long const*, __nv_bfloat16*, float*, float*, int, int, int)",
+        1.0,
+        38.488
+      ],
+      [
+        "ampere_sgemm_128x128_tn",
+        1.0,
+        32.544
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul> >(int, ",
+        3.0,
+        29.28
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::",
+        8.0,
+        25.192
+      ],
+      [
+        "retry",
+        1.0,
+        22.904
+      ],
+      [
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+        5.0,
+        22.039
+      ],
+      [
+        "void at::native::reduce_kernel<128, 4, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_fun",
+        4.0,
+        20.928
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        3.0,
+        20.673
+      ],
+      [
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueTyp",
+        2.0,
+        19.48
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        4.0,
+        15.536
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_fun",
+        2.0,
+        11.664
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<float, float, float, at::native::binary_inte",
+        5.0,
+        9.112
+      ]
+    ]
+  },
+  "causvid_reader7": {
+    "ms": 7.798768,
+    "flags": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "kernel_us": 7780.322,
+    "kernels": [
+      [
+        "reader_states_impl::states(float const*, __nv_bfloat162 const*, float2 const*, float4 const*, bool const*, int const*, f",
+        10.0,
+        3073.328
+      ],
+      [
+        "_grouped_gains",
+        20.0,
+        1878.554
+      ],
+      [
+        "Memcpy DtoD (Device -> Device)",
+        25.0,
+        599.715
+      ],
+      [
+        "ampere_sgemm_32x128_tn",
+        5.0,
+        552.004
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        22.0,
+        237.613
+      ],
+      [
+        "void gemmSN_NN_kernel<float, 128, 2, 4, 8, 4, 4, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStr",
+        1.0,
+        230.23
+      ],
+      [
+        "_pool",
+        20.0,
+        171.328
+      ],
+      [
+        "_merge",
+        10.0,
+        125.616
+      ],
+      [
+        "reader_features_impl::pages(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, floa",
+        1.0,
+        105.863
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::WelfordOps<float, float, int, thrust::THR",
+        10.0,
+        62.935
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kerne",
+        11.0,
+        59.296
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsi",
+        10.0,
+        51.423
+      ],
+      [
+        "_coef",
+        10.0,
+        51.27
+      ],
+      [
+        "void at::native::_scatter_gather_elementwise_kernel<128, 8, at::native::_cuda_scatter_gather_internal_kernel<true, at::n",
+        10.0,
+        42.655
+      ],
+      [
+        "_actions",
+        10.0,
+        40.24
+      ],
+      [
+        "_apply",
+        10.0,
+        39.464
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MaxOps<float>, unsigned int, float, 4, 4>",
+        10.0,
+        38.328
+      ],
+      [
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+        1.0,
+        34.415
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        10.0,
+        31.967
+      ],
+      [
+        "_features",
+        10.0,
+        31.624
+      ],
+      [
+        "std::enable_if<!(false), void>::type internal::gemvx::kernel<int, int, float, float, float, float, false, true, true, fa",
+        10.0,
+        27.896
+      ],
+      [
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueTyp",
+        10.0,
+        25.016
+      ],
+      [
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueTyp",
+        10.0,
+        20.888
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<double, double, bool, at::native::(anonymous",
+        10.0,
+        20.768
+      ]
+    ]
+  },
+  "causvid_reader38": {
+    "ms": 7.768768,
+    "flags": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "kernel_us": 7774.998,
+    "kernels": [
+      [
+        "reader_states_impl::states(float const*, __nv_bfloat162 const*, float2 const*, float4 const*, bool const*, int const*, f",
+        10.0,
+        3015.776
+      ],
+      [
+        "_grouped_gains",
+        20.0,
+        1888.609
+      ],
+      [
+        "Memcpy DtoD (Device -> Device)",
+        25.0,
+        601.676
+      ],
+      [
+        "ampere_sgemm_32x128_tn",
+        5.0,
+        556.548
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        22.0,
+        238.838
+      ],
+      [
+        "void gemmSN_NN_kernel<float, 128, 2, 4, 8, 4, 4, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStr",
+        1.0,
+        231.486
+      ],
+      [
+        "_pool",
+        20.0,
+        172.414
+      ],
+      [
+        "_merge",
+        10.0,
+        126.199
+      ],
+      [
+        "reader_features_impl::pages(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, floa",
+        1.0,
+        107.063
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::WelfordOps<float, float, int, thrust::THR",
+        10.0,
+        85.663
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kerne",
+        11.0,
+        60.055
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsi",
+        10.0,
+        51.712
+      ],
+      [
+        "_coef",
+        10.0,
+        51.273
+      ],
+      [
+        "void at::native::_scatter_gather_elementwise_kernel<128, 8, at::native::_cuda_scatter_gather_internal_kernel<true, at::n",
+        10.0,
+        43.217
+      ],
+      [
+        "_actions",
+        10.0,
+        40.432
+      ],
+      [
+        "_apply",
+        10.0,
+        40.047
+      ],
+      [
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MaxOps<float>, unsigned int, float, 4, 4>",
+        10.0,
+        38.8
+      ],
+      [
+        "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+        1.0,
+        34.496
+      ],
+      [
+        "_features",
+        10.0,
+        32.712
+      ],
+      [
+        "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+        10.0,
+        32.176
+      ],
+      [
+        "std::enable_if<!(false), void>::type internal::gemvx::kernel<int, int, float, float, float, float, false, true, true, fa",
+        10.0,
+        28.207
+      ],
+      [
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueTyp",
+        10.0,
+        25.272
+      ],
+      [
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueTyp",
+        10.0,
+        21.209
+      ],
+      [
+        "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<double, double, bool, at::native::(anonymous",
+        10.0,
+        21.072
+      ]
+    ]
+  }
+}

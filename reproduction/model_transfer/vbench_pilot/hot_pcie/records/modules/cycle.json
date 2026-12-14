@@ -1,0 +1,977 @@
+{
+  "longlive": {
+    "methods": [
+      "aligned",
+      "stream"
+    ],
+    "records": {
+      "chunk2_layer1": {
+        "first": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "aligned": 4.451327800750732,
+          "stream": 4.330495834350586
+        },
+        "pages": [
+          14,
+          207,
+          110
+        ],
+        "full_q": true,
+        "corrected": false
+      },
+      "chunk4_layer1": {
+        "first": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "aligned": 5.298175811767578,
+          "stream": 5.063680171966553
+        },
+        "pages": [
+          14,
+          317,
+          110
+        ],
+        "full_q": true,
+        "corrected": false,
+        "cycle": {
+          "differences": {
+            "0": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "1": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "2": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "3": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "clean": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            }
+          },
+          "samples_ms": {
+            "aligned": [
+              27.95212745666504,
+              28.0053768157959,
+              28.30745506286621,
+              28.290048599243164,
+              28.073984146118164,
+              28.15897560119629,
+              28.010496139526367,
+              27.864063262939453,
+              28.434431076049805
+            ],
+            "stream": [
+              26.028032302856445,
+              26.496000289916992,
+              26.50009536743164,
+              26.555391311645508,
+              26.250240325927734,
+              26.612735748291016,
+              26.638336181640625,
+              26.655744552612305,
+              26.78374481201172
+            ]
+          },
+          "median_ms": {
+            "aligned": 28.073984146118164,
+            "stream": 26.555391311645508
+          }
+        }
+      },
+      "chunk4_layer7": {
+        "first": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "corrected_ids": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "corrected_ids": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "aligned": 8.28876781463623,
+          "stream": 7.911935806274414
+        },
+        "pages": [
+          14,
+          317,
+          110
+        ],
+        "full_q": false,
+        "corrected": true,
+        "cycle": {
+          "differences": {
+            "0": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "1": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "2": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "3": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "clean": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            }
+          },
+          "samples_ms": {
+            "aligned": [
+              40.06911849975586,
+              40.448001861572266,
+              40.10905456542969,
+              42.032127380371094,
+              40.14796829223633,
+              40.43775939941406,
+              40.36608123779297,
+              40.90163040161133,
+              40.10496139526367
+            ],
+            "stream": [
+              37.91155242919922,
+              38.33036804199219,
+              38.11225509643555,
+              38.6426887512207,
+              38.19007873535156,
+              38.189056396484375,
+              37.87673568725586,
+              38.87820816040039,
+              38.44812774658203
+            ]
+          },
+          "median_ms": {
+            "aligned": 40.36608123779297,
+            "stream": 38.19007873535156
+          }
+        }
+      },
+      "chunk4_layer29": {
+        "first": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "corrected_ids": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "corrected_ids": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "aligned": 11.46777629852295,
+          "stream": 11.12012767791748
+        },
+        "pages": [
+          14,
+          317,
+          110
+        ],
+        "full_q": false,
+        "corrected": true,
+        "cycle": {
+          "differences": {
+            "0": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "1": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "2": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "3": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "clean": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            }
+          },
+          "samples_ms": {
+            "aligned": [
+              63.928321838378906,
+              64.63590240478516,
+              63.940608978271484,
+              64.3430404663086,
+              64.3420181274414,
+              64.38195037841797,
+              64.35737609863281,
+              64.97382354736328,
+              64.55193328857422
+            ],
+            "stream": [
+              58.914817810058594,
+              60.45695877075195,
+              59.8394889831543,
+              59.633663177490234,
+              59.80160140991211,
+              59.486209869384766,
+              59.31212615966797,
+              59.970558166503906,
+              59.55788803100586
+            ]
+          },
+          "median_ms": {
+            "aligned": 64.35737609863281,
+            "stream": 59.633663177490234
+          }
+        }
+      }
+    }
+  },
+  "causvid": {
+    "methods": [
+      "direct",
+      "stream"
+    ],
+    "records": {
+      "chunk2_layer1": {
+        "first": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "direct": 4.225024223327637,
+          "stream": 3.8932480812072754
+        },
+        "pages": [
+          25,
+          123,
+          74
+        ],
+        "full_q": true,
+        "corrected": false
+      },
+      "chunk7_layer1": {
+        "first": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "direct": 7.175168037414551,
+          "stream": 6.67955207824707
+        },
+        "pages": [
+          25,
+          419,
+          74
+        ],
+        "full_q": true,
+        "corrected": false,
+        "cycle": {
+          "differences": {
+            "0": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "1": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "2": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "3": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "4": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "5": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "6": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "7": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "8": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "clean": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            }
+          },
+          "samples_ms": {
+            "direct": [
+              76.35558319091797,
+              77.29561614990234,
+              78.5633316040039,
+              76.32179260253906,
+              76.73241424560547,
+              77.34989166259766,
+              77.58335876464844,
+              77.89363098144531,
+              77.11027526855469
+            ],
+            "stream": [
+              69.38521575927734,
+              70.65907287597656,
+              72.04761505126953,
+              70.13478088378906,
+              71.1167984008789,
+              70.90790557861328,
+              69.8255386352539,
+              70.23616027832031,
+              71.36665344238281
+            ]
+          },
+          "median_ms": {
+            "direct": 77.29561614990234,
+            "stream": 70.65907287597656
+          }
+        }
+      },
+      "chunk7_layer7": {
+        "first": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "corrected_ids": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "corrected_ids": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "direct": 11.75705623626709,
+          "stream": 11.103232383728027
+        },
+        "pages": [
+          25,
+          419,
+          74
+        ],
+        "full_q": false,
+        "corrected": true,
+        "cycle": {
+          "differences": {
+            "0": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "1": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "2": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "3": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "4": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "5": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "6": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "7": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "8": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "clean": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            }
+          },
+          "samples_ms": {
+            "direct": [
+              117.8951644897461,
+              119.8018569946289,
+              117.8787841796875,
+              118.38361358642578,
+              117.35142517089844,
+              119.62675476074219,
+              118.48499298095703,
+              119.75782775878906,
+              118.75122833251953
+            ],
+            "stream": [
+              110.91865539550781,
+              110.37593841552734,
+              111.05587005615234,
+              110.62477111816406,
+              110.63398742675781,
+              111.25862121582031,
+              110.21209716796875,
+              111.72966766357422,
+              110.61555480957031
+            ]
+          },
+          "median_ms": {
+            "direct": 118.48499298095703,
+            "stream": 110.63398742675781
+          }
+        }
+      },
+      "chunk7_layer38": {
+        "first": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "corrected_ids": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "corrected_ids": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "direct": 13.404159545898438,
+          "stream": 12.725248336791992
+        },
+        "pages": [
+          25,
+          419,
+          74
+        ],
+        "full_q": false,
+        "corrected": true,
+        "cycle": {
+          "differences": {
+            "0": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "1": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "2": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "3": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "4": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "5": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "6": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "7": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "8": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "corrected_ids": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "clean": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            }
+          },
+          "samples_ms": {
+            "direct": [
+              133.8296356201172,
+              133.5562286376953,
+              134.3662109375,
+              134.33753967285156,
+              133.6688690185547,
+              133.7313232421875,
+              135.4536895751953,
+              135.71685791015625,
+              135.3164825439453
+            ],
+            "stream": [
+              125.53523254394531,
+              126.2745590209961,
+              126.31449890136719,
+              127.23609924316406,
+              127.05177307128906,
+              127.21868896484375,
+              126.13426971435547,
+              127.07532501220703,
+              126.40153503417969
+            ]
+          },
+          "median_ms": {
+            "direct": 134.33753967285156,
+            "stream": 126.40153503417969
+          }
+        }
+      },
+      "chunk7_layer3": {
+        "first": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "stream": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "direct": 7.183872222900391,
+          "stream": 6.807551860809326
+        },
+        "pages": [
+          25,
+          419,
+          74
+        ],
+        "full_q": false,
+        "corrected": false,
+        "cycle": {
+          "differences": {
+            "0": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "1": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "2": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "3": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "4": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "5": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "6": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "7": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "8": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            },
+            "clean": {
+              "stream": {
+                "initial_ids": 0,
+                "risk": 0,
+                "retry_flags": 0,
+                "output": 0
+              }
+            }
+          },
+          "samples_ms": {
+            "direct": [
+              76.36377716064453,
+              76.189697265625,
+              77.07135772705078,
+              76.14157104492188,
+              75.9029769897461,
+              77.12051391601562,
+              75.94086456298828,
+              76.91366577148438,
+              75.9019546508789
+            ],
+            "stream": [
+              70.24845123291016,
+              70.71743774414062,
+              70.9775390625,
+              69.93612670898438,
+              70.39590454101562,
+              70.82803344726562,
+              70.05388641357422,
+              70.91097259521484,
+              70.72358703613281
+            ]
+          },
+          "median_ms": {
+            "direct": 76.189697265625,
+            "stream": 70.71743774414062
+          }
+        }
+      }
+    }
+  }
+}

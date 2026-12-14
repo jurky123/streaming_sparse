@@ -21,20 +21,25 @@ def sum4(x,M:tl.constexpr,P:tl.constexpr,SEQ:tl.constexpr):
     else:return tl.sum(x,2)
 
 @tr.jit
-def _risk_tile(b,U,QN,Z,NORM,ST,TH,C,OUT,T:tl.constexpr,M:tl.constexpr,P:tl.constexpr,BP:tl.constexpr,SEQ:tl.constexpr=False,FSEQ:tl.constexpr=False,LIB:tl.constexpr=False,PER:tl.constexpr=False,INLINE_U:tl.constexpr=False,LOGIT_TILE:tl.constexpr=0,FRACTION=None,LAST_M:tl.constexpr=0):
+def _risk_tile(b,U,QN,Z,NORM,ST,TH,C,OUT,T:tl.constexpr,M:tl.constexpr,P:tl.constexpr,BP:tl.constexpr,SEQ:tl.constexpr=False,FSEQ:tl.constexpr=False,LIB:tl.constexpr=False,PER:tl.constexpr=False,INLINE_U:tl.constexpr=False,LOGIT_TILE:tl.constexpr=0,FRACTION=None,LAST_M:tl.constexpr=0,SCALE_BIAS=None,PLANE_STATS:tl.constexpr=False):
     head=b//T;p=tl.program_id(1)*BP+tl.arange(0,BP);m=tl.arange(0,M);r=tl.arange(0,4)
-    base=ST+((head*P+p[None,:,None])*4+r[None,None,:])*12
+    # Page-major [H,P,4,12] or feature-major [H,12,P,4].
+    STEP:tl.constexpr=4*P if PLANE_STATS else 1
+    if PLANE_STATS:
+        base=ST+(head*12*P+p[None,:,None])*4+r[None,None,:]
+    else:
+        base=ST+((head*P+p[None,:,None])*4+r[None,None,:])*12
     if INLINE_U:
         u=tl.full((M,BP,4),0,tl.float32)
         for g in tl.static_range(8):
             q2=tl.load(U+(b*M+m)*8+g)
-            variance=tl.load(base+g,p[None,:,None]<P,0).to(tl.float32)
+            variance=tl.load(base+g*STEP,p[None,:,None]<P,0).to(tl.float32)
             u=tl.fma(q2[:,None,None],variance,u)
     else:
         u=tl.load(U+((b*M+m[:,None,None])*P+p[None,:,None])*4+r[None,None,:],p[None,:,None]<P,0)
     u=tl.maximum(u,0)
     norm=tl.load(QN+b*M+m)
-    beta=norm[:,None,None]*tl.load(base+8,p[None,:,None]<P,0).to(tl.float32)
+    beta=norm[:,None,None]*tl.load(base+8*STEP,p[None,:,None]<P,0).to(tl.float32)
     if LOGIT_TILE:
         col=p[None,:,None]*4+r[None,None,:]
         offset=((b*tr.cdiv(P*4,LOGIT_TILE)+col//LOGIT_TILE)*M+m[:,None,None])*LOGIT_TILE+col%LOGIT_TILE
@@ -42,17 +47,22 @@ def _risk_tile(b,U,QN,Z,NORM,ST,TH,C,OUT,T:tl.constexpr,M:tl.constexpr,P:tl.cons
         offset=((b*M+m[:,None,None])*P+p[None,:,None])*4+r[None,None,:]
     logits=tl.load(Z+offset,p[None,:,None]<P,-float('inf')).to(tl.float32)
     mx=tl.load(NORM+(b*M+m)*2);den=tl.load(NORM+(b*M+m)*2+1)
+    if SCALE_BIAS is not None:
+        logits=logits*0.08838834764831845+tl.load(SCALE_BIAS+p[None,:,None]*4+r[None,None,:],p[None,:,None]<P,0.)
     prob=tl.exp(logits-mx[:,None,None])/den[:,None,None]
     alpha=sum4(prob,M,BP,SEQ)
-    mu=tl.load(ST+((head*P+p)*4)*12+11,p<P,0).to(tl.float32)
+    if PLANE_STATS:
+        mu=tl.load(ST+((head*12+11)*P+p)*4,p<P,0).to(tl.float32)
+    else:
+        mu=tl.load(ST+((head*P+p)*4)*12+11,p<P,0).to(tl.float32)
     c=tl.load(C+head*P+p,p<P,0)
     if FRACTION is None:
         uniform=.25
     else:
         uniform=tl.load(FRACTION+p[None,:,None]*4+r[None,None,:],p[None,:,None]<P,0)
-    x0=alpha*mu[None,:]+sum4(tl.abs(prob-alpha[:,:,None]*uniform)*tl.load(base+9,p[None,:,None]<P,0).to(tl.float32),M,BP,SEQ)
+    x0=alpha*mu[None,:]+sum4(tl.abs(prob-alpha[:,:,None]*uniform)*tl.load(base+9*STEP,p[None,:,None]<P,0).to(tl.float32),M,BP,SEQ)
     root=lib.sqrt(u) if LIB else tl.sqrt(u)
-    x1=sum4(prob*root*tl.load(base+10,p[None,:,None]<P,0).to(tl.float32),M,BP,SEQ)
+    x1=sum4(prob*root*tl.load(base+10*STEP,p[None,:,None]<P,0).to(tl.float32),M,BP,SEQ)
     x2=c[None,:]*sum4(prob*beta,M,BP,SEQ)
     x3=c[None,:]*sum4(prob*(u+beta*beta),M,BP,SEQ)
     # Match the balanced four-term reduction in the original feature sum.
@@ -93,7 +103,7 @@ def risk(probes,z,summary,theta,inline=False,direct_bound=False):
     return out.mean(2) if PER_PROBE else out
 
 @tr.jit
-def _normalize(Z,OUT,P:tl.constexpr,B:tl.constexpr,LOGIT_TILE:tl.constexpr=0,BIAS=None):
+def _normalize(Z,OUT,P:tl.constexpr,B:tl.constexpr,LOGIT_TILE:tl.constexpr=0,BIAS=None,WRITE_LOGITS:tl.constexpr=True):
  row=tl.program_id(0);i=tl.arange(0,B)
  if LOGIT_TILE:
   offset=((row//16*tr.cdiv(P*4,LOGIT_TILE)+i//LOGIT_TILE)*16+row%16)*LOGIT_TILE+i%LOGIT_TILE
@@ -101,7 +111,7 @@ def _normalize(Z,OUT,P:tl.constexpr,B:tl.constexpr,LOGIT_TILE:tl.constexpr=0,BIA
  z=tl.load(Z+offset,i<P*4,-float('inf')).to(tl.float32)
  if BIAS is not None:
   z=z*0.08838834764831845+tl.load(BIAS+i,i<P*4,0.)
-  tl.store(Z+offset,z,i<P*4)
+  if WRITE_LOGITS:tl.store(Z+offset,z,i<P*4)
  mx=tl.max(z,0);den=tl.sum(tl.exp(z-mx),0)
  tl.store(OUT+row*2,mx);tl.store(OUT+row*2+1,den)
 @torch.library.custom_op('streaming_sparse::risk_row_norm',mutates_args=())
@@ -122,11 +132,11 @@ def matched_normalizer(z:torch.Tensor)->torch.Tensor:
 @matched_normalizer.register_fake
 def _(z):return z.new_empty((*z.shape[:3],2))
 
-def scale_and_normalize(z,logsize):
+def scale_and_normalize(z,logsize,*,write_logits=True):
  """Scale the raw D128 dot products, add log group size and keep logits for Reader."""
  out=z.new_empty((*z.shape[:3],2))
  p=z.shape[-2]
- _normalize[(out.numel()//2,)](z,out,p,tr.next_power_of_2(p*4),BIAS=logsize,
+ _normalize[(out.numel()//2,)](z,out,p,tr.next_power_of_2(p*4),BIAS=logsize,WRITE_LOGITS=write_logits,
      num_warps=8 if p<=256 else 16,enable_fp_fusion=False)
  return out
 

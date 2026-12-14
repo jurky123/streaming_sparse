@@ -1,0 +1,15 @@
+{
+  "dense": {
+    "rms": 9600
+  },
+  "forcingkv": {
+    "rms": 9600
+  },
+  "lightforcing": {
+    "rms": 9600
+  },
+  "ours": {
+    "rms": 9600,
+    "reader_values": 392
+  }
+}

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -eu
 cd /home/iflab/models
-group=$PWD/model_transfer_runs/table_dec05
+group=$PWD/streaming_sparse/artifacts/model_transfer/table_dec05
 export CUDA_VISIBLE_DEVICES=GPU-8df5e331-8f9a-3cdc-af30-42b94f908018
 export PYTHONPATH=/home/iflab/models/.tools/longlive_deps OMP_NUM_THREADS=4
 export TRANSFER_CACHE_PACKED=1 TRANSFER_OWN_SCALE=0 TRANSFER_MULTIHEAD=1 TRANSFER_FUSED_RISK=1

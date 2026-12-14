@@ -11,15 +11,19 @@ from filelock import FileLock
 
 
 @lru_cache(None)
-def library():
+def library(prefetch_128=False):
     source=Path(__file__).parent/'csrc/fixed15_attention.cu'
-    folder=Path('/tmp/streaming_sparse-0/fixed15_attention')/hashlib.sha256(source.read_bytes()).hexdigest()[:16]
+    sources = source.read_bytes() + source.with_name('online_retry.cuh').read_bytes()
+    folder=Path('/tmp/streaming_sparse-0/fixed15_attention')/hashlib.sha256(sources).hexdigest()[:16]
+    if prefetch_128:
+        folder=folder/'prefetch128'
     folder.mkdir(exist_ok=True,parents=True)
     binary=folder/'kernel.so'
     with FileLock(str(folder/'build.lock')):
         if not binary.exists():
             tmp=binary.with_suffix('.tmp.so')
             subprocess.run(['/usr/local/cuda/bin/nvcc','-O3','--fmad=false','-std=c++17','-arch=sm_80',
+                            *(['-DTRANSFER_PREFETCH_128'] if prefetch_128 else []),
                             '--shared','-Xcompiler','-fPIC',str(source),'-o',str(tmp)],check=True)
             tmp.replace(binary)
     lib=ctypes.CDLL(str(binary))

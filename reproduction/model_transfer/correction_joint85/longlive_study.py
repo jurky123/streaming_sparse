@@ -4,7 +4,7 @@ import sys
 import torch
 
 here = Path(__file__).resolve().parent
-sys.path.insert(0, str(here.parents[1] / "streaming_sparse/reproduction/model_transfer"))
+sys.path.insert(0, str(here.parents[2] / "reproduction/model_transfer"))
 import correction_study as study
 
 original = study.longlive

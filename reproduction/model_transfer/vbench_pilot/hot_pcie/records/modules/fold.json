@@ -1,0 +1,1155 @@
+{
+  "reader": {
+    "longlive7": {
+      "ms": {
+        "rotated_gains": 0.832341,
+        "paired_gains": 0.571221
+      },
+      "checks": [
+        {
+          "changed": 0,
+          "nan": 0,
+          "total": 337920
+        },
+        {
+          "changed": 0,
+          "nan": 0,
+          "total": 337920
+        }
+      ],
+      "forced_invalid": [
+        {
+          "changed": 0,
+          "nan": 47,
+          "total": 337920
+        },
+        {
+          "changed": 0,
+          "nan": 0,
+          "total": 337920
+        }
+      ]
+    },
+    "causvid7": {
+      "ms": {
+        "rotated_gains": 0.927403,
+        "paired_gains": 0.633173
+      },
+      "checks": [
+        {
+          "changed": 0,
+          "nan": 0,
+          "total": 373760
+        },
+        {
+          "changed": 0,
+          "nan": 0,
+          "total": 373760
+        }
+      ],
+      "forced_invalid": [
+        {
+          "changed": 0,
+          "nan": 7,
+          "total": 373760
+        },
+        {
+          "changed": 0,
+          "nan": 0,
+          "total": 373760
+        }
+      ]
+    },
+    "longlive-1": {
+      "ms": {
+        "rotated_gains": 0.834731,
+        "paired_gains": 0.572757
+      },
+      "checks": [
+        {
+          "changed": 0,
+          "nan": 0,
+          "total": 337920
+        },
+        {
+          "changed": 0,
+          "nan": 2015,
+          "total": 337920
+        }
+      ],
+      "forced_invalid": [
+        {
+          "changed": 0,
+          "nan": 112,
+          "total": 337920
+        },
+        {
+          "changed": 0,
+          "nan": 2015,
+          "total": 337920
+        }
+      ]
+    },
+    "causvid38": {
+      "ms": {
+        "rotated_gains": 0.91904,
+        "paired_gains": 0.626688
+      },
+      "checks": [
+        {
+          "changed": 0,
+          "nan": 0,
+          "total": 373760
+        },
+        {
+          "changed": 0,
+          "nan": 0,
+          "total": 373760
+        }
+      ],
+      "forced_invalid": [
+        {
+          "changed": 0,
+          "nan": 7,
+          "total": 373760
+        },
+        {
+          "changed": 0,
+          "nan": 0,
+          "total": 373760
+        }
+      ]
+    }
+  },
+  "routing": {
+    "longlive_1_0": {
+      "ms": {
+        "stream": 0.65344,
+        "fold": 0.633856
+      },
+      "total": 1164240,
+      "diff": 0
+    },
+    "longlive_1_clean": {
+      "ms": {},
+      "total": 1164240,
+      "diff": 0
+    },
+    "longlive_7_0": {
+      "ms": {
+        "stream": 0.661248,
+        "fold": 0.637824
+      },
+      "total": 1164240,
+      "diff": 0
+    },
+    "longlive_7_clean": {
+      "ms": {},
+      "total": 1164240,
+      "diff": 0
+    },
+    "causvid_1_0": {
+      "ms": {
+        "stream": 0.873856,
+        "fold": 0.8576
+      },
+      "total": 1533280,
+      "diff": 0
+    },
+    "causvid_1_clean": {
+      "ms": {},
+      "total": 1533280,
+      "diff": 0
+    },
+    "causvid_7_0": {
+      "ms": {
+        "stream": 0.855424,
+        "fold": 0.837504
+      },
+      "total": 1533280,
+      "diff": 0
+    },
+    "causvid_7_clean": {
+      "ms": {},
+      "total": 1533280,
+      "diff": 0
+    }
+  },
+  "cycle": {
+    "longlive": {
+      "methods": [
+        "stream",
+        "fold"
+      ],
+      "records": {
+        "chunk2_layer1": {
+          "first": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "repeat": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "warm_ms": {
+            "stream": 4.386816024780273,
+            "fold": 4.3770880699157715
+          },
+          "pages": [
+            14,
+            207,
+            110
+          ],
+          "full_q": true,
+          "corrected": false
+        },
+        "chunk4_layer1": {
+          "first": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "repeat": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "warm_ms": {
+            "stream": 5.169151782989502,
+            "fold": 5.165567874908447
+          },
+          "pages": [
+            14,
+            317,
+            110
+          ],
+          "full_q": true,
+          "corrected": false,
+          "cycle": {
+            "differences": {
+              "0": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "1": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "2": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "3": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "clean": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              }
+            },
+            "samples_ms": {
+              "stream": [
+                27.455488204956055,
+                27.96031951904297,
+                27.52614402770996,
+                26.998783111572266,
+                28.077056884765625,
+                26.872831344604492,
+                27.270143508911133,
+                27.5097599029541,
+                27.213823318481445
+              ],
+              "fold": [
+                27.276287078857422,
+                26.622976303100586,
+                27.109376907348633,
+                27.167743682861328,
+                27.16262435913086,
+                26.584064483642578,
+                26.899456024169922,
+                27.418624877929688,
+                27.069440841674805
+              ]
+            },
+            "median_ms": {
+              "stream": 27.455488204956055,
+              "fold": 27.109376907348633
+            }
+          }
+        },
+        "chunk4_layer7": {
+          "first": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "corrected_ids": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "repeat": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "corrected_ids": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "warm_ms": {
+            "stream": 8.165887832641602,
+            "fold": 7.89299201965332
+          },
+          "pages": [
+            14,
+            317,
+            110
+          ],
+          "full_q": false,
+          "corrected": true,
+          "cycle": {
+            "differences": {
+              "0": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "1": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "2": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "3": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "clean": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              }
+            },
+            "samples_ms": {
+              "stream": [
+                39.49055862426758,
+                39.537662506103516,
+                38.90687942504883,
+                38.95500946044922,
+                39.11577606201172,
+                39.0748176574707,
+                39.27756881713867,
+                39.0379524230957,
+                40.431617736816406
+              ],
+              "fold": [
+                37.720062255859375,
+                37.90950393676758,
+                37.89107131958008,
+                37.782527923583984,
+                41.12895965576172,
+                38.05388641357422,
+                38.009857177734375,
+                37.797889709472656,
+                39.48441696166992
+              ]
+            },
+            "median_ms": {
+              "stream": 39.11577606201172,
+              "fold": 37.90950393676758
+            }
+          }
+        },
+        "chunk4_layer29": {
+          "first": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "corrected_ids": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "repeat": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "corrected_ids": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "warm_ms": {
+            "stream": 11.421183586120605,
+            "fold": 11.125247955322266
+          },
+          "pages": [
+            14,
+            317,
+            110
+          ],
+          "full_q": false,
+          "corrected": true,
+          "cycle": {
+            "differences": {
+              "0": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "1": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "2": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "3": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "clean": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              }
+            },
+            "samples_ms": {
+              "stream": [
+                61.102081298828125,
+                61.072383880615234,
+                61.94585418701172,
+                61.47993469238281,
+                61.50143814086914,
+                61.10822296142578,
+                61.033470153808594,
+                60.82662582397461,
+                60.92902374267578
+              ],
+              "fold": [
+                60.35968017578125,
+                60.711936950683594,
+                60.87372970581055,
+                60.400638580322266,
+                60.4139518737793,
+                59.809791564941406,
+                59.809791564941406,
+                59.658241271972656,
+                59.69510269165039
+              ]
+            },
+            "median_ms": {
+              "stream": 61.102081298828125,
+              "fold": 60.35968017578125
+            }
+          }
+        }
+      }
+    },
+    "causvid": {
+      "methods": [
+        "stream",
+        "fold"
+      ],
+      "records": {
+        "chunk2_layer1": {
+          "first": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "repeat": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "warm_ms": {
+            "stream": 4.069375991821289,
+            "fold": 4.0668158531188965
+          },
+          "pages": [
+            25,
+            123,
+            74
+          ],
+          "full_q": true,
+          "corrected": false
+        },
+        "chunk7_layer1": {
+          "first": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "repeat": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "warm_ms": {
+            "stream": 6.83519983291626,
+            "fold": 6.817279815673828
+          },
+          "pages": [
+            25,
+            419,
+            74
+          ],
+          "full_q": true,
+          "corrected": false,
+          "cycle": {
+            "differences": {
+              "0": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "1": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "2": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "3": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "4": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "5": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "6": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "7": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "8": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "clean": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              }
+            },
+            "samples_ms": {
+              "stream": [
+                70.6529312133789,
+                70.7799072265625,
+                75.35820770263672,
+                72.51251220703125,
+                71.61036682128906,
+                71.40147399902344,
+                72.24934387207031,
+                70.7594223022461,
+                71.43014526367188
+              ],
+              "fold": [
+                71.16390228271484,
+                70.29043579101562,
+                70.52185821533203,
+                71.03385925292969,
+                71.21817779541016,
+                71.39942169189453,
+                71.68102264404297,
+                70.8515853881836,
+                71.1362533569336
+              ]
+            },
+            "median_ms": {
+              "stream": 71.43014526367188,
+              "fold": 71.1362533569336
+            }
+          }
+        },
+        "chunk7_layer7": {
+          "first": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "corrected_ids": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "repeat": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "corrected_ids": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "warm_ms": {
+            "stream": 11.415040016174316,
+            "fold": 11.03769588470459
+          },
+          "pages": [
+            25,
+            419,
+            74
+          ],
+          "full_q": false,
+          "corrected": true,
+          "cycle": {
+            "differences": {
+              "0": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "1": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "2": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "3": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "4": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "5": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "6": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "7": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "8": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "clean": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              }
+            },
+            "samples_ms": {
+              "stream": [
+                112.26419067382812,
+                112.42086029052734,
+                112.76697540283203,
+                113.4049301147461,
+                112.38092803955078,
+                113.13868713378906,
+                113.63021087646484,
+                112.53657531738281,
+                113.60358428955078
+              ],
+              "fold": [
+                113.57593536376953,
+                109.43590545654297,
+                111.68972778320312,
+                109.92742156982422,
+                110.814208984375,
+                111.6078109741211,
+                111.23916625976562,
+                109.65196990966797,
+                111.00262451171875
+              ]
+            },
+            "median_ms": {
+              "stream": 112.76697540283203,
+              "fold": 111.00262451171875
+            }
+          }
+        },
+        "chunk7_layer38": {
+          "first": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "corrected_ids": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "repeat": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "corrected_ids": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "warm_ms": {
+            "stream": 12.905983924865723,
+            "fold": 12.571136474609375
+          },
+          "pages": [
+            25,
+            419,
+            74
+          ],
+          "full_q": false,
+          "corrected": true,
+          "cycle": {
+            "differences": {
+              "0": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "1": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "2": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "3": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "4": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "5": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "6": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "7": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "8": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "corrected_ids": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "clean": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              }
+            },
+            "samples_ms": {
+              "stream": [
+                129.0393524169922,
+                127.27500915527344,
+                127.80646514892578,
+                128.70655822753906,
+                128.9697265625,
+                128.46592712402344,
+                129.55545043945312,
+                129.07212829589844,
+                131.99667358398438
+              ],
+              "fold": [
+                125.63455963134766,
+                125.55570983886719,
+                125.61612701416016,
+                126.70873260498047,
+                125.40518188476562,
+                126.80703735351562,
+                126.75379180908203,
+                127.29241943359375,
+                127.42963409423828
+              ]
+            },
+            "median_ms": {
+              "stream": 128.9697265625,
+              "fold": 126.70873260498047
+            }
+          }
+        },
+        "chunk7_layer3": {
+          "first": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "repeat": {
+            "fold": {
+              "initial_ids": 0,
+              "risk": 0,
+              "retry_flags": 0,
+              "output": 0
+            }
+          },
+          "warm_ms": {
+            "stream": 6.968832015991211,
+            "fold": 6.907904148101807
+          },
+          "pages": [
+            25,
+            419,
+            74
+          ],
+          "full_q": false,
+          "corrected": false,
+          "cycle": {
+            "differences": {
+              "0": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "1": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "2": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "3": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "4": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "5": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "6": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "7": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "8": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              },
+              "clean": {
+                "fold": {
+                  "initial_ids": 0,
+                  "risk": 0,
+                  "retry_flags": 0,
+                  "output": 0
+                }
+              }
+            },
+            "samples_ms": {
+              "stream": [
+                71.37689971923828,
+                70.50342559814453,
+                72.70195007324219,
+                71.12601470947266,
+                70.84748840332031,
+                71.40351867675781,
+                70.8136978149414,
+                71.56018829345703,
+                72.9333724975586
+              ],
+              "fold": [
+                70.3846435546875,
+                71.18745422363281,
+                71.40863800048828,
+                71.2089614868164,
+                70.49625396728516,
+                70.66828918457031,
+                70.40716552734375,
+                71.35539245605469,
+                70.40921783447266
+              ]
+            },
+            "median_ms": {
+              "stream": 71.37689971923828,
+              "fold": 70.66828918457031
+            }
+          }
+        }
+      }
+    }
+  }
+}

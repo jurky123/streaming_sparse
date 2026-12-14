@@ -1,0 +1,476 @@
+{
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "uuid": "da1193ff-b914-8634-a66f-436638b0a318",
+  "pairs": [
+    {
+      "prompt": 1,
+      "seed": 701,
+      "dense": 562.462229674682,
+      "gpu_dense": {
+        "samples": 517,
+        "other_active": 0
+      },
+      "ours": 474.06860291957855,
+      "gpu_ours": {
+        "samples": 438,
+        "other_active": 0
+      },
+      "lightforcing": 344.42238700576127,
+      "gpu_lightforcing": {
+        "samples": 317,
+        "other_active": 0
+      },
+      "forcingkv": 395.4846947863698,
+      "gpu_forcingkv": {
+        "samples": 365,
+        "other_active": 0
+      }
+    },
+    {
+      "prompt": 1,
+      "seed": 702,
+      "dense": 562.1385214962065,
+      "gpu_dense": {
+        "samples": 517,
+        "other_active": 0
+      },
+      "ours": 474.33374321088195,
+      "gpu_ours": {
+        "samples": 436,
+        "other_active": 0
+      },
+      "lightforcing": 344.2789524272084,
+      "gpu_lightforcing": {
+        "samples": 318,
+        "other_active": 0
+      },
+      "forcingkv": 394.9864082504064,
+      "gpu_forcingkv": {
+        "samples": 362,
+        "other_active": 0
+      }
+    },
+    {
+      "prompt": 7,
+      "seed": 701,
+      "dense": 563.2899348549545,
+      "gpu_dense": {
+        "samples": 518,
+        "other_active": 0
+      },
+      "ours": 475.3196764178574,
+      "gpu_ours": {
+        "samples": 437,
+        "other_active": 0
+      },
+      "lightforcing": 344.92247305996716,
+      "gpu_lightforcing": {
+        "samples": 317,
+        "other_active": 0
+      },
+      "forcingkv": 396.1598816178739,
+      "gpu_forcingkv": {
+        "samples": 365,
+        "other_active": 0
+      }
+    },
+    {
+      "prompt": 7,
+      "seed": 702,
+      "dense": 562.9671187382191,
+      "gpu_dense": {
+        "samples": 518,
+        "other_active": 0
+      },
+      "ours": 475.13462863862514,
+      "gpu_ours": {
+        "samples": 441,
+        "other_active": 0
+      },
+      "lightforcing": 344.58172751776874,
+      "gpu_lightforcing": {
+        "samples": 317,
+        "other_active": 0
+      },
+      "forcingkv": 395.4657790567726,
+      "gpu_forcingkv": {
+        "samples": 365,
+        "other_active": 0
+      }
+    }
+  ],
+  "methods": {
+    "dense": {
+      "mean_s": 562.7144511910155,
+      "sd_s": 0.5132683000585109,
+      "speedup": 1.0,
+      "faster_than_dense": 0,
+      "gap_ours_s": -88.00028839427978,
+      "ours_faster": 4
+    },
+    "ours": {
+      "mean_s": 474.71416279673576,
+      "sd_s": 0.6068785946288366,
+      "speedup": 1.1853753169609138,
+      "faster_than_dense": 4,
+      "gap_ours_s": 0.0,
+      "ours_faster": 0
+    },
+    "lightforcing": {
+      "mean_s": 344.5513850026764,
+      "sd_s": 0.27657850354537145,
+      "speedup": 1.6331800587208334,
+      "faster_than_dense": 4,
+      "gap_ours_s": 130.16277779405937,
+      "ours_faster": 0
+    },
+    "forcingkv": {
+      "mean_s": 395.52419092785567,
+      "sd_s": 0.48245371225852085,
+      "speedup": 1.4227055237024824,
+      "faster_than_dense": 4,
+      "gap_ours_s": 79.1899718688801,
+      "ours_faster": 0
+    }
+  },
+  "profile": {
+    "same_latent": {
+      "dense": true,
+      "ours": true
+    },
+    "gpu_audit": {
+      "dense": {
+        "samples": 518,
+        "other_active": 0
+      },
+      "ours": {
+        "samples": 438,
+        "other_active": 0
+      }
+    },
+    "by_kv": {
+      "14040": {
+        "chunks": 1,
+        "seconds": {
+          "dense": 3.270967291831969,
+          "sparse": 3.651096561431878,
+          "history": 0.16391065740585326,
+          "current": 0.6407301120758054,
+          "join": 0.020073471613228283,
+          "risk": 0.36824371206760464,
+          "pack": 0.1530634244233367,
+          "main": 1.182202879428865,
+          "retry": 0.05869875190034505,
+          "values": 0.003099647980183362,
+          "reader": 1.0049371614456177,
+          "reader_retry": 0.1378805751800537,
+          "other": 0.056136743091038444,
+          "core_with_retry": 1.24090163132921,
+          "aux": 2.4101949301026684
+        },
+        "calls": {
+          "dense": 390,
+          "sparse": 390,
+          "history": 39,
+          "current": 390,
+          "join": 390,
+          "risk": 390,
+          "pack": 390,
+          "main": 390,
+          "retry": 390,
+          "values": 81,
+          "reader": 81,
+          "reader_retry": 9
+        },
+        "retried_tiles": 6592,
+        "tiles": 1154400,
+        "dense_TF": 524.81654784,
+        "sparse_TF": 188.380348416,
+        "ideal_core_s": 1.17409780737421,
+        "theoretical_speed": 2.7859410615434714,
+        "main_retry_speed": 2.635960183506427,
+        "sparse_speed": 0.8958862732869407,
+        "core_efficiency": 0.9461650929707925,
+        "saved_fraction": -0.18128418216654477,
+        "pages": [
+          25,
+          123,
+          74
+        ],
+        "exact": [
+          25,
+          11,
+          8
+        ]
+      },
+      "18720": {
+        "chunks": 1,
+        "seconds": {
+          "dense": 4.33594674015045,
+          "sparse": 4.134324567317958,
+          "history": 0.16632220721244811,
+          "current": 0.6383636493682862,
+          "join": 0.023943167839199305,
+          "risk": 0.48645325589179966,
+          "pack": 0.1958420483022928,
+          "main": 1.4202654724121089,
+          "retry": 0.0710318076983096,
+          "values": 0.0038799360953271377,
+          "reader": 1.072292868614197,
+          "reader_retry": 0.13896396636962893,
+          "other": 0.05593015388399003,
+          "core_with_retry": 1.4912972801104185,
+          "aux": 2.6430272872075395
+        },
+        "calls": {
+          "dense": 390,
+          "sparse": 390,
+          "history": 39,
+          "current": 390,
+          "join": 390,
+          "risk": 390,
+          "pack": 390,
+          "main": 390,
+          "retry": 390,
+          "values": 81,
+          "reader": 81,
+          "reader_retry": 9
+        },
+        "retried_tiles": 6808,
+        "tiles": 1154400,
+        "dense_TF": 699.75539712,
+        "sparse_TF": 227.6451680256,
+        "ideal_core_s": 1.4105747926690628,
+        "theoretical_speed": 3.0738864487618227,
+        "main_retry_speed": 2.907499931757006,
+        "sparse_speed": 1.0487678626942658,
+        "core_efficiency": 0.9458709618008699,
+        "saved_fraction": 0.06892189316509971,
+        "pages": [
+          25,
+          197,
+          74
+        ],
+        "exact": [
+          25,
+          16,
+          11
+        ]
+      },
+      "23400": {
+        "chunks": 1,
+        "seconds": {
+          "dense": 5.404582913398748,
+          "sparse": 4.588681973457343,
+          "history": 0.16964358425140383,
+          "current": 0.6395791383981705,
+          "join": 0.027967488750815433,
+          "risk": 0.5649848299026489,
+          "pack": 0.24040550380945216,
+          "main": 1.645741059303284,
+          "retry": 0.08397721620276595,
+          "values": 0.004696064077317711,
+          "reader": 1.156205673217774,
+          "reader_retry": 0.1482700786590576,
+          "other": 0.05548141554371089,
+          "core_with_retry": 1.7297182755060498,
+          "aux": 2.8589636979512933
+        },
+        "calls": {
+          "dense": 390,
+          "sparse": 390,
+          "history": 39,
+          "current": 390,
+          "join": 390,
+          "risk": 390,
+          "pack": 390,
+          "main": 390,
+          "retry": 390,
+          "values": 81,
+          "reader": 81,
+          "reader_retry": 9
+        },
+        "retried_tiles": 6556,
+        "tiles": 1154400,
+        "dense_TF": 874.6942464,
+        "sparse_TF": 263.278559232,
+        "ideal_core_s": 1.6267522148977376,
+        "theoretical_speed": 3.32231477166822,
+        "main_retry_speed": 3.124545187462723,
+        "sparse_speed": 1.1778072537301303,
+        "core_efficiency": 0.940472352020338,
+        "saved_fraction": 0.21597075280931533,
+        "pages": [
+          25,
+          271,
+          74
+        ],
+        "exact": [
+          25,
+          20,
+          14
+        ]
+      },
+      "28080": {
+        "chunks": 1,
+        "seconds": {
+          "dense": 6.46700030708313,
+          "sparse": 5.000579713821408,
+          "history": 0.1692880651950836,
+          "current": 0.6396262392997741,
+          "join": 0.031620095171034326,
+          "risk": 0.6484654037952425,
+          "pack": 0.2885079041421408,
+          "main": 1.8524610624313345,
+          "retry": 0.09822003185935346,
+          "values": 0.0054528000354766865,
+          "reader": 1.2111020126342777,
+          "reader_retry": 0.08925491142272948,
+          "other": 0.055836099257690286,
+          "core_with_retry": 1.950681094290688,
+          "aux": 3.0498986195307203
+        },
+        "calls": {
+          "dense": 390,
+          "sparse": 390,
+          "history": 39,
+          "current": 390,
+          "join": 390,
+          "risk": 390,
+          "pack": 390,
+          "main": 390,
+          "retry": 390,
+          "values": 81,
+          "reader": 81,
+          "reader_retry": 8
+        },
+        "retried_tiles": 6951,
+        "tiles": 1154400,
+        "dense_TF": 1049.63309568,
+        "sparse_TF": 296.8692719616,
+        "ideal_core_s": 1.829071206730047,
+        "theoretical_speed": 3.5356744359037937,
+        "main_retry_speed": 3.3152524654137165,
+        "sparse_speed": 1.2932501184229885,
+        "core_efficiency": 0.9376577299505426,
+        "saved_fraction": 0.3161800367215799,
+        "pages": [
+          25,
+          345,
+          74
+        ],
+        "exact": [
+          25,
+          24,
+          17
+        ]
+      },
+      "32760": {
+        "chunks": 35,
+        "seconds": {
+          "dense": 263.24858920478823,
+          "sparse": 183.87246155738836,
+          "history": 6.001780324459076,
+          "current": 22.409397226691247,
+          "join": 1.2229529672190518,
+          "risk": 26.075197479486473,
+          "pack": 11.704930275723338,
+          "main": 73.38335338163377,
+          "retry": 3.780543492898363,
+          "values": 0.21877759940177202,
+          "reader": 37.09335079956056,
+          "reader_retry": 0.638692349433899,
+          "other": 1.9821780103146978,
+          "core_with_retry": 77.16389687453213,
+          "aux": 106.70856468285623
+        },
+        "calls": {
+          "dense": 13650,
+          "sparse": 13650,
+          "history": 1365,
+          "current": 13650,
+          "join": 13650,
+          "risk": 13650,
+          "pack": 13650,
+          "main": 13650,
+          "retry": 13650,
+          "values": 2835,
+          "reader": 2835,
+          "reader_retry": 43
+        },
+        "retried_tiles": 229431,
+        "tiles": 40404000,
+        "dense_TF": 42860.0180736,
+        "sparse_TF": 11764.693204992,
+        "ideal_core_s": 72.25939296906063,
+        "theoretical_speed": 3.6431054619778447,
+        "main_retry_speed": 3.4115512547639772,
+        "sparse_speed": 1.4316912221389162,
+        "core_efficiency": 0.9364404325840855,
+        "saved_fraction": 0.41560532853088833,
+        "pages": [
+          25,
+          419,
+          74
+        ],
+        "exact": [
+          25,
+          28,
+          21
+        ]
+      }
+    },
+    "full_kv": 32760,
+    "all": {
+      "chunks": 39,
+      "seconds": {
+        "dense": 282.72708645725254,
+        "sparse": 201.24714437341692,
+        "history": 6.670944838523866,
+        "current": 24.96769636583329,
+        "join": 1.3265571905933289,
+        "risk": 28.143344681143766,
+        "pack": 12.582749156400562,
+        "main": 79.48402385520934,
+        "retry": 4.092471300559136,
+        "values": 0.23590604759007697,
+        "reader": 41.53788851547243,
+        "reader_retry": 1.1530618810653688,
+        "other": 2.2055624220911056,
+        "core_with_retry": 83.57649515576848,
+        "aux": 117.67064921764843
+      },
+      "calls": {
+        "dense": 15210,
+        "sparse": 15210,
+        "history": 1521,
+        "current": 15210,
+        "join": 15210,
+        "risk": 15210,
+        "pack": 15210,
+        "main": 15210,
+        "retry": 15210,
+        "values": 3159,
+        "reader": 3159,
+        "reader_retry": 78
+      },
+      "retried_tiles": 256338,
+      "tiles": 45021600,
+      "dense_TF": 46008.91736064,
+      "sparse_TF": 12740.8665526272,
+      "ideal_core_s": 78.29988899073167,
+      "theoretical_speed": 3.6108235924921788,
+      "main_retry_speed": 3.3828540659704682,
+      "sparse_speed": 1.404875022388633,
+      "core_efficiency": 0.9368649504241311,
+      "saved_fraction": 0.3985768190026654
+    },
+    "ideal_end_s": 358.2872537244947,
+    "saved_fraction_end": 0.43047250798755204,
+    "aux_zero_s": 357.04351357908735,
+    "aux_cut_fraction": {
+      "lightforcing": 1.106161805509418,
+      "forcingkv": 0.6729798160831686
+    }
+  }
+}

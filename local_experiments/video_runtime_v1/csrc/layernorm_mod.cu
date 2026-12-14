@@ -1,4 +1,4 @@
-// FP32 reduction order follows PyTorch's vectorized_layer_norm_kernel for D=1536.
+// FP32 reduction order follows PyTorch's vectorized_layer_norm_kernel for D divisible by 512.
 // See PYTORCH_LICENSE.txt for the upstream license.
 #include <cuda_bf16.h>
 #include <cuda_runtime.h>
@@ -13,17 +13,19 @@ __device__ Moments combine(Moments left,Moments right,float count) {
 }
 
 enum class Stage { Modulate, AddModulate, GatedAffine };
-template<Stage stage>
+template<Stage stage, int D=1536>
 __global__ void normalize_modulate(const Four* x,const Four* s,const Four* t,Four* out,
                                    float eps,int frame_len,int ss,int ts, const Four* residual, Four* sum,const Four* gate,int gs) {
     __shared__ Moments warps[4];
     int tid=threadIdx.x,lane=tid%32,warp=tid/32;
     int row=blockIdx.x;
-    Four input[3];
+    static_assert(D%512==0);
+    constexpr int R=D/512;
+    Four input[R];
     Moments v{0.f,0.f};
     #pragma unroll
-    for(int j=0;j<3;j++) {
-        int index=row*384+j*128+tid;
+    for(int j=0;j<R;j++) {
+        int index=row*(D/4)+j*128+tid;
         input[j]=x[index];
         if (stage!=Stage::Modulate) {
             Four addend=residual[index];
@@ -47,7 +49,7 @@ __global__ void normalize_modulate(const Four* x,const Four* s,const Four* t,Fou
             v.m2=fmaf(delta,f-v.mean,v.m2);
         }
     }
-    float count=12.f;
+    float count=4.f*R;
     #pragma unroll
     for(int stride=16;stride>0;stride/=2) {
         Moments other{__shfl_down_sync(0xffffffff,v.mean,stride),__shfl_down_sync(0xffffffff,v.m2,stride)};
@@ -57,14 +59,14 @@ __global__ void normalize_modulate(const Four* x,const Four* s,const Four* t,Fou
     if(!lane) warps[warp]=v;
     __syncthreads();
     if(tid==0) {
-        auto a=combine(warps[0],warps[2],384.f), b=combine(warps[1],warps[3],384.f);
-        auto final=combine(a,b,768.f);
-        warps[0]={final.mean,rsqrtf(__fdiv_rn(final.m2,1536.f)+eps)};
+        auto a=combine(warps[0],warps[2],D*.25f), b=combine(warps[1],warps[3],D*.25f);
+        auto final=combine(a,b,D*.5f);
+        warps[0]={final.mean,rsqrtf(__fdiv_rn(final.m2,float(D))+eps)};
     }
     __syncthreads();
     int frame=row/frame_len;
     #pragma unroll
-    for(int j=0;j<3;j++) {
+    for(int j=0;j<R;j++) {
         int col=j*128+tid;
         Four scale=s[frame*ss+col],shift=t[frame*ts+col],y;
         #pragma unroll
@@ -79,7 +81,7 @@ __global__ void normalize_modulate(const Four* x,const Four* s,const Four* t,Fou
             BF p=__float2bfloat16_rn(__bfloat162float(z)*__bfloat162float(a));
             y.x[i]=__float2bfloat16_rn(__bfloat162float(p)+__bfloat162float(shift.x[i]));
         }
-        out[row*384+col]=y;
+        out[row*(D/4)+col]=y;
     }
 }
 extern "C" void layernorm_mod(const Four* x,const Four* s,const Four* t,Four* out,int n,float eps,int frame_len,int ss,int ts,cudaStream_t stream) {

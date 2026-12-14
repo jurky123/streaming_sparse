@@ -16,7 +16,7 @@ from teacher import TextEmbedding, encode_prompt, longlive
 MODELS = Path(__file__).resolve().parents[3]
 REPO = MODELS / "streaming_sparse"
 ROOT = MODELS / "LongLive/LongLive2.0"
-RUN = MODELS / "model_transfer_runs/longlive"
+RUN = REPO / "artifacts/model_transfer/longlive"
 OUT = RUN / "correction_study_v1"
 PROMPTS = {
     "river_boat": "A wooden boat passes beneath a stone bridge on a quiet river, seen from the riverbank.",

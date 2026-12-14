@@ -1,0 +1,827 @@
+{
+  "blocks": {
+    "longlive": {
+      "model": "longlive",
+      "layer": 7,
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "uuid": "8df5e331-8f9a-3cdc-af30-42b94f908018",
+      "seed": 701,
+      "calls": {
+        "roll": {
+          "diff": {
+            "q": 0,
+            "k": 0,
+            "v": 0,
+            "output": 0,
+            "cache_k": 0,
+            "cache_v": 0
+          },
+          "ms": {
+            "old": 15.059967994689941,
+            "shared": 12.514304161071777
+          },
+          "invocations": {
+            "bb_rms": 4,
+            "bb_roll5": 1,
+            "bb_norm2": 1
+          }
+        },
+        "repeat": {
+          "diff": {
+            "q": 0,
+            "k": 0,
+            "v": 0,
+            "output": 0,
+            "cache_k": 0,
+            "cache_v": 0
+          },
+          "ms": {
+            "old": 13.897727966308594,
+            "shared": 12.36684799194336
+          },
+          "invocations": {
+            "bb_rms": 4,
+            "bb_norm2": 1
+          }
+        }
+      }
+    },
+    "causvid": {
+      "model": "causvid",
+      "layer": 7,
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "uuid": "8df5e331-8f9a-3cdc-af30-42b94f908018",
+      "seed": 701,
+      "calls": {
+        "full": {
+          "diff": {
+            "q": 0,
+            "k": 0,
+            "v": 0,
+            "output": 0,
+            "cache_k": 0,
+            "cache_v": 0
+          },
+          "ms": {
+            "old": 16.35430335998535,
+            "shared": 14.776320457458496
+          },
+          "invocations": {
+            "bb_norm0": 1,
+            "bb_rope14": 2,
+            "bb_norm2": 1,
+            "bb_rms": 2,
+            "bb_norm1": 1
+          }
+        }
+      }
+    }
+  },
+  "blocks2": {
+    "longlive": {
+      "model": "longlive",
+      "layer": 7,
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "uuid": "8df5e331-8f9a-3cdc-af30-42b94f908018",
+      "seed": 701,
+      "calls": {
+        "roll": {
+          "diff": {
+            "q": 0,
+            "k": 0,
+            "v": 0,
+            "output": 0,
+            "cache_k": 0,
+            "cache_v": 0
+          },
+          "ms": {
+            "old": 15.141887664794922,
+            "shared": 11.869183540344238
+          },
+          "invocations": {
+            "bb_rms": 4,
+            "bb_roll5": 1,
+            "bb_rope5": 2,
+            "bb_norm2": 1
+          }
+        },
+        "repeat": {
+          "diff": {
+            "q": 0,
+            "k": 0,
+            "v": 0,
+            "output": 0,
+            "cache_k": 0,
+            "cache_v": 0
+          },
+          "ms": {
+            "old": 14.055423736572266,
+            "shared": 11.772928237915039
+          },
+          "invocations": {
+            "bb_rms": 3,
+            "bb_rope5": 2,
+            "bb_norm2": 1
+          }
+        }
+      }
+    },
+    "causvid": {
+      "model": "causvid",
+      "layer": 7,
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "uuid": "8df5e331-8f9a-3cdc-af30-42b94f908018",
+      "seed": 701,
+      "calls": {
+        "full": {
+          "diff": {
+            "q": 0,
+            "k": 0,
+            "v": 0,
+            "output": 0,
+            "cache_k": 0,
+            "cache_v": 0
+          },
+          "ms": {
+            "old": 16.536575317382812,
+            "shared": 14.980095863342285
+          },
+          "invocations": {
+            "bb_norm0": 1,
+            "bb_rope14": 2,
+            "bb_norm2": 1,
+            "bb_rms": 2,
+            "bb_norm1": 1
+          }
+        }
+      }
+    }
+  },
+  "cross": {
+    "times": {
+      "old": [
+        9.228287696838379,
+        9.209856033325195,
+        9.21497631072998,
+        9.236479759216309,
+        9.21497631072998,
+        9.21190357208252,
+        9.21292781829834,
+        9.20678424835205,
+        9.22214412689209,
+        9.225215911865234,
+        9.218048095703125
+      ],
+      "new": [
+        8.739839553833008,
+        8.734720230102539,
+        8.738816261291504,
+        8.738816261291504,
+        8.73574447631836,
+        8.725503921508789,
+        8.737792015075684,
+        8.728575706481934,
+        8.724479675292969,
+        8.743935585021973,
+        8.723456382751465
+      ]
+    },
+    "ms": {
+      "old": 9.21497631072998,
+      "new": 8.73574447631836
+    },
+    "diff": [
+      [
+        0,
+        0.0
+      ],
+      [
+        0,
+        0.0
+      ],
+      [
+        0,
+        0.0
+      ],
+      [
+        0,
+        0.0
+      ],
+      [
+        0,
+        0.0
+      ],
+      [
+        0,
+        0.0
+      ],
+      [
+        0,
+        0.0
+      ],
+      [
+        0,
+        0.0
+      ],
+      [
+        0,
+        0.0
+      ],
+      [
+        0,
+        0.0
+      ]
+    ]
+  },
+  "rot5": {
+    "query": {
+      "ms": {
+        "old": 0.151723,
+        "0": 0.058197,
+        "1": 0.058368,
+        "2": 0.059051,
+        "3": 0.087211,
+        "4": 0.064853,
+        "5": 0.060928,
+        "6": 0.070997,
+        "7": 0.064,
+        "8": 0.064171,
+        "9": 0.100864,
+        "10": 0.060075
+      },
+      "diff": {
+        "old": [
+          0,
+          0.0
+        ],
+        "0": [
+          0,
+          0.0
+        ],
+        "1": [
+          0,
+          0.0
+        ],
+        "2": [
+          0,
+          0.0
+        ],
+        "3": [
+          0,
+          0.0
+        ],
+        "4": [
+          0,
+          0.0
+        ],
+        "5": [
+          0,
+          0.0
+        ],
+        "6": [
+          0,
+          0.0
+        ],
+        "7": [
+          0,
+          0.0
+        ],
+        "8": [
+          268,
+          0.0625
+        ],
+        "9": [
+          0,
+          0.0
+        ],
+        "10": [
+          0,
+          0.0
+        ]
+      }
+    },
+    "keys": {
+      "ms": {
+        "old": 0.617984,
+        "0": 0.218283,
+        "1": 0.218795,
+        "2": 0.218795,
+        "3": 0.332117,
+        "4": 0.243883,
+        "5": 0.22784,
+        "6": 0.265557,
+        "7": 0.241493,
+        "8": 0.242176,
+        "9": 0.379563,
+        "10": 0.226133
+      },
+      "diff": {
+        "old": [
+          0,
+          0.0
+        ],
+        "0": [
+          0,
+          0.0
+        ],
+        "1": [
+          0,
+          0.0
+        ],
+        "2": [
+          0,
+          0.0
+        ],
+        "3": [
+          0,
+          0.0
+        ],
+        "4": [
+          0,
+          0.0
+        ],
+        "5": [
+          0,
+          0.0
+        ],
+        "6": [
+          0,
+          0.0
+        ],
+        "7": [
+          0,
+          0.0
+        ],
+        "8": [
+          1098,
+          0.0625
+        ],
+        "9": [
+          0,
+          0.0
+        ],
+        "10": [
+          0,
+          0.0
+        ]
+      }
+    },
+    "random": {
+      "diff": {
+        "old": [
+          0,
+          0.0
+        ],
+        "0": [
+          0,
+          0.0
+        ],
+        "1": [
+          0,
+          0.0
+        ],
+        "2": [
+          0,
+          0.0
+        ],
+        "3": [
+          0,
+          0.0
+        ],
+        "4": [
+          0,
+          0.0
+        ],
+        "5": [
+          0,
+          0.0
+        ],
+        "6": [
+          0,
+          0.0
+        ],
+        "7": [
+          0,
+          0.0
+        ],
+        "8": [
+          1086,
+          0.015625
+        ],
+        "9": [
+          0,
+          0.0
+        ],
+        "10": [
+          0,
+          0.0
+        ]
+      }
+    }
+  },
+  "gprofile": {
+    "longlive": {
+      "model": "longlive",
+      "layer": 7,
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "uuid": "8df5e331-8f9a-3cdc-af30-42b94f908018",
+      "seed": 701,
+      "calls": {
+        "roll": {
+          "diff": {
+            "q": 0,
+            "k": 0,
+            "v": 0,
+            "output": 0,
+            "cache_k": 0,
+            "cache_v": 0
+          },
+          "ms": {
+            "kernel_us": 10926.031,
+            "kernels": [
+              [
+                "ampere_bf16_s16816gemm_bf16_128x256_ldg8_relu_f2f_stages_64x3_tn",
+                7.0,
+                6423.206
+              ],
+              [
+                "ampere_bf16_s16816gemm_bf16_256x128_ldg8_relu_f2f_stages_64x3_tn",
+                1.0,
+                2739.996
+              ],
+              [
+                "void transfer_backbone::update5<uint4>(uint4*, uint4*, uint4 const*, uint4 const*, int)",
+                1.0,
+                403.638
+              ],
+              [
+                "void pytorch_flash::flash_fwd_kernel<Flash_fwd_kernel_traits<128, 128, 64, 4, false, false, cutlass::bfloat16_t, Flash_k",
+                1.0,
+                294.069
+              ],
+              [
+                "transfer_backbone::rotate5(__nv_bfloat162 const*, float const*, float const*, __nv_bfloat162*)",
+                2.0,
+                276.853
+              ],
+              [
+                "void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::Ge",
+                1.0,
+                265.045
+              ],
+              [
+                "void transfer_backbone::rms<3072, false>(Four const*, Four const*, Four*, int, float, double2 const*, int, int, int)",
+                3.0,
+                150.401
+              ],
+              [
+                "_adaln_modulate_kernel",
+                2.0,
+                115.469
+              ],
+              [
+                "void normalize_modulate<(Stage)2, 3072>(Four const*, Four const*, Four const*, Four*, float, int, int, int, Four const*,",
+                1.0,
+                104.903
+              ],
+              [
+                "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<c10::BFloat16>, std::array<char*, 3ul> >(i",
+                1.0,
+                73.076
+              ],
+              [
+                "_pointwise",
+                1.0,
+                68.864
+              ],
+              [
+                "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<c10::BFloat16",
+                1.0,
+                6.247
+              ],
+              [
+                "void at::native::vectorized_elementwise_kernel<2, at::native::FillFunctor<long>, std::array<char*, 1ul> >(int, at::nativ",
+                2.0,
+                4.263
+              ]
+            ]
+          },
+          "invocations": {
+            "bb_rms": 4,
+            "bb_roll5": 1,
+            "bb_rope5": 2,
+            "bb_norm2": 1
+          }
+        },
+        "repeat": {
+          "diff": {
+            "q": 0,
+            "k": 62123662,
+            "v": 62138189,
+            "output": 0,
+            "cache_k": 62123859,
+            "cache_v": 62138189
+          },
+          "ms": {
+            "kernel_us": 11547.012,
+            "kernels": [
+              [
+                "ampere_bf16_s16816gemm_bf16_128x256_ldg8_relu_f2f_stages_64x3_tn",
+                7.0,
+                7062.206
+              ],
+              [
+                "ampere_bf16_s16816gemm_bf16_256x128_ldg8_relu_f2f_stages_64x3_tn",
+                1.0,
+                2971.899
+              ],
+              [
+                "void pytorch_flash::flash_fwd_kernel<Flash_fwd_kernel_traits<128, 128, 64, 4, false, false, cutlass::bfloat16_t, Flash_k",
+                1.0,
+                325.743
+              ],
+              [
+                "void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::Ge",
+                1.0,
+                283.336
+              ],
+              [
+                "transfer_backbone::rotate5(__nv_bfloat162 const*, float const*, float const*, __nv_bfloat162*)",
+                2.0,
+                274.319
+              ],
+              [
+                "void transfer_backbone::rms<3072, false>(Four const*, Four const*, Four*, int, float, double2 const*, int, int, int)",
+                3.0,
+                151.669
+              ],
+              [
+                "_adaln_modulate_kernel",
+                2.0,
+                118.426
+              ],
+              [
+                "void normalize_modulate<(Stage)2, 3072>(Four const*, Four const*, Four const*, Four*, float, int, int, int, Four const*,",
+                1.0,
+                106.721
+              ],
+              [
+                "Memcpy DtoD (Device -> Device)",
+                2.0,
+                98.951
+              ],
+              [
+                "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<c10::BFloat16>, std::array<char*, 3ul> >(i",
+                1.0,
+                72.999
+              ],
+              [
+                "_pointwise",
+                1.0,
+                69.485
+              ],
+              [
+                "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<c10::BFloat16",
+                1.0,
+                6.944
+              ],
+              [
+                "void at::native::vectorized_elementwise_kernel<2, at::native::FillFunctor<long>, std::array<char*, 1ul> >(int, at::nativ",
+                2.0,
+                4.314
+              ]
+            ]
+          },
+          "invocations": {
+            "bb_rms": 3,
+            "bb_rope5": 2,
+            "bb_norm2": 1
+          }
+        }
+      }
+    },
+    "causvid": {
+      "model": "causvid",
+      "layer": 7,
+      "gpu": "NVIDIA A100 80GB PCIe",
+      "uuid": "8df5e331-8f9a-3cdc-af30-42b94f908018",
+      "seed": 701,
+      "calls": {
+        "full": {
+          "diff": {
+            "q": 0,
+            "k": 0,
+            "v": 0,
+            "output": 0,
+            "cache_k": 0,
+            "cache_v": 0
+          },
+          "ms": {
+            "kernel_us": 14786.368,
+            "kernels": [
+              [
+                "ampere_bf16_s16816gemm_bf16_128x256_ldg8_relu_f2f_stages_64x3_tn",
+                7.0,
+                10660.033
+              ],
+              [
+                "ampere_bf16_s16816gemm_bf16_256x128_ldg8_relu_f2f_stages_64x3_tn",
+                1.0,
+                2925.397
+              ],
+              [
+                "void pytorch_flash::flash_fwd_kernel<Flash_fwd_kernel_traits<128, 128, 64, 4, false, false, cutlass::bfloat16_t, Flash_k",
+                1.0,
+                359.433
+              ],
+              [
+                "void transfer_backbone::rms<5120, true>(Four const*, Four const*, Four*, int, float, double2 const*, int, int, int)",
+                2.0,
+                193.48
+              ],
+              [
+                "void at::native::vectorized_elementwise_kernel<4, at::native::GeluCUDAKernelImpl(at::TensorIteratorBase&, at::native::Ge",
+                1.0,
+                183.906
+              ],
+              [
+                "void normalize_modulate<(Stage)1, 5120>(Four const*, Four const*, Four const*, Four*, float, int, int, int, Four const*,",
+                1.0,
+                124.378
+              ],
+              [
+                "void normalize_modulate<(Stage)2, 5120>(Four const*, Four const*, Four const*, Four*, float, int, int, int, Four const*,",
+                1.0,
+                124.135
+              ],
+              [
+                "_pointwise",
+                1.0,
+                79.617
+              ],
+              [
+                "void normalize_modulate<(Stage)0, 5120>(Four const*, Four const*, Four const*, Four*, float, int, int, int, Four const*,",
+                1.0,
+                68.634
+              ],
+              [
+                "void transfer_backbone::rms<5120, false>(Four const*, Four const*, Four*, int, float, double2 const*, int, int, int)",
+                1.0,
+                60.288
+              ],
+              [
+                "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<c10::BFloat16",
+                1.0,
+                7.066
+              ]
+            ]
+          },
+          "invocations": {
+            "bb_norm0": 1,
+            "bb_rope14": 2,
+            "bb_norm2": 1,
+            "bb_rms": 2,
+            "bb_norm1": 1
+          }
+        }
+      }
+    }
+  },
+  "lt": {
+    "longlive_linear": {
+      "ms": {
+        "pytorch": 0.609136,
+        "[6, 23, 1, 15, 1, 0]": 0.598496,
+        "[6, 20, 1, 11, 1, 0]": 0.564416,
+        "[21, 19, 1, 16, 0, 0]": 0.658608,
+        "[21, 19, 1, 10, 0, 0]": 0.67496
+      },
+      "diff": {},
+      "num": 8,
+      "timing": {
+        "pytorch": 0.717035,
+        "[6, 20, 1, 11, 1, 0]": 0.643232,
+        "[6, 23, 1, 15, 1, 0]": 0.706037
+      },
+      "shape": [
+        7040,
+        3072,
+        3072
+      ],
+      "tflops": 185.31
+    },
+    "longlive_up": {
+      "ms": {
+        "pytorch": 3.154752,
+        "[6, 23, 1, 15, 1, 0]": 3.1356,
+        "[6, 20, 1, 11, 1, 0]": 2.938032,
+        "[21, 19, 1, 16, 0, 0]": 3.418992,
+        "[21, 19, 1, 10, 0, 0]": 3.309216
+      },
+      "diff": {},
+      "num": 8,
+      "timing": {
+        "pytorch": 3.104043,
+        "[6, 20, 1, 11, 1, 0]": 2.897664,
+        "[6, 23, 1, 15, 1, 0]": 3.097504
+      },
+      "shape": [
+        7040,
+        14336,
+        3072
+      ],
+      "tflops": 199.77
+    },
+    "longlive_down": {
+      "ms": {
+        "pytorch": 3.427088,
+        "[6, 24, 1, 15, 1, 0]": 3.410928,
+        "[21, 23, 1, 9, 0, 0]": 3.333824,
+        "[6, 20, 1, 15, 1, 0]": 3.234112,
+        "[6, 20, 1, 11, 1, 0]": 3.17168,
+        "[6, 21, 1, 15, 1, 0]": 3.42416
+      },
+      "diff": {},
+      "num": 8,
+      "timing": {
+        "pytorch": 3.195904,
+        "[6, 20, 1, 11, 1, 0]": 2.959445,
+        "[6, 20, 1, 15, 1, 0]": 3.019019,
+        "[21, 23, 1, 9, 0, 0]": 3.105952
+      },
+      "shape": [
+        7040,
+        3072,
+        14336
+      ],
+      "tflops": 194.03
+    },
+    "causvid_linear": {
+      "ms": {
+        "pytorch": 1.334192,
+        "[6, 23, 1, 15, 1, 0]": 1.328896,
+        "[6, 20, 1, 11, 1, 0]": 1.157024,
+        "[21, 19, 1, 16, 0, 0]": 1.392336,
+        "[21, 19, 1, 10, 0, 0]": 1.351792
+      },
+      "diff": {},
+      "num": 8,
+      "timing": {
+        "pytorch": 1.333205,
+        "[6, 20, 1, 11, 1, 0]": 1.165771,
+        "[6, 23, 1, 15, 1, 0]": 1.32896
+      },
+      "shape": [
+        4680,
+        5120,
+        5120
+      ],
+      "tflops": 184.04
+    },
+    "causvid_up": {
+      "ms": {
+        "pytorch": 3.284688,
+        "[6, 23, 1, 15, 1, 0]": 3.24392,
+        "[6, 20, 1, 11, 1, 0]": 3.129712,
+        "[21, 19, 1, 16, 0, 0]": 3.654368,
+        "[21, 19, 1, 10, 0, 0]": 3.548288
+      },
+      "diff": {},
+      "num": 8,
+      "timing": {
+        "pytorch": 3.238325,
+        "[6, 20, 1, 11, 1, 0]": 3.124192,
+        "[6, 23, 1, 15, 1, 0]": 3.243637
+      },
+      "shape": [
+        4680,
+        13824,
+        5120
+      ],
+      "tflops": 204.58
+    },
+    "causvid_down": {
+      "ms": {
+        "pytorch": 3.190048,
+        "[6, 24, 1, 15, 1, 0]": 3.201296,
+        "[21, 23, 1, 9, 0, 0]": 3.560384,
+        "[6, 20, 1, 15, 1, 0]": 3.215248,
+        "[6, 20, 1, 11, 1, 0]": 3.148048,
+        "[6, 21, 1, 15, 1, 0]": 3.588176
+      },
+      "diff": {},
+      "num": 8,
+      "timing": {
+        "pytorch": 3.158283,
+        "[6, 20, 1, 11, 1, 0]": 3.147659,
+        "[6, 24, 1, 15, 1, 0]": 3.148501
+      },
+      "shape": [
+        4680,
+        5120,
+        13824
+      ],
+      "tflops": 209.76
+    }
+  }
+}

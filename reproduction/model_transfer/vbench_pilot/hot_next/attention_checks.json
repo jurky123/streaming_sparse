@@ -1,0 +1,862 @@
+{
+  "fused": {
+    "longlive_2_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 5.4036478996276855,
+        "fused": 5.241856098175049
+      }
+    },
+    "longlive_4_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 5.910528182983398,
+        "fused": 5.795839786529541
+      }
+    },
+    "longlive_4_7": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 9.699328422546387,
+        "fused": 9.044992446899414
+      }
+    },
+    "longlive_4_29": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 14.344703674316406,
+        "fused": 13.752320289611816
+      }
+    },
+    "causvid_2_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 4.428800106048584,
+        "fused": 4.362239837646484
+      }
+    },
+    "causvid_7_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 7.4997758865356445,
+        "fused": 7.390719890594482
+      }
+    },
+    "causvid_7_7": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 13.65503978729248,
+        "fused": 12.446208000183105
+      }
+    },
+    "causvid_7_38": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 16.02764892578125,
+        "fused": 14.948351860046387
+      }
+    },
+    "causvid_7_3": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 7.421951770782471,
+        "fused": 7.314432144165039
+      }
+    }
+  },
+  "warp": {
+    "longlive_2_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 5.45689582824707,
+        "warp": 5.152768135070801
+      }
+    },
+    "longlive_4_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 5.913087844848633,
+        "warp": 5.6796159744262695
+      }
+    },
+    "longlive_4_7": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 9.639936447143555,
+        "warp": 8.50380802154541
+      }
+    },
+    "longlive_4_29": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 14.368767738342285,
+        "warp": 13.272576332092285
+      }
+    },
+    "causvid_2_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 4.476928234100342,
+        "warp": 4.266496181488037
+      }
+    },
+    "causvid_7_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 7.514624118804932,
+        "warp": 7.269887924194336
+      }
+    },
+    "causvid_7_7": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 13.540863990783691,
+        "warp": 11.815936088562012
+      }
+    },
+    "causvid_7_38": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 16.020479202270508,
+        "warp": 14.300671577453613
+      }
+    },
+    "causvid_7_3": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 7.431680202484131,
+        "warp": 7.186944007873535
+      }
+    }
+  },
+  "compact": {
+    "longlive_2_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "warp": 5.136896133422852,
+        "compact": 4.791296005249023
+      }
+    },
+    "longlive_4_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "warp": 6.316544055938721,
+        "compact": 5.86137580871582
+      }
+    },
+    "longlive_4_7": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "warp": 8.456192016601562,
+        "compact": 8.462335586547852
+      }
+    },
+    "longlive_4_29": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "warp": 13.246463775634766,
+        "compact": 12.427264213562012
+      }
+    },
+    "causvid_2_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "warp": 4.696063995361328,
+        "compact": 4.563968181610107
+      }
+    },
+    "causvid_7_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "warp": 7.783936023712158,
+        "compact": 7.668735980987549
+      }
+    },
+    "causvid_7_7": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "warp": 11.777536392211914,
+        "compact": 11.75603199005127
+      }
+    },
+    "causvid_7_38": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "warp": 14.305279731750488,
+        "compact": 13.560319900512695
+      }
+    },
+    "causvid_7_3": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "warp": 7.1833600997924805,
+        "compact": 7.060480117797852
+      }
+    }
+  },
+  "direct": {
+    "longlive_2_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 5.02016019821167,
+        "direct": 4.4958720207214355
+      }
+    },
+    "longlive_4_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 6.015488147735596,
+        "direct": 5.455359935760498
+      }
+    },
+    "longlive_4_7": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 9.639424324035645,
+        "direct": 8.489472389221191
+      }
+    },
+    "longlive_4_29": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 14.644736289978027,
+        "direct": 11.461631774902344
+      }
+    },
+    "causvid_2_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 4.50764799118042,
+        "direct": 4.137472152709961
+      }
+    },
+    "causvid_7_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 7.546879768371582,
+        "direct": 7.146495819091797
+      }
+    },
+    "causvid_7_7": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 13.732352256774902,
+        "direct": 11.718144416809082
+      }
+    },
+    "causvid_7_38": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 16.494592666625977,
+        "direct": 13.26540756225586
+      }
+    },
+    "causvid_7_3": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 7.484928131103516,
+        "direct": 7.089663982391357
+      }
+    }
+  },
+  "aligned": {
+    "longlive_2_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 4.978176116943359,
+        "aligned": 4.329984188079834
+      }
+    },
+    "longlive_4_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 5.964288234710693,
+        "aligned": 5.245952129364014
+      }
+    },
+    "longlive_4_7": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 9.659903526306152,
+        "aligned": 8.336895942687988
+      }
+    },
+    "longlive_4_29": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 14.456831932067871,
+        "aligned": 11.217408180236816
+      }
+    },
+    "causvid_2_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 4.448768138885498,
+        "aligned": 4.09548807144165
+      }
+    },
+    "causvid_7_1": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 7.520256042480469,
+        "aligned": 7.061503887176514
+      }
+    },
+    "causvid_7_7": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 13.639679908752441,
+        "aligned": 11.604479789733887
+      }
+    },
+    "causvid_7_38": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "corrected_ids": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 16.301055908203125,
+        "aligned": 12.93619155883789
+      }
+    },
+    "causvid_7_3": {
+      "first": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "repeat": {
+        "initial_ids": 0,
+        "risk": 0,
+        "retry_flags": 0,
+        "output": 0
+      },
+      "ms": {
+        "fast": 7.432191848754883,
+        "aligned": 6.892032146453857
+      }
+    }
+  }
+}

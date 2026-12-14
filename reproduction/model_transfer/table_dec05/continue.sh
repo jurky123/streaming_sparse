@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -eu
-cd /home/iflab/models/model_transfer_runs/table_dec05
+cd /home/iflab/models/streaming_sparse/artifacts/model_transfer/table_dec05
 model=$1
 # The primary process holds this lock until its last result is written.
 flock "$model/worker.lock" true

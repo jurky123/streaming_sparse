@@ -154,6 +154,10 @@ def compact_scores(u,en,z,lm,mask,remove,add):
     mapping=mapping.scatter(1,remove,torch.arange(r,device=z.device,dtype=torch.int32)[None].expand(b,-1))
     mapping=mapping.scatter(1,add,torch.arange(r,r+a,device=z.device,dtype=torch.int32)[None].expand(b,-1))
     state,logs,cand=reader_reduce(u,en['co'],en['A'],en['mean'],en['detail'],z,lm,mask,mapping,r+a,SHARD,WARPS,AGG32,GROUP,FMA,OUTPUT32,WORK_ROWS,VECTOR_GROUP)
+    return compact_from_states(state,logs,cand,r,a)
+
+def compact_from_states(state,logs,cand,r,a):
+    b,m=cand.shape[:2]
     logs=logs.double()
     weights=logs[...,:3].softmax(2)
     merged=(weights[...,None]*state.double()).sum(2)

@@ -1,0 +1,334 @@
+{
+  "longlive": {
+    "model": "longlive",
+    "case": "forest_run_113",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "uuid": "da1193ff-b914-8634-a66f-436638b0a318",
+    "torch": "2.8.0+cu128",
+    "records": {
+      "chunk2_layer1": {
+        "first": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "ranked": 4.360191822052002,
+          "online": 4.498432159423828
+        },
+        "pages": [
+          14,
+          207,
+          110
+        ],
+        "full_q": true,
+        "corrected": false,
+        "forced_retry": {
+          "active": 48,
+          "elements": 21626880,
+          "differences": 0
+        }
+      },
+      "chunk4_layer1": {
+        "first": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "ranked": 5.202432155609131,
+          "online": 5.0278401374816895
+        },
+        "pages": [
+          14,
+          317,
+          110
+        ],
+        "full_q": true,
+        "corrected": false,
+        "forced_retry": {
+          "active": 10,
+          "elements": 21626880,
+          "differences": 0
+        }
+      },
+      "chunk4_layer7": {
+        "first": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "corrected_ids": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "corrected_ids": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "ranked": 7.808000087738037,
+          "online": 7.638016223907471
+        },
+        "pages": [
+          14,
+          317,
+          110
+        ],
+        "full_q": false,
+        "corrected": true,
+        "forced_retry": {
+          "active": 0,
+          "elements": 21626880,
+          "differences": 0
+        }
+      },
+      "chunk4_layer29": {
+        "first": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "corrected_ids": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "corrected_ids": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "ranked": 11.125760078430176,
+          "online": 8.883711814880371
+        },
+        "pages": [
+          14,
+          317,
+          110
+        ],
+        "full_q": false,
+        "corrected": true,
+        "forced_retry": {
+          "active": 660,
+          "elements": 21626880,
+          "differences": 0
+        }
+      }
+    }
+  },
+  "causvid": {
+    "model": "causvid",
+    "case": "forest_run_113",
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "uuid": "da1193ff-b914-8634-a66f-436638b0a318",
+    "torch": "2.8.0+cu128",
+    "records": {
+      "chunk2_layer1": {
+        "first": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "ranked": 4.148736000061035,
+          "online": 4.049920082092285
+        },
+        "pages": [
+          25,
+          123,
+          74
+        ],
+        "full_q": true,
+        "corrected": false,
+        "forced_retry": {
+          "active": 0,
+          "elements": 24248320,
+          "differences": 0
+        }
+      },
+      "chunk7_layer1": {
+        "first": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "ranked": 6.688255786895752,
+          "online": 6.481919765472412
+        },
+        "pages": [
+          25,
+          419,
+          74
+        ],
+        "full_q": true,
+        "corrected": false,
+        "forced_retry": {
+          "active": 0,
+          "elements": 24248320,
+          "differences": 0
+        }
+      },
+      "chunk7_layer7": {
+        "first": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "corrected_ids": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "corrected_ids": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "ranked": 10.704383850097656,
+          "online": 10.35366439819336
+        },
+        "pages": [
+          25,
+          419,
+          74
+        ],
+        "full_q": false,
+        "corrected": true,
+        "forced_retry": {
+          "active": 0,
+          "elements": 24248320,
+          "differences": 0
+        }
+      },
+      "chunk7_layer38": {
+        "first": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "corrected_ids": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "corrected_ids": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "ranked": 12.409855842590332,
+          "online": 11.073535919189453
+        },
+        "pages": [
+          25,
+          419,
+          74
+        ],
+        "full_q": false,
+        "corrected": true,
+        "forced_retry": {
+          "active": 222,
+          "elements": 24248320,
+          "differences": 0
+        }
+      },
+      "chunk7_layer3": {
+        "first": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "repeat": {
+          "online": {
+            "initial_ids": 0,
+            "risk": 0,
+            "retry_flags": 0,
+            "output": 0
+          }
+        },
+        "warm_ms": {
+          "ranked": 6.783999919891357,
+          "online": 6.553599834442139
+        },
+        "pages": [
+          25,
+          419,
+          74
+        ],
+        "full_q": false,
+        "corrected": false,
+        "forced_retry": {
+          "active": 0,
+          "elements": 24248320,
+          "differences": 0
+        }
+      }
+    }
+  }
+}

@@ -14,7 +14,7 @@ bash local_setup/run.sh reproduction/vbench_current/default_policy.py --embeddin
 
 [默认生成入口](reproduction/vbench_current/default_policy.py) · [主消融表](profiling/module_ablation/RESULTS.zh.md)
 
-LongLive 2.0 5B 和 CausVid-Plus 14B 的迁移实验按各自主干重新标定摘要、Risk、补偿、预算和集合纠偏。[标定与推理入口](reproduction/model_transfer/README.zh.md)
+LongLive 2.0 5B 和 CausVid-Plus 14B 的迁移实验按各自主干重新标定摘要、Risk、补偿、预算和集合纠偏。[标定与推理入口](reproduction/model_transfer/README.zh.md) · [实验目录和本机文件](reproduction/model_transfer/FILES.zh.md) · [A100 稀疏模块计时](reproduction/model_transfer/vbench_pilot/hot_next/online/RESULTS.zh.md) · [30 秒生成与原生主干 LightForcing 对比](reproduction/model_transfer/vbench_pilot/hot_next/native_light/RESULTS.zh.md)
 
 ## H200 内核与验收结果
 

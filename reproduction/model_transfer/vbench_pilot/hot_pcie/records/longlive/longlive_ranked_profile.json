@@ -1,0 +1,2056 @@
+{
+  "model": "longlive",
+  "gpu": "NVIDIA A100 80GB PCIe",
+  "uuid": "8df5e331-8f9a-3cdc-af30-42b94f908018",
+  "torch": "2.8.0+cu128",
+  "pid": 1381018,
+  "switches": {
+    "TRANSFER_MULTIHEAD": "1",
+    "TRANSFER_CACHE_PACKED": "1",
+    "TRANSFER_FUSED_RISK": "1",
+    "TRANSFER_BATCH_READER_POLICY": "1",
+    "TRANSFER_GRAPH_READER": "1",
+    "TRANSFER_GRAPH_TAIL": "1",
+    "TRANSFER_COMPACT_STATES": "1",
+    "TRANSFER_INLINE_MASS": "1",
+    "TRANSFER_PAIRED_FALLBACK": "1",
+    "TRANSFER_REUSE_HISTORY": "1",
+    "TRANSFER_PAGE_TOPK": "1",
+    "TRANSFER_MERGE_SHARDS": "1",
+    "TRANSFER_READER_COEFF": "1",
+    "TRANSFER_COMPACT_POLICY": "1",
+    "TRANSFER_POLICY_FEATURES": "1",
+    "TRANSFER_RISK_PROBES": "1",
+    "TRANSFER_BACKBONE_RMS": "1",
+    "TRANSFER_BACKBONE_ROPE": "1",
+    "TRANSFER_READER_VALUES": "1",
+    "TRANSFER_ROW_RMS": "1",
+    "TRANSFER_BLOCK_NORM": "1",
+    "TRANSFER_STREAM_KV5": "1",
+    "TRANSFER_TEXT_KV5": "1",
+    "TRANSFER_POOL_PROJECTED": "1",
+    "TRANSFER_TAIL8": "1",
+    "TRANSFER_RISK_LAYOUT": "1",
+    "TRANSFER_DIRECT_LOGITS": "1",
+    "TRANSFER_FALLBACK_COEFF": "1",
+    "TRANSFER_RISK_INPUT": "1",
+    "TRANSFER_READER_FEATURES": "1",
+    "TRANSFER_WARP_READER": "1",
+    "TRANSFER_NATIVE_KV": "1",
+    "TRANSFER_TAIL_STATS": "1",
+    "TRANSFER_LATE_V": "1",
+    "TRANSFER_RISK_COLS": "1",
+    "TRANSFER_PAIR_GAINS": "1",
+    "TRANSFER_PRECISE_READER": "1",
+    "TRANSFER_RISK_NORM": "1",
+    "TRANSFER_QUERY_GRID": "1",
+    "TRANSFER_JOINT_READER": "1",
+    "TRANSFER_PROBE_MM": "1",
+    "TRANSFER_PAGE_ENCODING": "1",
+    "TRANSFER_WARP_FOLD": "1",
+    "TRANSFER_WARP_GAINS": "1",
+    "TRANSFER_PAGE_FEATURES": "1",
+    "TRANSFER_SHORT_TAIL": "1",
+    "TRANSFER_SPLIT_RETRY": "1",
+    "TRANSFER_DIRECT_SUMMARY": "1",
+    "TRANSFER_RETRY_TWO": "1",
+    "TRANSFER_ALIGNED8": "1",
+    "TRANSFER_HISTORY_TAIL": "1",
+    "TRANSFER_DEFER_RETRY": "1",
+    "TRANSFER_JOINT_RISK": "1",
+    "TRANSFER_NATIVE_5B": "1",
+    "TRANSFER_NATIVE_ALL": "1",
+    "TRANSFER_QUERY_COPY": "1",
+    "TRANSFER_INLINE_TAIL": "1",
+    "TRANSFER_STAGE_TAIL": "1",
+    "TRANSFER_TILED_READER": "1",
+    "TRANSFER_CURRENT_VALUES": "1",
+    "TRANSFER_SHORT_RETRY": "1",
+    "TRANSFER_PAIRED_GAINS": "1",
+    "TRANSFER_LOCAL_RISK": "1",
+    "TRANSFER_VECTOR_PROBES": "1",
+    "TRANSFER_VECTOR_FEATURES": "1",
+    "TRANSFER_NARROW_STATES": "1",
+    "TRANSFER_WARP_RANK": "1",
+    "TRANSFER_STATE_DIV": "1"
+  },
+  "chunks": 16,
+  "layers": [
+    4,
+    5,
+    7,
+    8,
+    9,
+    12,
+    29
+  ],
+  "current_share": 0.375,
+  "fraction": 0.1,
+  "frame_tokens": 880,
+  "requested_frames": 480,
+  "prompt": 7,
+  "seed": 701,
+  "method": "ranked",
+  "phase": "profile",
+  "position": 0,
+  "start_unix": 1797171678.7884572,
+  "generation_seconds": 51.736104276031256,
+  "peak_gib": 21.10320520401001,
+  "noise_sha256": "b3c5e171aef550594947e62f80214460370a889baa46c7f30d1790d319acc2df",
+  "shape": [
+    1,
+    128,
+    48,
+    44,
+    80
+  ],
+  "latent_sha256": "a671e327d57d115378e34a55d9e9d04017a9a61182aa30d881ed4581280efb86",
+  "by_chunk": {
+    "2": {
+      "kv": 21120,
+      "q": 7040,
+      "heads": 24,
+      "pages": [
+        14,
+        207,
+        110
+      ],
+      "exact": [
+        14,
+        19,
+        12
+      ],
+      "dense_flop": 1827038822400,
+      "sparse_flop": 471812014080,
+      "seconds": {
+        "sparse": 1.100408830165863,
+        "history": 0.0365690883398056,
+        "join": 0.0010752000119537118,
+        "current": 0.05070950397849082,
+        "risk": 0.12403302401304242,
+        "pack": 0.012833792041987212,
+        "main": 0.4840959999561308,
+        "retry": 0.026506239982321857,
+        "values": 0.0011007999833673242,
+        "reader": 0.35483043837547307,
+        "reader_retry": 0.04271923160552978
+      },
+      "calls": {
+        "sparse": 145,
+        "history": 29,
+        "join": 29,
+        "current": 145,
+        "risk": 145,
+        "pack": 145,
+        "main": 145,
+        "retry": 145,
+        "values": 28,
+        "reader": 28,
+        "reader_retry": 4
+      },
+      "steps": {
+        "0": 29,
+        "1": 29,
+        "2": 29,
+        "3": 29,
+        "clean": 29
+      },
+      "corrected": 28,
+      "implementations": {
+        "vector_features": 232,
+        "history_tails": 58,
+        "vector_probes": 145,
+        "ranked": 145,
+        "ranked_pool_captured": 2,
+        "tiled_graphs": 1,
+        "shard_states_captured": 1,
+        "paired_gains_captured": 2,
+        "short_retries": 8
+      },
+      "native_kv_calls": 145,
+      "reader_retry_scopes": [
+        {
+          "layer": 29,
+          "step": "0",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "1",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "2",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "3",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        }
+      ],
+      "retried_tiles": 3166,
+      "tiles": 382800,
+      "retry_histogram": {
+        "0": 124,
+        "1": 3,
+        "2": 1,
+        "4": 1,
+        "8": 1,
+        "25": 1,
+        "30": 1,
+        "31": 1,
+        "33": 1,
+        "52": 1,
+        "88": 1,
+        "111": 2,
+        "120": 1,
+        "126": 1,
+        "314": 1,
+        "507": 1,
+        "528": 1,
+        "534": 1,
+        "539": 1
+      }
+    },
+    "3": {
+      "kv": 28160,
+      "q": 7040,
+      "heads": 24,
+      "pages": [
+        14,
+        317,
+        110
+      ],
+      "exact": [
+        14,
+        26,
+        16
+      ],
+      "dense_flop": 2436051763200,
+      "sparse_flop": 595863797760,
+      "seconds": {
+        "sparse": 1.2443034811019897,
+        "history": 0.05224207997322081,
+        "join": 0.0014888959862291813,
+        "current": 0.05151539194583895,
+        "pack": 0.014774271989241207,
+        "risk": 0.14231654363870622,
+        "main": 0.6155417592525482,
+        "retry": 0.027697151960805064,
+        "values": 0.0007495679873973125,
+        "reader": 0.32890861487388623,
+        "reader_retry": 0.04321791934967041
+      },
+      "calls": {
+        "sparse": 145,
+        "history": 29,
+        "join": 29,
+        "current": 145,
+        "risk": 145,
+        "pack": 145,
+        "main": 145,
+        "retry": 145,
+        "values": 28,
+        "reader": 28,
+        "reader_retry": 4
+      },
+      "steps": {
+        "0": 29,
+        "1": 29,
+        "2": 29,
+        "3": 29,
+        "clean": 29
+      },
+      "corrected": 28,
+      "implementations": {
+        "vector_features": 261,
+        "history_tails": 58,
+        "vector_probes": 145,
+        "local_risk": 117,
+        "ranked": 145,
+        "ranked_pool_captured": 2,
+        "tiled_graphs": 1,
+        "shard_states_captured": 1,
+        "paired_gains_captured": 2,
+        "short_retries": 8,
+        "current_values": 21
+      },
+      "native_kv_calls": 145,
+      "reader_retry_scopes": [
+        {
+          "layer": 29,
+          "step": "0",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "1",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "2",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "3",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        }
+      ],
+      "early_encode_calls": 117,
+      "retried_tiles": 2817,
+      "tiles": 382800,
+      "retry_histogram": {
+        "0": 131,
+        "1": 1,
+        "3": 1,
+        "4": 1,
+        "17": 1,
+        "73": 1,
+        "102": 1,
+        "103": 1,
+        "110": 1,
+        "119": 1,
+        "273": 1,
+        "466": 1,
+        "504": 1,
+        "518": 1,
+        "524": 1
+      }
+    },
+    "4": {
+      "kv": 28160,
+      "q": 7040,
+      "heads": 24,
+      "pages": [
+        14,
+        317,
+        110
+      ],
+      "exact": [
+        14,
+        26,
+        16
+      ],
+      "dense_flop": 2436051763200,
+      "sparse_flop": 595863797760,
+      "seconds": {
+        "sparse": 1.0816405124664308,
+        "history": 0.053890816092491155,
+        "join": 0.0015605759955942633,
+        "current": 0.052516863912344,
+        "pack": 0.015157247962430079,
+        "risk": 0.14592819190025322,
+        "main": 0.6310553569793702,
+        "retry": 0.027559936106205,
+        "values": 0.0007884799949824805,
+        "reader": 0.1438405132293701,
+        "reader_retry": 0.03872563171386719
+      },
+      "calls": {
+        "sparse": 145,
+        "history": 29,
+        "join": 29,
+        "current": 145,
+        "risk": 145,
+        "pack": 145,
+        "main": 145,
+        "retry": 145,
+        "values": 28,
+        "reader": 28,
+        "reader_retry": 4
+      },
+      "steps": {
+        "0": 29,
+        "1": 29,
+        "2": 29,
+        "3": 29,
+        "clean": 29
+      },
+      "corrected": 28,
+      "implementations": {
+        "vector_features": 261,
+        "history_tails": 58,
+        "vector_probes": 145,
+        "local_risk": 117,
+        "ranked": 145,
+        "short_retries": 7,
+        "current_values": 21
+      },
+      "native_kv_calls": 145,
+      "reader_retry_scopes": [
+        {
+          "layer": 29,
+          "step": "0",
+          "scopes": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "1",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "2",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "3",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        }
+      ],
+      "early_encode_calls": 117,
+      "retried_tiles": 2765,
+      "tiles": 382800,
+      "retry_histogram": {
+        "0": 130,
+        "1": 1,
+        "2": 2,
+        "3": 1,
+        "15": 1,
+        "77": 1,
+        "84": 1,
+        "99": 1,
+        "101": 1,
+        "105": 1,
+        "279": 1,
+        "461": 1,
+        "494": 1,
+        "516": 1,
+        "526": 1
+      }
+    },
+    "5": {
+      "kv": 28160,
+      "q": 7040,
+      "heads": 24,
+      "pages": [
+        14,
+        317,
+        110
+      ],
+      "exact": [
+        14,
+        26,
+        16
+      ],
+      "dense_flop": 2436051763200,
+      "sparse_flop": 595863797760,
+      "seconds": {
+        "sparse": 1.0848372845649712,
+        "history": 0.05388304007053375,
+        "join": 0.0015421439856290815,
+        "current": 0.05245440012216569,
+        "pack": 0.014935039974749043,
+        "risk": 0.14526566392183296,
+        "main": 0.6302986235618588,
+        "retry": 0.027887616094201824,
+        "values": 0.0007915519885718816,
+        "reader": 0.14863475251197816,
+        "reader_retry": 0.043568128585815435
+      },
+      "calls": {
+        "sparse": 145,
+        "history": 29,
+        "join": 29,
+        "current": 145,
+        "risk": 145,
+        "pack": 145,
+        "main": 145,
+        "retry": 145,
+        "values": 28,
+        "reader": 28,
+        "reader_retry": 4
+      },
+      "steps": {
+        "0": 29,
+        "1": 29,
+        "2": 29,
+        "3": 29,
+        "clean": 29
+      },
+      "corrected": 28,
+      "implementations": {
+        "vector_features": 261,
+        "history_tails": 58,
+        "vector_probes": 145,
+        "local_risk": 117,
+        "ranked": 145,
+        "short_retries": 8,
+        "current_values": 21
+      },
+      "native_kv_calls": 145,
+      "reader_retry_scopes": [
+        {
+          "layer": 29,
+          "step": "0",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "1",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "2",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "3",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        }
+      ],
+      "early_encode_calls": 117,
+      "retried_tiles": 2909,
+      "tiles": 382800,
+      "retry_histogram": {
+        "0": 131,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "13": 1,
+        "76": 1,
+        "96": 1,
+        "102": 1,
+        "121": 1,
+        "127": 1,
+        "322": 1,
+        "470": 1,
+        "517": 1,
+        "525": 1,
+        "534": 1
+      }
+    },
+    "6": {
+      "kv": 28160,
+      "q": 7040,
+      "heads": 24,
+      "pages": [
+        14,
+        317,
+        110
+      ],
+      "exact": [
+        14,
+        26,
+        16
+      ],
+      "dense_flop": 2436051763200,
+      "sparse_flop": 595863797760,
+      "seconds": {
+        "sparse": 1.0927421746253978,
+        "history": 0.054200415849685685,
+        "join": 0.0015595519915223121,
+        "current": 0.05275647994875909,
+        "pack": 0.015120383970439391,
+        "risk": 0.14571519982814785,
+        "main": 0.6349486088752747,
+        "retry": 0.02881740833073855,
+        "values": 0.0007925759926438328,
+        "reader": 0.14960908842086793,
+        "reader_retry": 0.04449894332885742
+      },
+      "calls": {
+        "sparse": 145,
+        "history": 29,
+        "join": 29,
+        "current": 145,
+        "risk": 145,
+        "pack": 145,
+        "main": 145,
+        "retry": 145,
+        "values": 28,
+        "reader": 28,
+        "reader_retry": 4
+      },
+      "steps": {
+        "0": 29,
+        "1": 29,
+        "2": 29,
+        "3": 29,
+        "clean": 29
+      },
+      "corrected": 28,
+      "implementations": {
+        "vector_features": 261,
+        "history_tails": 58,
+        "vector_probes": 145,
+        "local_risk": 117,
+        "ranked": 145,
+        "short_retries": 8,
+        "current_values": 21
+      },
+      "native_kv_calls": 145,
+      "reader_retry_scopes": [
+        {
+          "layer": 29,
+          "step": "0",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "1",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "2",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "3",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        }
+      ],
+      "early_encode_calls": 117,
+      "retried_tiles": 2851,
+      "tiles": 382800,
+      "retry_histogram": {
+        "0": 130,
+        "1": 2,
+        "2": 1,
+        "3": 1,
+        "11": 1,
+        "73": 1,
+        "96": 1,
+        "106": 1,
+        "115": 1,
+        "123": 1,
+        "293": 1,
+        "474": 1,
+        "506": 1,
+        "518": 1,
+        "529": 1
+      }
+    },
+    "7": {
+      "kv": 28160,
+      "q": 7040,
+      "heads": 24,
+      "pages": [
+        14,
+        317,
+        110
+      ],
+      "exact": [
+        14,
+        26,
+        16
+      ],
+      "dense_flop": 2436051763200,
+      "sparse_flop": 595863797760,
+      "seconds": {
+        "sparse": 1.082514274597168,
+        "history": 0.05395628786087037,
+        "join": 0.0015513599924743173,
+        "current": 0.052575232058763514,
+        "pack": 0.01478451186977322,
+        "risk": 0.1448939520716667,
+        "main": 0.6313256976604462,
+        "retry": 0.02943590389937163,
+        "values": 0.0007782399877905842,
+        "reader": 0.14408521628379822,
+        "reader_retry": 0.03925606393814087
+      },
+      "calls": {
+        "sparse": 145,
+        "history": 29,
+        "join": 29,
+        "current": 145,
+        "risk": 145,
+        "pack": 145,
+        "main": 145,
+        "retry": 145,
+        "values": 28,
+        "reader": 28,
+        "reader_retry": 4
+      },
+      "steps": {
+        "0": 29,
+        "1": 29,
+        "2": 29,
+        "3": 29,
+        "clean": 29
+      },
+      "corrected": 28,
+      "implementations": {
+        "vector_features": 261,
+        "history_tails": 58,
+        "vector_probes": 145,
+        "local_risk": 117,
+        "ranked": 145,
+        "short_retries": 7,
+        "current_values": 21
+      },
+      "native_kv_calls": 145,
+      "reader_retry_scopes": [
+        {
+          "layer": 29,
+          "step": "0",
+          "scopes": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "1",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "2",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "3",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        }
+      ],
+      "early_encode_calls": 117,
+      "retried_tiles": 2930,
+      "tiles": 382800,
+      "retry_histogram": {
+        "0": 130,
+        "2": 2,
+        "3": 2,
+        "13": 1,
+        "88": 1,
+        "100": 1,
+        "110": 1,
+        "119": 1,
+        "121": 1,
+        "311": 1,
+        "482": 1,
+        "516": 1,
+        "526": 1,
+        "534": 1
+      }
+    },
+    "8": {
+      "kv": 28160,
+      "q": 7040,
+      "heads": 24,
+      "pages": [
+        14,
+        317,
+        110
+      ],
+      "exact": [
+        14,
+        26,
+        16
+      ],
+      "dense_flop": 2436051763200,
+      "sparse_flop": 595863797760,
+      "seconds": {
+        "sparse": 1.0855951681137084,
+        "history": 0.053879679918289194,
+        "join": 0.0015575039871037007,
+        "current": 0.05250355195999147,
+        "pack": 0.014867455814033701,
+        "risk": 0.14471680009365073,
+        "main": 0.6310809643268588,
+        "retry": 0.02876006360538306,
+        "values": 0.0007854079939424986,
+        "reader": 0.1482997443675995,
+        "reader_retry": 0.04335308837890625
+      },
+      "calls": {
+        "sparse": 145,
+        "history": 29,
+        "join": 29,
+        "current": 145,
+        "risk": 145,
+        "pack": 145,
+        "main": 145,
+        "retry": 145,
+        "values": 28,
+        "reader": 28,
+        "reader_retry": 4
+      },
+      "steps": {
+        "0": 29,
+        "1": 29,
+        "2": 29,
+        "3": 29,
+        "clean": 29
+      },
+      "corrected": 28,
+      "implementations": {
+        "vector_features": 261,
+        "history_tails": 58,
+        "vector_probes": 145,
+        "local_risk": 117,
+        "ranked": 145,
+        "short_retries": 8,
+        "current_values": 21
+      },
+      "native_kv_calls": 145,
+      "reader_retry_scopes": [
+        {
+          "layer": 29,
+          "step": "0",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "1",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "2",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "3",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        }
+      ],
+      "early_encode_calls": 117,
+      "retried_tiles": 2876,
+      "tiles": 382800,
+      "retry_histogram": {
+        "0": 130,
+        "2": 1,
+        "3": 2,
+        "6": 1,
+        "14": 1,
+        "85": 1,
+        "103": 1,
+        "108": 1,
+        "117": 1,
+        "125": 1,
+        "307": 1,
+        "468": 1,
+        "492": 1,
+        "517": 1,
+        "526": 1
+      }
+    },
+    "9": {
+      "kv": 28160,
+      "q": 7040,
+      "heads": 24,
+      "pages": [
+        14,
+        317,
+        110
+      ],
+      "exact": [
+        14,
+        26,
+        16
+      ],
+      "dense_flop": 2436051763200,
+      "sparse_flop": 595863797760,
+      "seconds": {
+        "sparse": 1.0848433952331547,
+        "history": 0.05396054363250732,
+        "join": 0.001535999979823828,
+        "current": 0.05246259200572971,
+        "pack": 0.014879743935540275,
+        "risk": 0.14469734412431703,
+        "main": 0.6305515515804291,
+        "retry": 0.029054976323619485,
+        "values": 0.0007895039953291411,
+        "reader": 0.14780463910102848,
+        "reader_retry": 0.04320153522491455
+      },
+      "calls": {
+        "sparse": 145,
+        "history": 29,
+        "join": 29,
+        "current": 145,
+        "risk": 145,
+        "pack": 145,
+        "main": 145,
+        "retry": 145,
+        "values": 28,
+        "reader": 28,
+        "reader_retry": 4
+      },
+      "steps": {
+        "0": 29,
+        "1": 29,
+        "2": 29,
+        "3": 29,
+        "clean": 29
+      },
+      "corrected": 28,
+      "implementations": {
+        "vector_features": 261,
+        "history_tails": 58,
+        "vector_probes": 145,
+        "local_risk": 117,
+        "ranked": 145,
+        "short_retries": 8,
+        "current_values": 21
+      },
+      "native_kv_calls": 145,
+      "reader_retry_scopes": [
+        {
+          "layer": 29,
+          "step": "0",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "1",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "2",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "3",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        }
+      ],
+      "early_encode_calls": 117,
+      "retried_tiles": 2862,
+      "tiles": 382800,
+      "retry_histogram": {
+        "0": 130,
+        "1": 1,
+        "2": 2,
+        "3": 1,
+        "14": 1,
+        "84": 1,
+        "101": 1,
+        "112": 1,
+        "121": 1,
+        "123": 1,
+        "306": 1,
+        "471": 1,
+        "491": 1,
+        "509": 1,
+        "522": 1
+      }
+    },
+    "10": {
+      "kv": 28160,
+      "q": 7040,
+      "heads": 24,
+      "pages": [
+        14,
+        317,
+        110
+      ],
+      "exact": [
+        14,
+        26,
+        16
+      ],
+      "dense_flop": 2436051763200,
+      "sparse_flop": 595863797760,
+      "seconds": {
+        "sparse": 1.0831702055931094,
+        "history": 0.05417542386054993,
+        "join": 0.0015441919900476937,
+        "current": 0.05249945607781413,
+        "pack": 0.015209471996873575,
+        "risk": 0.1441761280298233,
+        "main": 0.6310256628990175,
+        "retry": 0.029793280057609086,
+        "values": 0.0007997439913451667,
+        "reader": 0.14462361574172974,
+        "reader_retry": 0.03892531251907348
+      },
+      "calls": {
+        "sparse": 145,
+        "history": 29,
+        "join": 29,
+        "current": 145,
+        "risk": 145,
+        "pack": 145,
+        "main": 145,
+        "retry": 145,
+        "values": 28,
+        "reader": 28,
+        "reader_retry": 4
+      },
+      "steps": {
+        "0": 29,
+        "1": 29,
+        "2": 29,
+        "3": 29,
+        "clean": 29
+      },
+      "corrected": 28,
+      "implementations": {
+        "vector_features": 261,
+        "history_tails": 58,
+        "vector_probes": 145,
+        "local_risk": 117,
+        "ranked": 145,
+        "short_retries": 7,
+        "current_values": 21
+      },
+      "native_kv_calls": 145,
+      "reader_retry_scopes": [
+        {
+          "layer": 29,
+          "step": "0",
+          "scopes": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "1",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "2",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "3",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        }
+      ],
+      "early_encode_calls": 117,
+      "retried_tiles": 2909,
+      "tiles": 382800,
+      "retry_histogram": {
+        "0": 130,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "5": 1,
+        "11": 1,
+        "75": 1,
+        "110": 1,
+        "113": 1,
+        "121": 1,
+        "128": 1,
+        "320": 1,
+        "474": 1,
+        "501": 1,
+        "518": 1,
+        "527": 1
+      }
+    },
+    "11": {
+      "kv": 28160,
+      "q": 7040,
+      "heads": 24,
+      "pages": [
+        14,
+        317,
+        110
+      ],
+      "exact": [
+        14,
+        26,
+        16
+      ],
+      "dense_flop": 2436051763200,
+      "sparse_flop": 595863797760,
+      "seconds": {
+        "sparse": 1.0828059525489806,
+        "history": 0.05374790430068971,
+        "join": 0.0015319039821624757,
+        "current": 0.05252403205633167,
+        "pack": 0.01534668786451216,
+        "risk": 0.14534963178634647,
+        "main": 0.6318417937755586,
+        "retry": 0.029424640079960245,
+        "values": 0.0007833599969744678,
+        "reader": 0.14295167970657352,
+        "reader_retry": 0.03814911937713623
+      },
+      "calls": {
+        "sparse": 145,
+        "history": 29,
+        "join": 29,
+        "current": 145,
+        "risk": 145,
+        "pack": 145,
+        "main": 145,
+        "retry": 145,
+        "values": 28,
+        "reader": 28,
+        "reader_retry": 4
+      },
+      "steps": {
+        "0": 29,
+        "1": 29,
+        "2": 29,
+        "3": 29,
+        "clean": 29
+      },
+      "corrected": 28,
+      "implementations": {
+        "vector_features": 261,
+        "history_tails": 58,
+        "vector_probes": 145,
+        "local_risk": 117,
+        "ranked": 145,
+        "short_retries": 7,
+        "current_values": 21
+      },
+      "native_kv_calls": 145,
+      "reader_retry_scopes": [
+        {
+          "layer": 29,
+          "step": "0",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "1",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "2",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "3",
+          "scopes": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "early_encode_calls": 117,
+      "retried_tiles": 2922,
+      "tiles": 382800,
+      "retry_histogram": {
+        "0": 130,
+        "1": 2,
+        "4": 1,
+        "5": 1,
+        "12": 1,
+        "83": 1,
+        "108": 1,
+        "122": 1,
+        "134": 1,
+        "136": 1,
+        "296": 1,
+        "475": 1,
+        "497": 1,
+        "519": 1,
+        "529": 1
+      }
+    },
+    "12": {
+      "kv": 28160,
+      "q": 7040,
+      "heads": 24,
+      "pages": [
+        14,
+        317,
+        110
+      ],
+      "exact": [
+        14,
+        26,
+        16
+      ],
+      "dense_flop": 2436051763200,
+      "sparse_flop": 595863797760,
+      "seconds": {
+        "sparse": 1.085488739013672,
+        "history": 0.05384585607051849,
+        "join": 0.0015370239801704886,
+        "current": 0.052509696125984225,
+        "pack": 0.014971903927624179,
+        "risk": 0.14504857605695717,
+        "main": 0.6311168015003206,
+        "retry": 0.02853375979326667,
+        "values": 0.0007925759889185424,
+        "reader": 0.14805350375175477,
+        "reader_retry": 0.04312473583221436
+      },
+      "calls": {
+        "sparse": 145,
+        "history": 29,
+        "join": 29,
+        "current": 145,
+        "risk": 145,
+        "pack": 145,
+        "main": 145,
+        "retry": 145,
+        "values": 28,
+        "reader": 28,
+        "reader_retry": 4
+      },
+      "steps": {
+        "0": 29,
+        "1": 29,
+        "2": 29,
+        "3": 29,
+        "clean": 29
+      },
+      "corrected": 28,
+      "implementations": {
+        "vector_features": 261,
+        "history_tails": 58,
+        "vector_probes": 145,
+        "local_risk": 117,
+        "ranked": 145,
+        "short_retries": 8,
+        "current_values": 21
+      },
+      "native_kv_calls": 145,
+      "reader_retry_scopes": [
+        {
+          "layer": 29,
+          "step": "0",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "1",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "2",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "3",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        }
+      ],
+      "early_encode_calls": 117,
+      "retried_tiles": 2918,
+      "tiles": 382800,
+      "retry_histogram": {
+        "0": 131,
+        "1": 1,
+        "4": 1,
+        "5": 1,
+        "12": 1,
+        "88": 1,
+        "99": 1,
+        "120": 1,
+        "129": 1,
+        "137": 1,
+        "308": 1,
+        "474": 1,
+        "501": 1,
+        "513": 1,
+        "527": 1
+      }
+    },
+    "13": {
+      "kv": 28160,
+      "q": 7040,
+      "heads": 24,
+      "pages": [
+        14,
+        317,
+        110
+      ],
+      "exact": [
+        14,
+        26,
+        16
+      ],
+      "dense_flop": 2436051763200,
+      "sparse_flop": 595863797760,
+      "seconds": {
+        "sparse": 1.0867594943046568,
+        "history": 0.05389603209495545,
+        "join": 0.0015370239801704884,
+        "current": 0.052472832202911414,
+        "pack": 0.015002623923122843,
+        "risk": 0.1449134079813957,
+        "main": 0.631016448497772,
+        "retry": 0.02947379238717259,
+        "values": 0.0007854079902172084,
+        "reader": 0.14847699260711672,
+        "reader_retry": 0.04352307224273681
+      },
+      "calls": {
+        "sparse": 145,
+        "history": 29,
+        "join": 29,
+        "current": 145,
+        "risk": 145,
+        "pack": 145,
+        "main": 145,
+        "retry": 145,
+        "values": 28,
+        "reader": 28,
+        "reader_retry": 4
+      },
+      "steps": {
+        "0": 29,
+        "1": 29,
+        "2": 29,
+        "3": 29,
+        "clean": 29
+      },
+      "corrected": 28,
+      "implementations": {
+        "vector_features": 261,
+        "history_tails": 58,
+        "vector_probes": 145,
+        "local_risk": 117,
+        "ranked": 145,
+        "short_retries": 8,
+        "current_values": 21
+      },
+      "native_kv_calls": 145,
+      "reader_retry_scopes": [
+        {
+          "layer": 29,
+          "step": "0",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "1",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "2",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "3",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        }
+      ],
+      "early_encode_calls": 117,
+      "retried_tiles": 2840,
+      "tiles": 382800,
+      "retry_histogram": {
+        "0": 130,
+        "2": 2,
+        "3": 1,
+        "7": 1,
+        "15": 1,
+        "81": 1,
+        "85": 1,
+        "112": 1,
+        "118": 1,
+        "127": 1,
+        "296": 1,
+        "472": 1,
+        "488": 1,
+        "510": 1,
+        "522": 1
+      }
+    },
+    "14": {
+      "kv": 28160,
+      "q": 7040,
+      "heads": 24,
+      "pages": [
+        14,
+        317,
+        110
+      ],
+      "exact": [
+        14,
+        26,
+        16
+      ],
+      "dense_flop": 2436051763200,
+      "sparse_flop": 595863797760,
+      "seconds": {
+        "sparse": 1.0895042538642885,
+        "history": 0.05397504019737245,
+        "join": 0.0015278079807758333,
+        "current": 0.052862975984811836,
+        "pack": 0.015318016014993144,
+        "risk": 0.1459845124483108,
+        "main": 0.6368573429584502,
+        "retry": 0.02900992005690933,
+        "values": 0.0007843839861452576,
+        "reader": 0.14378092765808104,
+        "reader_retry": 0.038674431800842284
+      },
+      "calls": {
+        "sparse": 145,
+        "history": 29,
+        "join": 29,
+        "current": 145,
+        "risk": 145,
+        "pack": 145,
+        "main": 145,
+        "retry": 145,
+        "values": 28,
+        "reader": 28,
+        "reader_retry": 4
+      },
+      "steps": {
+        "0": 29,
+        "1": 29,
+        "2": 29,
+        "3": 29,
+        "clean": 29
+      },
+      "corrected": 28,
+      "implementations": {
+        "vector_features": 261,
+        "history_tails": 58,
+        "vector_probes": 145,
+        "local_risk": 117,
+        "ranked": 145,
+        "short_retries": 7,
+        "current_values": 21
+      },
+      "native_kv_calls": 145,
+      "reader_retry_scopes": [
+        {
+          "layer": 29,
+          "step": "0",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "1",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "2",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "3",
+          "scopes": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "early_encode_calls": 117,
+      "retried_tiles": 2864,
+      "tiles": 382800,
+      "retry_histogram": {
+        "0": 131,
+        "2": 1,
+        "4": 1,
+        "7": 1,
+        "14": 1,
+        "83": 1,
+        "90": 1,
+        "116": 1,
+        "125": 1,
+        "131": 1,
+        "307": 1,
+        "470": 1,
+        "490": 1,
+        "504": 1,
+        "521": 1
+      }
+    },
+    "15": {
+      "kv": 28160,
+      "q": 7040,
+      "heads": 24,
+      "pages": [
+        14,
+        317,
+        110
+      ],
+      "exact": [
+        14,
+        26,
+        16
+      ],
+      "dense_flop": 2436051763200,
+      "sparse_flop": 595863797760,
+      "seconds": {
+        "sparse": 1.0821646409034733,
+        "history": 0.0544437438249588,
+        "join": 0.001565695989876986,
+        "current": 0.052590591967105915,
+        "pack": 0.015090687990188556,
+        "risk": 0.1447526403665542,
+        "main": 0.6314977271556856,
+        "retry": 0.028865536207333217,
+        "values": 0.0007925759889185424,
+        "reader": 0.14335622429847716,
+        "reader_retry": 0.038453247547149655
+      },
+      "calls": {
+        "sparse": 145,
+        "history": 29,
+        "join": 29,
+        "current": 145,
+        "risk": 145,
+        "pack": 145,
+        "main": 145,
+        "retry": 145,
+        "values": 28,
+        "reader": 28,
+        "reader_retry": 4
+      },
+      "steps": {
+        "0": 29,
+        "1": 29,
+        "2": 29,
+        "3": 29,
+        "clean": 29
+      },
+      "corrected": 28,
+      "implementations": {
+        "vector_features": 261,
+        "history_tails": 58,
+        "vector_probes": 145,
+        "local_risk": 117,
+        "ranked": 145,
+        "short_retries": 7,
+        "current_values": 21
+      },
+      "native_kv_calls": 145,
+      "reader_retry_scopes": [
+        {
+          "layer": 29,
+          "step": "0",
+          "scopes": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "1",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "2",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        },
+        {
+          "layer": 29,
+          "step": "3",
+          "scopes": [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ]
+        }
+      ],
+      "early_encode_calls": 117,
+      "retried_tiles": 2853,
+      "tiles": 382800,
+      "retry_histogram": {
+        "0": 130,
+        "3": 2,
+        "5": 1,
+        "7": 1,
+        "15": 1,
+        "81": 1,
+        "88": 1,
+        "107": 1,
+        "123": 1,
+        "128": 1,
+        "306": 1,
+        "469": 1,
+        "491": 1,
+        "507": 1,
+        "520": 1
+      }
+    }
+  },
+  "pmon": {
+    "samples": 47,
+    "other_active": 0
+  },
+  "sm": {
+    "samples": 51,
+    "mean_C": 84.882,
+    "max_C": 86.0,
+    "mean_MHz": 960.29,
+    "min_MHz": 840.0,
+    "max_MHz": 1155.0,
+    "mean_W": 237.38,
+    "mean_util": 96.2
+  },
+  "local_run": "pci_ranked5"
+}

@@ -1,0 +1,90 @@
+{
+  "longlive": {
+    "dense": {
+      "reference": "dense",
+      "elements": 21626880,
+      "bf16_bit_mismatches": 0,
+      "max_abs": 0.0,
+      "sha256": "dea3c499b8a059e0ef227a8c83e64e3d1efd2fd803e55fc85961dfe5f5aa58eb"
+    },
+    "old": {
+      "reference": "archive_ours",
+      "elements": 21626880,
+      "bf16_bit_mismatches": 0,
+      "max_abs": 0.0,
+      "sha256": "a671e327d57d115378e34a55d9e9d04017a9a61182aa30d881ed4581280efb86"
+    },
+    "new": {
+      "reference": "archive_ours",
+      "elements": 21626880,
+      "bf16_bit_mismatches": 0,
+      "max_abs": 0.0,
+      "sha256": "a671e327d57d115378e34a55d9e9d04017a9a61182aa30d881ed4581280efb86"
+    },
+    "optimized": {
+      "reference": "archive_ours",
+      "elements": 21626880,
+      "bf16_bit_mismatches": 0,
+      "max_abs": 0.0,
+      "sha256": "a671e327d57d115378e34a55d9e9d04017a9a61182aa30d881ed4581280efb86"
+    },
+    "tuned": {
+      "reference": "archive_ours",
+      "elements": 21626880,
+      "bf16_bit_mismatches": 0,
+      "max_abs": 0.0,
+      "sha256": "a671e327d57d115378e34a55d9e9d04017a9a61182aa30d881ed4581280efb86"
+    },
+    "fast": {
+      "reference": "archive_ours",
+      "elements": 21626880,
+      "bf16_bit_mismatches": 0,
+      "max_abs": 0.0,
+      "sha256": "a671e327d57d115378e34a55d9e9d04017a9a61182aa30d881ed4581280efb86"
+    }
+  },
+  "causvid": {
+    "dense": {
+      "reference": "dense",
+      "elements": 12280320,
+      "bf16_bit_mismatches": 0,
+      "max_abs": 0.0,
+      "sha256": "76ee0ac83ecd4ca6a4724c9536c7363071f04afff5a44925ae500a07ae97eed6"
+    },
+    "old": {
+      "reference": "archive_ours",
+      "elements": 12280320,
+      "bf16_bit_mismatches": 0,
+      "max_abs": 0.0,
+      "sha256": "c51169153dd720d8922cb6cc4cc4f8afe26e0daa04ec2e3656c50ec2dde58121"
+    },
+    "new": {
+      "reference": "archive_ours",
+      "elements": 12280320,
+      "bf16_bit_mismatches": 0,
+      "max_abs": 0.0,
+      "sha256": "c51169153dd720d8922cb6cc4cc4f8afe26e0daa04ec2e3656c50ec2dde58121"
+    },
+    "optimized": {
+      "reference": "archive_ours",
+      "elements": 12280320,
+      "bf16_bit_mismatches": 0,
+      "max_abs": 0.0,
+      "sha256": "c51169153dd720d8922cb6cc4cc4f8afe26e0daa04ec2e3656c50ec2dde58121"
+    },
+    "tuned": {
+      "reference": "archive_ours",
+      "elements": 12280320,
+      "bf16_bit_mismatches": 0,
+      "max_abs": 0.0,
+      "sha256": "c51169153dd720d8922cb6cc4cc4f8afe26e0daa04ec2e3656c50ec2dde58121"
+    },
+    "fast": {
+      "reference": "archive_ours",
+      "elements": 12280320,
+      "bf16_bit_mismatches": 0,
+      "max_abs": 0.0,
+      "sha256": "c51169153dd720d8922cb6cc4cc4f8afe26e0daa04ec2e3656c50ec2dde58121"
+    }
+  }
+}

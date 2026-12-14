@@ -7,4 +7,4 @@ LongLive 5B 在 GPU 0（SXM4）运行，CausVid-Plus 14B 在 GPU 1（PCIe）独�
 - 5B 只分配 guidance_scale=1 所需的正向自注意力缓存。两模型在生成结束后释放自注意力缓存供 VAE 解码。计分与原实验相同，LPIPS 使用同输入的 dense 解码、双线性缩放至 256 × 384、AlexNet。
 - 每个模型使用自己的新闭环结果。旧后端的回放标签用于训练和局部分析，目录中的旧数据链接仅包含训练输入。LPIPS 差值按同场景同 seed 的“开启减关闭”计算，负值表示改善。
 
-在 /home/iflab/models 执行 `python model_transfer_runs/correction_joint85/report.py` 查看已完成的配对。14B 单独续跑可执行 `bash model_transfer_runs/correction_joint85/run_14b.sh`。5B 队列因外部原因退出时，在空闲 SXM4 上执行 `bash model_transfer_runs/correction_joint85/run.sh` 可续跑。进程锁防止本队列重复启动。
+在 /home/iflab/models 执行 `python streaming_sparse/artifacts/model_transfer/correction_joint85/report.py` 查看已完成的配对。14B 单独续跑可执行 `bash streaming_sparse/artifacts/model_transfer/correction_joint85/run_14b.sh`。5B 队列因外部原因退出时，在空闲 SXM4 上执行 `bash streaming_sparse/artifacts/model_transfer/correction_joint85/run.sh` 可续跑。进程锁防止本队列重复启动。

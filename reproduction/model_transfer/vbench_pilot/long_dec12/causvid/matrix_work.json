@@ -1,0 +1,471 @@
+{
+  "model": "causvid",
+  "dynamic": 1221,
+  "profiled_heads": 1560,
+  "forwards_per_chunk": 10,
+  "tflop": {
+    "dense": 47726.90657279996,
+    "ours": 14458.855764787215,
+    "lightforcing": 4509.825236991998,
+    "forcingkv": 13875.416875008
+  },
+  "ratio": {
+    "dense": 1.0,
+    "ours": 3.3008771474872196,
+    "lightforcing": 10.582872742233635,
+    "forcingkv": 3.4396737051384947
+  },
+  "by_chunk": [
+    {
+      "chunk": 0,
+      "kv": 4680,
+      "light_top": 0,
+      "tflop": {
+        "dense": 179.4244608,
+        "ours": 179.4244608,
+        "lightforcing": 179.4244608,
+        "forcingkv": 179.4244608
+      }
+    },
+    {
+      "chunk": 1,
+      "kv": 9360,
+      "light_top": 49,
+      "tflop": {
+        "dense": 358.8489216,
+        "ours": 358.8489216,
+        "lightforcing": 121.668370432,
+        "forcingkv": 299.040768
+      }
+    },
+    {
+      "chunk": 2,
+      "kv": 14040,
+      "light_top": 62,
+      "tflop": {
+        "dense": 538.2733824,
+        "ours": 201.837182976,
+        "lightforcing": 153.947734016,
+        "forcingkv": 299.040768
+      }
+    },
+    {
+      "chunk": 3,
+      "kv": 18720,
+      "light_top": 74,
+      "tflop": {
+        "dense": 717.6978432,
+        "ours": 245.5876141056,
+        "lightforcing": 183.744069632,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 4,
+      "kv": 23400,
+      "light_top": 68,
+      "tflop": {
+        "dense": 897.122304,
+        "ours": 285.706616832,
+        "lightforcing": 168.845901824,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 5,
+      "kv": 28080,
+      "light_top": 63,
+      "tflop": {
+        "dense": 1076.5467648,
+        "ours": 323.7829410816,
+        "lightforcing": 156.430761984,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 6,
+      "kv": 32760,
+      "light_top": 59,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 146.498650112,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 7,
+      "kv": 32760,
+      "light_top": 56,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 139.049566208,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 8,
+      "kv": 32760,
+      "light_top": 54,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 134.083510272,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 9,
+      "kv": 32760,
+      "light_top": 52,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 129.117454336,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 10,
+      "kv": 32760,
+      "light_top": 50,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 124.1513984,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 11,
+      "kv": 32760,
+      "light_top": 49,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 121.668370432,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 12,
+      "kv": 32760,
+      "light_top": 47,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 116.702314496,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 13,
+      "kv": 32760,
+      "light_top": 46,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 114.219286528,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 14,
+      "kv": 32760,
+      "light_top": 45,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 111.73625856,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 15,
+      "kv": 32760,
+      "light_top": 44,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 109.253230592,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 16,
+      "kv": 32760,
+      "light_top": 43,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 106.770202624,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 17,
+      "kv": 32760,
+      "light_top": 42,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 104.287174656,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 18,
+      "kv": 32760,
+      "light_top": 42,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 104.287174656,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 19,
+      "kv": 32760,
+      "light_top": 41,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 101.804146688,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 20,
+      "kv": 32760,
+      "light_top": 40,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 99.32111872,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 21,
+      "kv": 32760,
+      "light_top": 40,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 99.32111872,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 22,
+      "kv": 32760,
+      "light_top": 39,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 96.838090752,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 23,
+      "kv": 32760,
+      "light_top": 39,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 96.838090752,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 24,
+      "kv": 32760,
+      "light_top": 38,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 94.355062784,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 25,
+      "kv": 32760,
+      "light_top": 38,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 94.355062784,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 26,
+      "kv": 32760,
+      "light_top": 37,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 91.872034816,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 27,
+      "kv": 32760,
+      "light_top": 37,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 91.872034816,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 28,
+      "kv": 32760,
+      "light_top": 37,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 91.872034816,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 29,
+      "kv": 32760,
+      "light_top": 36,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 89.389006848,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 30,
+      "kv": 32760,
+      "light_top": 36,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 89.389006848,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 31,
+      "kv": 32760,
+      "light_top": 35,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 86.90597888,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 32,
+      "kv": 32760,
+      "light_top": 35,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 86.90597888,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 33,
+      "kv": 32760,
+      "light_top": 35,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 86.90597888,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 34,
+      "kv": 32760,
+      "light_top": 35,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 86.90597888,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 35,
+      "kv": 32760,
+      "light_top": 34,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 84.422950912,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 36,
+      "kv": 32760,
+      "light_top": 34,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 84.422950912,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 37,
+      "kv": 32760,
+      "light_top": 34,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 84.422950912,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 38,
+      "kv": 32760,
+      "light_top": 33,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 81.939922944,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 39,
+      "kv": 32760,
+      "light_top": 33,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 81.939922944,
+        "forcingkv": 344.681865216
+      }
+    },
+    {
+      "chunk": 40,
+      "kv": 32760,
+      "light_top": 33,
+      "tflop": {
+        "dense": 1255.9712256,
+        "ours": 367.5333722112,
+        "lightforcing": 81.939922944,
+        "forcingkv": 344.681865216
+      }
+    }
+  ]
+}

@@ -27,14 +27,14 @@ class TargetAttention:
         self.frame = frame
         self.depth = depth
         self.parameters = {}
-        for l in range(1, depth):
+        for layer in range(1, depth):
             rec = torch.load(
-                folder / f"layer{l}.pt", map_location="cuda", weights_only=True
+                folder / f"layer{layer}.pt", map_location="cuda", weights_only=True
             )
             state = rec["summary"]
             m = LearnedSummary(state["bank"].transpose(1, 2), state["basis"])
             m.load_state_dict(state)
-            self.parameters[l] = (m.eval(), rec["theta"], rec["B"])
+            self.parameters[layer] = (m.eval(), rec["theta"], rec["B"])
         rec = torch.load(folder / "reader.pt", map_location="cuda", weights_only=True)
         self.reader = LocalReader().cuda().eval()
         self.reader.load_state_dict(rec["reader"])
@@ -51,11 +51,13 @@ class TargetAttention:
             os.getenv("TRANSFER_BATCHED_CORRECTION", accepted) == "1"
         )
         self.multihead = os.getenv("TRANSFER_MULTIHEAD", "0") == "1"
+        self.batch_reader_policy = os.getenv("TRANSFER_BATCH_READER_POLICY", "0") == "1"
         self.shared_reader = os.getenv("TRANSFER_SHARED_READER", "1") == "1"
         self.compact_reader = os.getenv("TRANSFER_COMPACT_READER", "1") == "1"
         self.packed_sm80 = os.getenv("TRANSFER_PACKED_SM80", "1") == "1" and sm80
         self.force = None
         self.history = {}
+        self.reuse_history = False
         self.cache_packed_history = os.getenv("TRANSFER_CACHE_PACKED", "0") == "1"
         self.own_scale = os.getenv("TRANSFER_OWN_SCALE", "0") == "1"
         self.fused_risk = os.getenv("TRANSFER_FUSED_RISK", "0") == "1"
@@ -77,6 +79,8 @@ class TargetAttention:
         )
 
     def reset(self):
+        self._correction_graph = None
+        self._encoded_pages = {}
         self.history.clear()
         self.page_packs.clear()
 

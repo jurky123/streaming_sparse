@@ -102,6 +102,12 @@ def longlive(root, weights, text):
             noise, [["training prompt"] * chunks], return_latents=True
         )
 
+    if os.getenv("TRANSFER_BACKBONE_RMS") == "1":
+        from transfer_pointwise import install_rms
+        install_rms(pipe.generator)
+    if any(os.getenv("TRANSFER_" + key) == "1" for key in ("STREAM_KV5", "BLOCK_NORM", "TEXT_KV5")):
+        from transfer_backbone import install
+        install(pipe.generator, five=True)
     return pipe, generate, (8, 48, 44, 80)
 
 
@@ -149,6 +155,16 @@ def causvid(root, weights, text):
         if not canonical:
             canonical.extend(b["k"][:, :frame].clone() for b in pipe.kv_cache1)
         displacement = (pipe.rope_start - pipe.kv_start + evict) // frame
+        if (os.getenv("TRANSFER_STREAM_KV14") == "1" and frame == 1560 and evict == 4680
+                and canonical[0].dtype == torch.bfloat16 and pipe.window_size == 32760
+                and canonical[0].size(0) == 1 and model.freqs.dtype == torch.complex128):
+            from hot_sm80 import launch
+
+            freq = model.freqs[displacement]
+            for first, cache in zip(canonical, pipe.kv_cache1):
+                launch("bb_roll14", (cache["k"], cache["v"], first, freq))
+            pipe.kv_start -= evict
+            return evict
         for first, cache in zip(canonical, pipe.kv_cache1):
             for tensor in cache.values():
                 tensor[:, frame:-evict] = tensor[:, frame + evict :].clone()
@@ -166,11 +182,24 @@ def causvid(root, weights, text):
         return evict
 
     pipe._shift_kv_cache = shift
+    pipe.generator.whole_block_history_shift = True
 
     def generate(noise, chunks):
-        pipe.inference(noise, ["training prompt"], infer_blocks=chunks)
+        if os.getenv("TRANSFER_BACKBONE_ROPE") == "1":
+            from causvid.models.wan import causal_model
+            from transfer_pointwise import native_rope14
+            with patch.object(causal_model, "causal_rope_apply", native_rope14(causal_model.causal_rope_apply)):
+                pipe.inference(noise, ["training prompt"], infer_blocks=chunks)
+        else:
+            pipe.inference(noise, ["training prompt"], infer_blocks=chunks)
         return output.latent
 
+    if os.getenv("TRANSFER_BACKBONE_RMS") == "1":
+        from transfer_pointwise import install_rms
+        install_rms(pipe.generator)
+    if os.getenv("TRANSFER_DIRECT_QKV14") == "1" or os.getenv("TRANSFER_BLOCK_NORM") == "1":
+        from transfer_backbone import install
+        install(pipe.generator, five=False)
     return pipe, generate, (3, 16, 60, 104)
 
 

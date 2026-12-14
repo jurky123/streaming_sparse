@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -eu
 cd /home/iflab/models
-group=$PWD/model_transfer_runs/correction_joint85
+group=$PWD/streaming_sparse/artifacts/model_transfer/correction_joint85
 export CUDA_VISIBLE_DEVICES=GPU-da1193ff-b914-8634-a66f-436638b0a318
 export PYTHONPATH=/home/iflab/models/.tools/longlive_deps OMP_NUM_THREADS=4
 export TRANSFER_CACHE_PACKED=1 TRANSFER_OWN_SCALE=0 TRANSFER_MULTIHEAD=1 TRANSFER_FUSED_RISK=1

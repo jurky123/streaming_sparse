@@ -7,8 +7,8 @@ import torch
 import torch.nn.functional as F
 
 here=Path(__file__).resolve().parent
-base=here.parents[1]
-repo=base/'streaming_sparse'
+repo=here.parents[2]
+base=repo.parent
 sys.path.insert(0,str(repo/'reproduction/model_transfer'))
 from builders import build_longlive,build_causvid
 from teacher import TextEmbedding
@@ -22,7 +22,7 @@ out=here/name
 lock=(out/'worker.lock').open('a')
 fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
 is5=name=='longlive'
-src=base/'model_transfer_runs'
+src=repo/'artifacts/model_transfer'
 root=base/('LongLive/LongLive2.0' if is5 else 'CausVid-Plus')
 os.chdir(root)
 sys.path.insert(0,str(root))

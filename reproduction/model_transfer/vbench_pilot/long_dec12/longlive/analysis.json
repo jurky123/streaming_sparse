@@ -1,0 +1,314 @@
+{
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "uuid": "da1193ff-b914-8634-a66f-436638b0a318",
+  "pairs": [
+    {
+      "prompt": 1,
+      "seed": 701,
+      "dense": 65.91473897174001,
+      "gpu_dense": {
+        "samples": 61,
+        "other_active": 0
+      },
+      "ours": 56.191992435604334,
+      "gpu_ours": {
+        "samples": 52,
+        "other_active": 0
+      },
+      "lightforcing": 39.481682712212205,
+      "gpu_lightforcing": {
+        "samples": 36,
+        "other_active": 0
+      },
+      "forcingkv": 48.40446074679494,
+      "gpu_forcingkv": {
+        "samples": 44,
+        "other_active": 0
+      }
+    },
+    {
+      "prompt": 1,
+      "seed": 702,
+      "dense": 65.90006132982671,
+      "gpu_dense": {
+        "samples": 61,
+        "other_active": 0
+      },
+      "ours": 55.97604842297733,
+      "gpu_ours": {
+        "samples": 52,
+        "other_active": 0
+      },
+      "lightforcing": 39.487511072307825,
+      "gpu_lightforcing": {
+        "samples": 36,
+        "other_active": 0
+      },
+      "forcingkv": 48.40486921556294,
+      "gpu_forcingkv": {
+        "samples": 44,
+        "other_active": 0
+      }
+    },
+    {
+      "prompt": 7,
+      "seed": 701,
+      "dense": 65.86683711223304,
+      "gpu_dense": {
+        "samples": 60,
+        "other_active": 0
+      },
+      "ours": 56.37476875446737,
+      "gpu_ours": {
+        "samples": 53,
+        "other_active": 0
+      },
+      "lightforcing": 39.48672000132501,
+      "gpu_lightforcing": {
+        "samples": 36,
+        "other_active": 0
+      },
+      "forcingkv": 48.44091620109975,
+      "gpu_forcingkv": {
+        "samples": 44,
+        "other_active": 0
+      }
+    },
+    {
+      "prompt": 7,
+      "seed": 702,
+      "dense": 65.83785287104547,
+      "gpu_dense": {
+        "samples": 60,
+        "other_active": 0
+      },
+      "ours": 55.84682074189186,
+      "gpu_ours": {
+        "samples": 52,
+        "other_active": 0
+      },
+      "lightforcing": 39.45361856929958,
+      "gpu_lightforcing": {
+        "samples": 36,
+        "other_active": 0
+      },
+      "forcingkv": 48.4738392252475,
+      "gpu_forcingkv": {
+        "samples": 45,
+        "other_active": 0
+      }
+    }
+  ],
+  "methods": {
+    "dense": {
+      "mean_s": 65.87987257121131,
+      "sd_s": 0.03444236854543982,
+      "speedup": 1.0,
+      "faster_than_dense": 0,
+      "gap_ours_s": -9.782464982476085,
+      "ours_faster": 4
+    },
+    "ours": {
+      "mean_s": 56.09740758873522,
+      "sd_s": 0.23337903678915292,
+      "speedup": 1.1743835482415497,
+      "faster_than_dense": 4,
+      "gap_ours_s": 0.0,
+      "ours_faster": 0
+    },
+    "lightforcing": {
+      "mean_s": 39.477383088786155,
+      "sd_s": 0.016051927547880096,
+      "speedup": 1.6688003970031382,
+      "faster_than_dense": 4,
+      "gap_ours_s": 16.620024499949068,
+      "ours_faster": 0
+    },
+    "forcingkv": {
+      "mean_s": 48.431021347176284,
+      "sd_s": 0.03326999798230484,
+      "speedup": 1.3602825366608207,
+      "faster_than_dense": 4,
+      "gap_ours_s": 7.666386241558939,
+      "ours_faster": 0
+    }
+  },
+  "profile": {
+    "same_latent": {
+      "dense": true,
+      "ours": true
+    },
+    "gpu_audit": {
+      "dense": {
+        "samples": 61,
+        "other_active": 0
+      },
+      "ours": {
+        "samples": 52,
+        "other_active": 0
+      }
+    },
+    "by_kv": {
+      "21120": {
+        "chunks": 1,
+        "seconds": {
+          "dense": 1.6197457885742181,
+          "sparse": 1.4729820127487177,
+          "history": 0.09673215961456298,
+          "current": 0.12869529569149019,
+          "join": 0.007152639999985692,
+          "risk": 0.17760768222808843,
+          "pack": 0.027734015747904694,
+          "main": 0.43393843293190026,
+          "retry": 0.03232768017053602,
+          "values": 0.0009574400112032887,
+          "reader": 0.5530726146698,
+          "reader_retry": 0.10891468811035156,
+          "other": 0.014764051683246127,
+          "core_with_retry": 0.46626611310243626,
+          "aux": 1.0067158996462813
+        },
+        "calls": {
+          "dense": 145,
+          "sparse": 145,
+          "history": 29,
+          "current": 145,
+          "join": 145,
+          "risk": 145,
+          "pack": 145,
+          "main": 145,
+          "retry": 145,
+          "values": 28,
+          "reader": 28,
+          "reader_retry": 4
+        },
+        "retried_tiles": 3166,
+        "tiles": 382800,
+        "dense_TF": 264.920629248,
+        "sparse_TF": 68.4127420416,
+        "ideal_core_s": 0.4182809436971489,
+        "theoretical_speed": 3.872387238723873,
+        "main_retry_speed": 3.4738655524347926,
+        "sparse_speed": 1.0996371812793735,
+        "core_efficiency": 0.8970863031713711,
+        "saved_fraction": 0.1221540325971976,
+        "pages": [
+          14,
+          207,
+          110
+        ],
+        "exact": [
+          14,
+          19,
+          12
+        ]
+      },
+      "28160": {
+        "chunks": 13,
+        "seconds": {
+          "dense": 27.957333016395573,
+          "sparse": 19.457991979598997,
+          "history": 1.6830489904880523,
+          "current": 1.6696514511108402,
+          "join": 0.1092259858474135,
+          "risk": 2.8366735438108455,
+          "pack": 0.4090818557888264,
+          "main": 7.057786870956422,
+          "retry": 0.43481088204309315,
+          "values": 0.01591603197157383,
+          "reader": 5.0504987721443175,
+          "reader_retry": 1.6161126365661618,
+          "other": 0.19129759543761082,
+          "core_with_retry": 7.492597752999515,
+          "aux": 11.965394226599482
+        },
+        "calls": {
+          "dense": 1885,
+          "sparse": 1885,
+          "history": 377,
+          "current": 1885,
+          "join": 1885,
+          "risk": 1885,
+          "pack": 1885,
+          "main": 1885,
+          "retry": 1885,
+          "values": 364,
+          "reader": 364,
+          "reader_retry": 52
+        },
+        "retried_tiles": 37316,
+        "tiles": 4976400,
+        "dense_TF": 4591.957573632,
+        "sparse_TF": 1123.2032587776,
+        "ideal_core_s": 6.838427195203577,
+        "theoretical_speed": 4.088269454123112,
+        "main_retry_speed": 3.731327096160127,
+        "sparse_speed": 1.4368046325493313,
+        "core_efficiency": 0.9126910880096221,
+        "saved_fraction": 0.40245177040696023,
+        "pages": [
+          14,
+          317,
+          110
+        ],
+        "exact": [
+          14,
+          26,
+          16
+        ]
+      }
+    },
+    "full_kv": 28160,
+    "all": {
+      "chunks": 14,
+      "seconds": {
+        "dense": 29.577078804969794,
+        "sparse": 20.930973992347717,
+        "history": 1.779781150102615,
+        "current": 1.7983467468023302,
+        "join": 0.11637862584739919,
+        "risk": 3.014281226038934,
+        "pack": 0.43681587153673107,
+        "main": 7.491725303888321,
+        "retry": 0.46713856221362915,
+        "values": 0.016873471982777118,
+        "reader": 5.603571386814119,
+        "reader_retry": 1.7250273246765135,
+        "other": 0.20606164712085828,
+        "core_with_retry": 7.95886386610195,
+        "aux": 12.972110126245767
+      },
+      "calls": {
+        "dense": 2030,
+        "sparse": 2030,
+        "history": 406,
+        "current": 2030,
+        "join": 2030,
+        "risk": 2030,
+        "pack": 2030,
+        "main": 2030,
+        "retry": 2030,
+        "values": 392,
+        "reader": 392,
+        "reader_retry": 56
+      },
+      "retried_tiles": 40482,
+      "tiles": 5359200,
+      "dense_TF": 4856.87820288,
+      "sparse_TF": 1191.6160008192,
+      "ideal_core_s": 7.256708138900725,
+      "theoretical_speed": 4.075825875704882,
+      "main_retry_speed": 3.7162438386392327,
+      "sparse_speed": 1.4130770415071492,
+      "core_efficiency": 0.9117768893884696,
+      "saved_fraction": 0.3873638543900032
+    },
+    "ideal_end_s": 43.55950190514224,
+    "saved_fraction_end": 0.4382752029000653,
+    "aux_zero_s": 43.125297462489456,
+    "aux_cut_fraction": {
+      "lightforcing": 1.281212103366489,
+      "forcingkv": 0.590989913510521
+    }
+  }
+}

@@ -27,20 +27,35 @@ def _pool(K,V,BANK,GV,GATE,WK,WV,WF,PK,PV,P:tl.constexpr,KH:tl.constexpr,KP:tl.c
  tl.store(PK+(row*4+r[:,None])*128+d[None,:],pk)
  tl.store(PV+(row*4+r[:,None])*128+d[None,:],pv)
 @tr.jit
-def _features(K,V,BANK,GV,GATE,FEAT,P:tl.constexpr,KH:tl.constexpr,KP:tl.constexpr,KT:tl.constexpr,VH:tl.constexpr,VP:tl.constexpr,VT:tl.constexpr,CHEAP:tl.constexpr,PROJECT:tl.constexpr=False,WF=None,SAVE_PAGE:tl.constexpr=False,PAGE_OUT=None):
+def _features(K,V,BANK,GV,GATE,FEAT,P:tl.constexpr,KH:tl.constexpr,KP:tl.constexpr,KT:tl.constexpr,VH:tl.constexpr,VP:tl.constexpr,VT:tl.constexpr,CHEAP:tl.constexpr,PROJECT:tl.constexpr=False,WF=None,SAVE_PAGE:tl.constexpr=False,PAGE_OUT=None,LATE_V:tl.constexpr=False):
  row=tl.program_id(0);h=row//P;p=row%P;t=tl.arange(0,64);d=tl.arange(0,128);f=tl.arange(0,32);r=tl.arange(0,4)
  k=tl.load(K+h*KH+p*KP+t[:,None]*KT+d[None,:]).to(tl.float32)
- v=tl.load(V+h*VH+p*VP+t[:,None]*VT+d[None,:]).to(tl.float32)
+ if not LATE_V:
+  v=tl.load(V+h*VH+p*VP+t[:,None]*VT+d[None,:]).to(tl.float32)
  km=tl.sum(k,0)/64.;bank=tl.load(BANK+h*32*128+f[None,:]*128+d[:,None])
+ if SAVE_PAGE and LATE_V:
+  tl.store(PAGE_OUT+row*257+d,km)
  score=tl.dot(k-km[None,:],bank,input_precision='tf32x3')*0.08838834764831843
  rms=tl.maximum(lib.sqrt_rn(tl.sum(tl.sum(score*score,0),0)/2048.),1.e-6);feat=score/rms
+ if LATE_V:
+  v=tl.load(V+h*VH+p*VP+t[:,None]*VT+d[None,:]).to(tl.float32)
+  if SAVE_PAGE:
+   tl.store(PAGE_OUT+row*257+128+d,tl.sum(v,0)/64.)
+   tl.store(PAGE_OUT+row*257+256,tl.max(lib.sqrt_rn(tl.sum(v*v,1)),0))
  if not CHEAP:
-  gg=tl.load(GV+h*128*32+d[:,None]*32+f[None,:]);vp=tl.dot(v,gg,input_precision='tf32x3')
+  gg=tl.load(GV+h*128*32+d[:,None]*32+f[None,:])
+  if LATE_V:
+   # BF16 V is exact in TF32. The V residual term in TF32x3 is zero.
+   high=tl.inline_asm_elementwise("cvt.rna.tf32.f32 $0, $1;",constraints="=r,r",args=[gg],dtype=tl.float32,is_pure=True,pack=1)
+   vp=tl.dot(v,gg-high,input_precision='tf32')
+   vp=tl.dot(v,high,vp,input_precision='tf32')
+  else:
+   vp=tl.dot(v,gg,input_precision='tf32x3')
   prob=tl.exp(score-tl.max(score,0)[None,:]);prob=prob/tl.sum(prob,0)[None,:]
   mean=tl.sum(prob*vp,0);resp=prob*64.*(vp-mean[None,:])
   rrms=tl.maximum(lib.sqrt_rn(tl.sum(tl.sum(resp*resp,0),0)/2048.),1.e-6)
   gate=.1*lib.tanh(tl.load(GATE+h*32+f));feat=feat+gate[None,:]*(resp/rrms)
- if SAVE_PAGE:
+ if SAVE_PAGE and not LATE_V:
   tl.store(PAGE_OUT+row*257+d,km)
   tl.store(PAGE_OUT+row*257+128+d,tl.sum(v,0)/64.)
   tl.store(PAGE_OUT+row*257+256,tl.max(lib.sqrt_rn(tl.sum(v*v,1)),0))

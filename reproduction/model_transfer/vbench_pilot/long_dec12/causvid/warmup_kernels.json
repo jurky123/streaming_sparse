@@ -1,0 +1,19 @@
+{
+  "dense": {
+    "rms": 49240,
+    "rope14": 32800
+  },
+  "forcingkv": {
+    "rms": 49240,
+    "rope14": 32800
+  },
+  "lightforcing": {
+    "rms": 49240,
+    "rope14": 32800
+  },
+  "ours": {
+    "rms": 49240,
+    "rope14": 32800,
+    "reader_values": 3159
+  }
+}

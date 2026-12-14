@@ -1,0 +1,2516 @@
+{
+  "point": {
+    "causvid": {
+      "rms": {
+        "ms": {
+          "rms_old": 0.224987,
+          "rms_0_2": 0.066414,
+          "rms_0_4": 0.066853,
+          "rms_1_2": 0.065097,
+          "rms_1_4": 0.064951,
+          "rms_2_2": 0.095817,
+          "rms_2_4": 0.095671,
+          "rms_2_8": 0.095963,
+          "rms_3_2": 0.095817,
+          "rms_3_4": 0.095525,
+          "rms_3_8": 0.095525,
+          "rms_4_2": 0.096402,
+          "rms_4_4": 0.096402,
+          "rms_4_8": 0.096256,
+          "rms_5_2": 0.09611,
+          "rms_5_4": 0.095817,
+          "rms_5_8": 0.095817,
+          "rms_6_2": 0.066267,
+          "rms_6_4": 0.066999,
+          "rms_7_2": 0.064951,
+          "rms_7_4": 0.065097,
+          "rms_8_2": 0.097865,
+          "rms_8_4": 0.09728,
+          "rms_8_8": 0.09728
+        },
+        "diff": {
+          "rms_old": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_0_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_0_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_1_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_1_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_2_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_2_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_2_8": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_3_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_3_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_3_8": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_4_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_4_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_4_8": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_5_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_5_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_5_8": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_6_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_6_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_7_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_7_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_8_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_8_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_8_8": [
+            [
+              0,
+              0.0
+            ]
+          ]
+        },
+        "best": "rms_1_4",
+        "mean_diff": [
+          0,
+          0.0
+        ],
+        "vs_native": [
+          0,
+          0.0
+        ]
+      },
+      "ln0": {
+        "ms": {
+          "old": 0.301056,
+          "new": 0.070554
+        },
+        "diff": {
+          "old": [
+            [
+              0,
+              0.0
+            ],
+            [
+              0,
+              0.0
+            ]
+          ],
+          "new": [
+            [
+              0,
+              0.0
+            ],
+            [
+              0,
+              0.0
+            ]
+          ]
+        },
+        "best": "new"
+      },
+      "ln1": {
+        "ms": {
+          "old": 0.394547,
+          "new": 0.132198
+        },
+        "diff": {
+          "old": [
+            [
+              0,
+              0.0
+            ],
+            [
+              0,
+              0.0
+            ]
+          ],
+          "new": [
+            [
+              0,
+              0.0
+            ],
+            [
+              0,
+              0.0
+            ]
+          ]
+        },
+        "best": "new"
+      },
+      "ln2": {
+        "ms": {
+          "old": 0.283546,
+          "new": 0.132301
+        },
+        "diff": {
+          "old": [
+            [
+              0,
+              0.0
+            ],
+            [
+              0,
+              0.0
+            ]
+          ],
+          "new": [
+            [
+              0,
+              0.0
+            ],
+            [
+              0,
+              0.0
+            ]
+          ]
+        },
+        "best": "new"
+      },
+      "last": {
+        "ms": {
+          "old": 0.198554,
+          "new": 0.088986
+        },
+        "diff": {
+          "old": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "new": [
+            [
+              0,
+              0.0
+            ]
+          ]
+        },
+        "best": "new"
+      }
+    },
+    "longlive": {
+      "rms": {
+        "ms": {
+          "rms_old": 0.212846,
+          "rms_0_2": 0.058807,
+          "rms_0_4": 0.058807,
+          "rms_1_2": 0.058807,
+          "rms_1_4": 0.058807,
+          "rms_2_2": 0.08587,
+          "rms_2_4": 0.086162,
+          "rms_2_8": 0.086162,
+          "rms_3_2": 0.085577,
+          "rms_3_4": 0.085577,
+          "rms_3_8": 0.08587,
+          "rms_4_2": 0.086894,
+          "rms_4_4": 0.087625,
+          "rms_4_8": 0.087918,
+          "rms_5_2": 0.08704,
+          "rms_5_4": 0.087186,
+          "rms_5_8": 0.087625,
+          "rms_6_2": 0.058661,
+          "rms_6_4": 0.058661,
+          "rms_7_2": 0.058514,
+          "rms_7_4": 0.058514,
+          "rms_8_2": 0.089819,
+          "rms_8_4": 0.089819,
+          "rms_8_8": 0.089381
+        },
+        "diff": {
+          "rms_old": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_0_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_0_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_1_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_1_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_2_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_2_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_2_8": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_3_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_3_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_3_8": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_4_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_4_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_4_8": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_5_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_5_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_5_8": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_6_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_6_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_7_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_7_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_8_2": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_8_4": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "rms_8_8": [
+            [
+              0,
+              0.0
+            ]
+          ]
+        },
+        "best": "rms_7_2",
+        "mean_diff": [
+          0,
+          0.0
+        ],
+        "vs_native": [
+          0,
+          0.0
+        ]
+      },
+      "ln0": {
+        "ms": {
+          "old": 0.269005,
+          "new": 0.063488
+        },
+        "diff": {
+          "old": [
+            [
+              0,
+              0.0
+            ],
+            [
+              0,
+              0.0
+            ]
+          ],
+          "new": [
+            [
+              0,
+              0.0
+            ],
+            [
+              0,
+              0.0
+            ]
+          ]
+        },
+        "best": "new"
+      },
+      "ln1": {
+        "ms": {
+          "old": 0.350515,
+          "new": 0.116122
+        },
+        "diff": {
+          "old": [
+            [
+              0,
+              0.0
+            ],
+            [
+              0,
+              0.0
+            ]
+          ],
+          "new": [
+            [
+              0,
+              0.0
+            ],
+            [
+              0,
+              0.0
+            ]
+          ]
+        },
+        "best": "new"
+      },
+      "ln2": {
+        "ms": {
+          "old": 0.252109,
+          "new": 0.114483
+        },
+        "diff": {
+          "old": [
+            [
+              0,
+              0.0
+            ],
+            [
+              0,
+              0.0
+            ]
+          ],
+          "new": [
+            [
+              0,
+              0.0
+            ],
+            [
+              0,
+              0.0
+            ]
+          ]
+        },
+        "best": "new"
+      },
+      "last": {
+        "ms": {
+          "old": 0.180019,
+          "new": 0.080691
+        },
+        "diff": {
+          "old": [
+            [
+              0,
+              0.0
+            ]
+          ],
+          "new": [
+            [
+              0,
+              0.0
+            ]
+          ]
+        },
+        "best": "new"
+      },
+      "adaln1": {
+        "adaln1": 0.064427
+      },
+      "adaln2": {
+        "adaln2": 0.142251
+      }
+    }
+  },
+  "pose": {
+    "rope": {
+      "ms": {
+        "old": 0.292608,
+        "copy": 0.352512,
+        "0_2": 0.109056,
+        "0_4": 0.108416,
+        "0_8": 0.108928,
+        "1_2": 0.099072,
+        "1_4": 0.098304,
+        "1_8": 0.099584,
+        "2_2": 0.112768,
+        "2_4": 0.112512,
+        "2_8": 0.111104,
+        "3_2": 0.1056,
+        "3_4": 0.104704,
+        "3_8": 0.105344,
+        "4_2": 0.107392,
+        "4_4": 0.107008,
+        "4_8": 0.107776,
+        "5_2": 0.103808,
+        "5_4": 0.10368,
+        "5_8": 0.104192,
+        "6_2": 0.10304,
+        "6_4": 0.102912,
+        "6_8": 0.10368,
+        "7_2": 0.10304,
+        "7_4": 0.103168,
+        "7_8": 0.103424,
+        "8_2": 0.096128,
+        "8_4": 0.097792
+      },
+      "diff": {
+        "old": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "copy": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "0_2": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "0_4": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "0_8": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "1_2": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "1_4": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "1_8": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "2_2": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "2_4": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "2_8": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "3_2": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "3_4": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "3_8": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "4_2": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "4_4": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "4_8": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "5_2": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "5_4": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "5_8": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "6_2": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "6_4": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "6_8": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "7_2": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "7_4": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "7_8": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "8_2": [
+          [
+            0,
+            0.0
+          ]
+        ],
+        "8_4": [
+          [
+            0,
+            0.0
+          ]
+        ]
+      },
+      "best": "8_2"
+    },
+    "v": {
+      "diff": [
+        0,
+        0.0
+      ],
+      "ms": {
+        "old": 1.307477,
+        "new": 1.257643
+      }
+    }
+  },
+  "slide": {
+    "diff": {
+      "3": {
+        "0_2": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "0_4": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "0_8": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "1_8": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "2_8": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ]
+      },
+      "15": {
+        "0_2": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "0_4": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "0_8": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "1_8": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "2_8": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ]
+      },
+      "39": {
+        "0_2": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "0_4": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "0_8": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "1_8": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "2_8": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ]
+      },
+      "102": {
+        "0_2": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "0_4": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "0_8": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "1_8": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "2_8": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "ms": {
+      "old": 1.45024,
+      "slide_2": 0.7808,
+      "slide_4": 0.770816,
+      "slide_8": 0.760576
+    }
+  },
+  "kv5": {
+    "False": {
+      "ms": {
+        "native": 1.66192,
+        "4": 0.8682,
+        "8": 0.867648
+      },
+      "diff": {
+        "4": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "8": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "True": {
+      "ms": {
+        "native": 2.884184,
+        "4": 1.172024,
+        "8": 1.17048
+      },
+      "diff": {
+        "4": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ],
+        "8": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ],
+          [
+            0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "slide_ms": {
+      "current": 0.726793,
+      "fast": 0.418921
+    }
+  },
+  "roof": {
+    "longlive": {
+      "bytes": 43253760,
+      "ms": {
+        "copy": 0.056218,
+        "empty_copy": 0.05591,
+        "zero": 0.026112,
+        "native": 0.585011,
+        "previous": 0.21248,
+        "row": 0.085094,
+        "layernorm": 0.068813
+      },
+      "copy_gbs": 1538.7868654167705,
+      "short_input_diff": [
+        0,
+        0.0
+      ]
+    },
+    "causvid": {
+      "bytes": 47923200,
+      "ms": {
+        "copy": 0.06144,
+        "empty_copy": 0.061645,
+        "zero": 0.028774,
+        "native": 0.638259,
+        "previous": 0.225075,
+        "row": 0.094515,
+        "layernorm": 0.081818,
+        "rope": 0.068301
+      },
+      "copy_gbs": 1560.0,
+      "short_input_diff": [
+        0,
+        0.0
+      ]
+    }
+  },
+  "q2": {
+    "7_1": {
+      "ms": {
+        "base": 5.288181,
+        "copy": 5.249429,
+        "sq0": 5.324405,
+        "sq5": 5.241109,
+        "sq7": 5.296171,
+        "sq9": 5.388448
+      },
+      "diff": {
+        "base": [
+          0,
+          0
+        ],
+        "copy": [
+          0,
+          0
+        ],
+        "sq0": [
+          0,
+          0
+        ],
+        "sq5": [
+          0,
+          0
+        ],
+        "sq7": [
+          0,
+          0
+        ],
+        "sq9": [
+          0,
+          0
+        ]
+      }
+    },
+    "7_7": {
+      "ms": {
+        "base": 5.287285,
+        "copy": 5.261813,
+        "sq0": 5.312864,
+        "sq5": 5.241024,
+        "sq7": 5.303136,
+        "sq9": 5.389141
+      },
+      "diff": {
+        "base": [
+          0,
+          0
+        ],
+        "copy": [
+          0,
+          0
+        ],
+        "sq0": [
+          0,
+          0
+        ],
+        "sq5": [
+          0,
+          0
+        ],
+        "sq7": [
+          0,
+          0
+        ],
+        "sq9": [
+          0,
+          0
+        ]
+      }
+    },
+    "7_38": {
+      "ms": {
+        "base": 6.863275,
+        "copy": 6.873814,
+        "sq0": 6.904544,
+        "sq5": 6.790262,
+        "sq7": 6.844939,
+        "sq9": 6.925536
+      },
+      "diff": {
+        "base": [
+          0,
+          0
+        ],
+        "copy": [
+          0,
+          0
+        ],
+        "sq0": [
+          0,
+          0
+        ],
+        "sq5": [
+          0,
+          0
+        ],
+        "sq7": [
+          0,
+          0
+        ],
+        "sq9": [
+          0,
+          0
+        ]
+      }
+    },
+    "2_1": {
+      "ms": {
+        "base": 3.032523,
+        "copy": 3.025397,
+        "sq0": 2.972693,
+        "sq5": 2.943125,
+        "sq7": 2.956736,
+        "sq9": 3.010197
+      },
+      "diff": {
+        "base": [
+          0,
+          0
+        ],
+        "copy": [
+          0,
+          0
+        ],
+        "sq0": [
+          0,
+          0
+        ],
+        "sq5": [
+          0,
+          0
+        ],
+        "sq7": [
+          0,
+          0
+        ],
+        "sq9": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "stage2": {
+    "longlive_reader7": {
+      "ms": 3.149963,
+      "kernel_us": 2868.068,
+      "kernels": [
+        [
+          "reader_states_impl::tiled::states(float const*, __nv_bfloat162 const*, float2 const*, float4 const*, bool const*, int co",
+          1.0,
+          1279.676
+        ],
+        [
+          "void warp_gains_impl::lane<true>(float const*, double const*, double const*, double const*, double*, int)",
+          2.0,
+          808.076
+        ],
+        [
+          "ampere_sgemm_32x128_tn",
+          4.0,
+          164.584
+        ],
+        [
+          "_pool",
+          2.0,
+          73.818
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+          9.0,
+          64.717
+        ],
+        [
+          "Memcpy DtoD (Device -> Device)",
+          10.0,
+          56.193
+        ],
+        [
+          "_merge",
+          1.0,
+          50.157
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+          6.0,
+          38.67
+        ],
+        [
+          "_mass",
+          1.0,
+          29.811
+        ],
+        [
+          "void gemmSN_NN_kernel<float, 128, 2, 4, 8, 4, 4, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStr",
+          1.0,
+          29.248
+        ],
+        [
+          "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+          1.0,
+          25.344
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::WelfordOps<float, float, int, thrust::THR",
+          3.0,
+          19.859
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsi",
+          3.0,
+          18.988
+        ],
+        [
+          "reader_features_impl::pages(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, floa",
+          1.0,
+          18.605
+        ],
+        [
+          "_actions",
+          3.0,
+          17.165
+        ],
+        [
+          "void at::native::_scatter_gather_elementwise_kernel<128, 8, at::native::_cuda_scatter_fill_internal_kernel<at::native::O",
+          2.0,
+          11.974
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MaxOps<float>, unsigned int, float, 4, 4>",
+          3.0,
+          11.04
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kerne",
+          2.0,
+          10.913
+        ],
+        [
+          "_coef",
+          1.0,
+          10.093
+        ],
+        [
+          "_apply",
+          3.0,
+          9.69
+        ],
+        [
+          "_features",
+          3.0,
+          9.248
+        ],
+        [
+          "std::enable_if<!(false), void>::type internal::gemvx::kernel<int, int, float, float, float, float, false, true, true, fa",
+          3.0,
+          8.794
+        ],
+        [
+          "memcpy32_post",
+          4.0,
+          7.533
+        ],
+        [
+          "ampere_sgemm_128x32_nn",
+          1.0,
+          7.533
+        ]
+      ],
+      "valid": [
+        true,
+        true,
+        true
+      ]
+    },
+    "longlive_reader29": {
+      "ms": 3.339765,
+      "kernel_us": 2882.109,
+      "kernels": [
+        [
+          "reader_states_impl::tiled::states(float const*, __nv_bfloat162 const*, float2 const*, float4 const*, bool const*, int co",
+          1.0,
+          1276.859
+        ],
+        [
+          "void warp_gains_impl::lane<true>(float const*, double const*, double const*, double const*, double*, int)",
+          2.0,
+          805.63
+        ],
+        [
+          "ampere_sgemm_32x128_tn",
+          4.0,
+          160.008
+        ],
+        [
+          "_pool",
+          2.0,
+          73.729
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+          9.0,
+          65.049
+        ],
+        [
+          "Memcpy DtoD (Device -> Device)",
+          15.0,
+          64.449
+        ],
+        [
+          "_merge",
+          1.0,
+          49.696
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::WelfordOps<float, float, int, thrust::THR",
+          3.0,
+          40.519
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+          6.0,
+          38.381
+        ],
+        [
+          "void gemmSN_NN_kernel<float, 128, 2, 4, 8, 4, 4, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStr",
+          1.0,
+          29.971
+        ],
+        [
+          "_mass",
+          1.0,
+          29.92
+        ],
+        [
+          "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+          1.0,
+          25.562
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsi",
+          3.0,
+          19.065
+        ],
+        [
+          "reader_features_impl::pages(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, floa",
+          1.0,
+          18.566
+        ],
+        [
+          "_actions",
+          3.0,
+          16.979
+        ],
+        [
+          "_apply",
+          3.0,
+          13.818
+        ],
+        [
+          "void at::native::_scatter_gather_elementwise_kernel<128, 8, at::native::_cuda_scatter_fill_internal_kernel<at::native::O",
+          2.0,
+          11.981
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MaxOps<float>, unsigned int, float, 4, 4>",
+          3.0,
+          11.322
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kerne",
+          2.0,
+          10.88
+        ],
+        [
+          "_coef",
+          1.0,
+          10.586
+        ],
+        [
+          "_features",
+          3.0,
+          9.261
+        ],
+        [
+          "std::enable_if<!(false), void>::type internal::gemvx::kernel<int, int, float, float, float, float, false, true, true, fa",
+          3.0,
+          8.762
+        ],
+        [
+          "ampere_sgemm_128x32_nn",
+          1.0,
+          7.507
+        ],
+        [
+          "void at::native::reduce_kernel<128, 4, at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsi",
+          1.0,
+          6.47
+        ]
+      ],
+      "valid": [
+        true,
+        true,
+        true
+      ]
+    },
+    "longlive_reader-1": {
+      "ms": 12.079041,
+      "kernel_us": 9197.007,
+      "kernels": [
+        [
+          "void exact_states_impl::precise<true>(float const*, __nv_bfloat162 const*, float2 const*, float4 const*, float const*, b",
+          2.0,
+          2386.13
+        ],
+        [
+          "reader_states_impl::tiled::states(float const*, __nv_bfloat162 const*, float2 const*, float4 const*, bool const*, int co",
+          1.0,
+          1100.283
+        ],
+        [
+          "early_impl::exact_gain(double const*, double const*, double const*, double const*, double const*, double*, bool*)",
+          4.0,
+          998.472
+        ],
+        [
+          "void warp_gains_impl::lane<true>(float const*, double const*, double const*, double const*, double*, int)",
+          2.0,
+          806.227
+        ],
+        [
+          "ampere_sgemm_32x32_sliced1x4_tn",
+          4.0,
+          373.129
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::logaddexp_kernel_cuda(at::Ten",
+          16.0,
+          332.45
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<double> >(at:",
+          22.0,
+          296.387
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<double, at::native::func_wrapper_t<double, at::native::MaxNa",
+          14.0,
+          290.767
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<double, at::native::func_wrapper_t<double, at::native::sum_f",
+          12.0,
+          246.804
+        ],
+        [
+          "ampere_sgemm_32x128_tn",
+          6.0,
+          196.168
+        ],
+        [
+          "void gemmSN_NN_kernel<float, 128, 2, 4, 8, 4, 4, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStr",
+          2.0,
+          194.344
+        ],
+        [
+          "void at::native::vectorized_elementwise_kernel<2, at::native::exp_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::op",
+          12.0,
+          175.586
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::(anonymous namespace)::masked",
+          8.0,
+          166.984
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+          7.0,
+          153.633
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+          12.0,
+          150.887
+        ],
+        [
+          "reader_log_mass::lse(float4 const*, float*, int)",
+          2.0,
+          114.92
+        ],
+        [
+          "Memcpy DtoD (Device -> Device)",
+          24.0,
+          100.794
+        ],
+        [
+          "_pool",
+          6.0,
+          91.7
+        ],
+        [
+          "reader_features_impl::pages(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, floa",
+          2.0,
+          90.017
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::WelfordOps<float, float, int, thrust::THR",
+          5.0,
+          61.287
+        ],
+        [
+          "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+          2.0,
+          60.595
+        ],
+        [
+          "void at::native::vectorized_elementwise_kernel<2, at::native::log_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::op",
+          12.0,
+          56.742
+        ],
+        [
+          "_merge",
+          1.0,
+          44.941
+        ],
+        [
+          "void at::native::(anonymous namespace)::cunn_SpatialSoftMaxForward<double, double, double, int, at::native::(anonymous n",
+          2.0,
+          41.857
+        ]
+      ],
+      "valid": [
+        false,
+        false,
+        true
+      ]
+    },
+    "longlive_current": {
+      "ms": 0.337237,
+      "kernel_us": 260.916,
+      "kernels": [
+        [
+          "void page_features_impl::features<true>(__nv_bfloat16 const*, __nv_bfloat16 const*, float2 const*, float const*, float*,",
+          1.0,
+          110.874
+        ],
+        [
+          "projected(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float*, float*, float*, ",
+          1.0,
+          103.533
+        ],
+        [
+          "_page_summary",
+          1.0,
+          46.509
+        ]
+      ]
+    },
+    "longlive_hist": {
+      "ms": 1.988832,
+      "kernel_us": 1354.582,
+      "kernels": [
+        [
+          "void page_features_impl::features<false>(__nv_bfloat16 const*, __nv_bfloat16 const*, float2 const*, float const*, float*",
+          4.0,
+          555.895
+        ],
+        [
+          "projected(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float*, float*, float*, ",
+          4.0,
+          314.978
+        ],
+        [
+          "_page_summary",
+          4.0,
+          143.278
+        ],
+        [
+          "Memcpy DtoD (Device -> Device)",
+          20.0,
+          41.883
+        ],
+        [
+          "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueTyp",
+          2.0,
+          28.218
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+          4.0,
+          21.466
+        ],
+        [
+          "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+          6.0,
+          21.203
+        ],
+        [
+          "void at::native::(anonymous namespace)::cunn_SpatialSoftMaxForward<float, float, float, int, at::native::(anonymous name",
+          2.0,
+          20.704
+        ],
+        [
+          "partial_pages::scale(float const*, float const*, float const*, float*, int)",
+          2.0,
+          19.815
+        ],
+        [
+          "partial_pages::stats(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, __nv_bfloat16",
+          2.0,
+          17.146
+        ],
+        [
+          "partial_pages::proj(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float*, float*",
+          2.0,
+          14.912
+        ],
+        [
+          "partial_pages::center(__nv_bfloat16 const*, __nv_bfloat16 const*, float*, float*, float*, float*, float*, float*, int)",
+          2.0,
+          14.522
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+          4.0,
+          13.172
+        ],
+        [
+          "partial_pages::pool(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float const*, ",
+          2.0,
+          12.825
+        ],
+        [
+          "void at::native::reduce_kernel<128, 4, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_fun",
+          2.0,
+          11.539
+        ],
+        [
+          "void gemv2T_kernel_val<int, int, float, float, float, float, 128, 16, 2, 2, false, false, cublasGemvParamsEx<int, cublas",
+          4.0,
+          11.412
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::",
+          4.0,
+          9.849
+        ],
+        [
+          "ampere_sgemm_32x32_sliced1x4_nt",
+          2.0,
+          8.672
+        ],
+        [
+          "void gemmSN_NN_kernel<float, 256, 4, 2, 8, 4, 4, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStr",
+          2.0,
+          8.103
+        ],
+        [
+          "void gemmSN_TN_kernel<float, 128, 16, 2, 4, 4, 4, true, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStr",
+          2.0,
+          7.456
+        ],
+        [
+          "void at::native::(anonymous namespace)::CatArrayBatchedCopy<at::native::(anonymous namespace)::OpaqueType<2u>, unsigned ",
+          1.0,
+          7.219
+        ],
+        [
+          "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<float, float, float, at::native::binary_inte",
+          4.0,
+          6.835
+        ],
+        [
+          "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueTyp",
+          1.0,
+          6.65
+        ],
+        [
+          "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambd",
+          4.0,
+          6.617
+        ]
+      ]
+    },
+    "longlive_whole": {
+      "ms": 5.056085,
+      "kernel_us": 4932.038,
+      "kernels": [
+        [
+          "void exact<false, true, true, false, true, true>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, int c",
+          1.0,
+          3240.455
+        ],
+        [
+          "void joint_risk_impl::joint<441, 2>(unsigned int const*, uint4 const*, float const*, float const*, __nv_bfloat16 const*,",
+          1.0,
+          699.947
+        ],
+        [
+          "retry",
+          1.0,
+          547.754
+        ],
+        [
+          "void page_features_impl::features<true>(__nv_bfloat16 const*, __nv_bfloat16 const*, float2 const*, float const*, float*,",
+          1.0,
+          118.202
+        ],
+        [
+          "projected(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float*, float*, float*, ",
+          1.0,
+          109.582
+        ],
+        [
+          "_initial",
+          1.0,
+          51.283
+        ],
+        [
+          "_page_summary",
+          1.0,
+          50.477
+        ],
+        [
+          "risk_probes_impl::probes(__nv_bfloat16 const*, long long const*, __nv_bfloat16*, float*, float*, int, int, int)",
+          1.0,
+          34.855
+        ],
+        [
+          "encode",
+          1.0,
+          27.213
+        ],
+        [
+          "_summary_bias",
+          1.0,
+          11.731
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIt",
+          1.0,
+          7.654
+        ],
+        [
+          "void at::native::_scatter_gather_elementwise_kernel<128, 8, at::native::_cuda_scatter_fill_internal_kernel<at::native::O",
+          1.0,
+          7.161
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+          1.0,
+          6.726
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::MaxNanF",
+          1.0,
+          5.869
+        ],
+        [
+          "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+          1.0,
+          4.186
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::",
+          1.0,
+          3.539
+        ],
+        [
+          "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<bool>, std::array<char*, 1ul> >(int, at::nativ",
+          1.0,
+          2.707
+        ],
+        [
+          "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambd",
+          1.0,
+          2.695
+        ]
+      ]
+    },
+    "causvid_reader7": {
+      "ms": 4.335104,
+      "kernel_us": 3977.682,
+      "kernels": [
+        [
+          "reader_states_impl::tiled::states(float const*, __nv_bfloat162 const*, float2 const*, float4 const*, bool const*, int co",
+          1.0,
+          1829.351
+        ],
+        [
+          "void warp_gains_impl::lane<true>(float const*, double const*, double const*, double const*, double*, int)",
+          2.0,
+          899.52
+        ],
+        [
+          "ampere_sgemm_32x128_tn",
+          4.0,
+          160.385
+        ],
+        [
+          "_pool",
+          4.0,
+          98.286
+        ],
+        [
+          "Memcpy DtoD (Device -> Device)",
+          21.0,
+          87.82
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+          10.0,
+          75.7
+        ],
+        [
+          "_merge",
+          2.0,
+          74.778
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::WelfordOps<float, float, int, thrust::THR",
+          10.0,
+          62.726
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsi",
+          10.0,
+          56.602
+        ],
+        [
+          "_actions",
+          10.0,
+          45.479
+        ],
+        [
+          "_apply",
+          10.0,
+          39.405
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+          6.0,
+          38.797
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MaxOps<float>, unsigned int, float, 4, 4>",
+          10.0,
+          38.331
+        ],
+        [
+          "void gemmSN_NN_kernel<float, 128, 2, 4, 8, 4, 4, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStr",
+          1.0,
+          36.103
+        ],
+        [
+          "_coef",
+          2.0,
+          34.995
+        ],
+        [
+          "_mass",
+          1.0,
+          32.775
+        ],
+        [
+          "_features",
+          10.0,
+          30.797
+        ],
+        [
+          "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+          1.0,
+          30.33
+        ],
+        [
+          "_grouped_gains",
+          2.0,
+          27.687
+        ],
+        [
+          "std::enable_if<!(false), void>::type internal::gemvx::kernel<int, int, float, float, float, float, false, true, true, fa",
+          10.0,
+          27.533
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::",
+          12.0,
+          27.111
+        ],
+        [
+          "void reader_states_impl::states<true>(float const*, __nv_bfloat162 const*, float2 const*, float4 const*, bool const*, in",
+          1.0,
+          23.475
+        ],
+        [
+          "reader_features_impl::pages(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, floa",
+          1.0,
+          21.108
+        ],
+        [
+          "void at::native::vectorized_elementwise_kernel<4, at::native::bitwise_not_kernel_cuda(at::TensorIteratorBase&)::{lambda(",
+          10.0,
+          18.062
+        ]
+      ],
+      "valid": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "causvid_reader38": {
+      "ms": 4.392075,
+      "kernel_us": 3968.345,
+      "kernels": [
+        [
+          "reader_states_impl::tiled::states(float const*, __nv_bfloat162 const*, float2 const*, float4 const*, bool const*, int co",
+          1.0,
+          1810.152
+        ],
+        [
+          "void warp_gains_impl::lane<true>(float const*, double const*, double const*, double const*, double*, int)",
+          2.0,
+          893.172
+        ],
+        [
+          "ampere_sgemm_32x128_tn",
+          4.0,
+          161.832
+        ],
+        [
+          "_pool",
+          4.0,
+          97.127
+        ],
+        [
+          "Memcpy DtoD (Device -> Device)",
+          21.0,
+          86.958
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::WelfordOps<float, float, int, thrust::THR",
+          10.0,
+          83.597
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+          10.0,
+          75.54
+        ],
+        [
+          "_merge",
+          2.0,
+          74.221
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MeanOps<float, float, float, float>, unsi",
+          10.0,
+          56.717
+        ],
+        [
+          "_actions",
+          10.0,
+          45.389
+        ],
+        [
+          "_apply",
+          10.0,
+          39.456
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+          6.0,
+          38.772
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::MaxOps<float>, unsigned int, float, 4, 4>",
+          10.0,
+          38.119
+        ],
+        [
+          "void gemmSN_NN_kernel<float, 128, 2, 4, 8, 4, 4, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStr",
+          1.0,
+          35.892
+        ],
+        [
+          "_coef",
+          2.0,
+          34.803
+        ],
+        [
+          "_mass",
+          1.0,
+          32.602
+        ],
+        [
+          "_features",
+          10.0,
+          31.457
+        ],
+        [
+          "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+          1.0,
+          30.035
+        ],
+        [
+          "_grouped_gains",
+          2.0,
+          27.924
+        ],
+        [
+          "std::enable_if<!(false), void>::type internal::gemvx::kernel<int, int, float, float, float, float, false, true, true, fa",
+          10.0,
+          27.277
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::",
+          12.0,
+          26.925
+        ],
+        [
+          "void reader_states_impl::states<true>(float const*, __nv_bfloat162 const*, float2 const*, float4 const*, bool const*, in",
+          1.0,
+          22.88
+        ],
+        [
+          "reader_features_impl::pages(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, floa",
+          1.0,
+          21.664
+        ],
+        [
+          "void at::native::vectorized_elementwise_kernel<4, at::native::(anonymous namespace)::masked_fill_kernel(at::TensorIterat",
+          10.0,
+          17.9
+        ]
+      ],
+      "valid": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "causvid_current": {
+      "ms": 0.385109,
+      "kernel_us": 310.111,
+      "kernels": [
+        [
+          "void page_features_impl::features<true>(__nv_bfloat16 const*, __nv_bfloat16 const*, float2 const*, float const*, float*,",
+          1.0,
+          120.888
+        ],
+        [
+          "projected(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float*, float*, float*, ",
+          1.0,
+          114.219
+        ],
+        [
+          "_page_summary",
+          1.0,
+          50.997
+        ],
+        [
+          "inline_tail::aggregate(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float const",
+          1.0,
+          12.141
+        ],
+        [
+          "inline_tail::finish(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, __nv_bfloat16 const*, float ",
+          1.0,
+          6.048
+        ],
+        [
+          "void gemmSN_NN_kernel<float, 256, 4, 2, 8, 4, 4, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStr",
+          1.0,
+          5.818
+        ]
+      ]
+    },
+    "causvid_hist": {
+      "ms": 3.625803,
+      "kernel_us": 3427.836,
+      "kernels": [
+        [
+          "void page_features_impl::features<false>(__nv_bfloat16 const*, __nv_bfloat16 const*, float2 const*, float const*, float*",
+          7.0,
+          1222.683
+        ],
+        [
+          "projected(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float*, float*, float*, ",
+          7.0,
+          688.317
+        ],
+        [
+          "_page_summary",
+          7.0,
+          308.385
+        ],
+        [
+          "Memcpy DtoD (Device -> Device)",
+          77.0,
+          167.003
+        ],
+        [
+          "partial_pages::scale(float const*, float const*, float const*, float*, int)",
+          7.0,
+          85.837
+        ],
+        [
+          "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+          21.0,
+          75.732
+        ],
+        [
+          "void at::native::(anonymous namespace)::cunn_SpatialSoftMaxForward<float, float, float, int, at::native::(anonymous name",
+          7.0,
+          73.748
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+          14.0,
+          73.487
+        ],
+        [
+          "partial_pages::proj(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float*, float*",
+          7.0,
+          66.451
+        ],
+        [
+          "partial_pages::stats(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, __nv_bfloat16",
+          7.0,
+          61.101
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+          19.0,
+          59.4
+        ],
+        [
+          "void at::native::(anonymous namespace)::CatArrayBatchedCopy_alignedK_contig<at::native::(anonymous namespace)::OpaqueTyp",
+          2.0,
+          58.759
+        ],
+        [
+          "partial_pages::center(__nv_bfloat16 const*, __nv_bfloat16 const*, float*, float*, float*, float*, float*, float*, int)",
+          7.0,
+          56.211
+        ],
+        [
+          "partial_pages::pool(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float const*, ",
+          7.0,
+          45.28
+        ],
+        [
+          "void gemv2T_kernel_val<int, int, float, float, float, float, 128, 16, 2, 2, false, false, cublasGemvParamsEx<int, cublas",
+          14.0,
+          42.529
+        ],
+        [
+          "void at::native::reduce_kernel<128, 4, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_fun",
+          7.0,
+          40.231
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::",
+          14.0,
+          36.319
+        ],
+        [
+          "ampere_sgemm_32x32_sliced1x4_nt",
+          7.0,
+          31.226
+        ],
+        [
+          "void gemmSN_TN_kernel<float, 128, 16, 2, 4, 4, 4, true, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStr",
+          7.0,
+          29.709
+        ],
+        [
+          "void gemmSN_NN_kernel<float, 256, 4, 2, 8, 4, 4, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStr",
+          7.0,
+          28.756
+        ],
+        [
+          "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<float, float, float, at::native::binary_inte",
+          14.0,
+          25.824
+        ],
+        [
+          "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambd",
+          14.0,
+          23.507
+        ],
+        [
+          "void gemmSN_NN_kernel<float, 256, 4, 2, 8, 3, 4, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStr",
+          7.0,
+          20.263
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::(anonymous namespace)::masked",
+          7.0,
+          18.292
+        ]
+      ]
+    },
+    "causvid_whole": {
+      "ms": 6.72543,
+      "kernel_us": 6604.279,
+      "kernels": [
+        [
+          "void exact<true, true, true, false, true, true>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, int co",
+          1.0,
+          5004.126
+        ],
+        [
+          "void joint_risk_impl::joint<518, 4>(unsigned int const*, uint4 const*, float const*, float const*, __nv_bfloat16 const*,",
+          1.0,
+          969.108
+        ],
+        [
+          "void page_features_impl::features<true>(__nv_bfloat16 const*, __nv_bfloat16 const*, float2 const*, float const*, float*,",
+          1.0,
+          134.6
+        ],
+        [
+          "projected(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float*, float*, float*, ",
+          1.0,
+          124.602
+        ],
+        [
+          "_initial",
+          1.0,
+          66.861
+        ],
+        [
+          "_page_summary",
+          1.0,
+          57.991
+        ],
+        [
+          "encode",
+          1.0,
+          55.136
+        ],
+        [
+          "Memcpy DtoD (Device -> Device)",
+          1.0,
+          51.29
+        ],
+        [
+          "risk_probes_impl::probes(__nv_bfloat16 const*, long long const*, __nv_bfloat16*, float*, float*, int, int, int)",
+          1.0,
+          38.829
+        ],
+        [
+          "retry",
+          1.0,
+          23.501
+        ],
+        [
+          "inline_tail::aggregate(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, float const*, float const",
+          1.0,
+          13.702
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::T",
+          1.0,
+          10.612
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 4, at::native::gpu_kernel_impl<at::native::direct_copy_kernel_cuda(at::TensorIt",
+          1.0,
+          8.096
+        ],
+        [
+          "void at::native::_scatter_gather_elementwise_kernel<128, 8, at::native::_cuda_scatter_fill_internal_kernel<at::native::O",
+          1.0,
+          7.629
+        ],
+        [
+          "inline_tail::finish(__nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, __nv_bfloat16 const*, float ",
+          1.0,
+          7.072
+        ],
+        [
+          "void gemmSN_NN_kernel<float, 256, 4, 2, 8, 4, 4, false, cublasGemvTensorStridedBatched<float const>, cublasGemvTensorStr",
+          1.0,
+          6.534
+        ],
+        [
+          "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::MaxNanF",
+          1.0,
+          6.419
+        ],
+        [
+          "void at::native::unrolled_elementwise_kernel<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}:",
+          1.0,
+          5.453
+        ],
+        [
+          "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::",
+          1.0,
+          3.891
+        ],
+        [
+          "void at::native::vectorized_elementwise_kernel<4, at::native::bfloat16_copy_kernel_cuda(at::TensorIteratorBase&)::{lambd",
+          1.0,
+          3.053
+        ],
+        [
+          "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<bool>, std::array<char*, 1ul> >(int, at::nativ",
+          1.0,
+          3.053
+        ],
+        [
+          "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul> >(int, ",
+          1.0,
+          2.72
+        ]
+      ]
+    }
+  }
+}

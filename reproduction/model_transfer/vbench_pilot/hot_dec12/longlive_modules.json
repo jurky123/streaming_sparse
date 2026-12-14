@@ -1,0 +1,297 @@
+{
+  "model": "longlive",
+  "case": "forest_run_113",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "uuid": "da1193ff-b914-8634-a66f-436638b0a318",
+  "torch": "2.8.0+cu128",
+  "records": {
+    "chunk2_layer1": {
+      "first": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "repeat": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "warm_ms": {
+        "old": 5.558271884918213,
+        "new": 5.100543975830078,
+        "optimized": 4.97049617767334,
+        "tuned": 4.925439834594727,
+        "fast": 4.857344150543213
+      },
+      "pages": [
+        14,
+        207,
+        110
+      ],
+      "full_q": true,
+      "corrected": false
+    },
+    "chunk2_layer7": {
+      "first": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "repeat": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "warm_ms": {
+        "old": 12.032511711120605,
+        "new": 11.354623794555664,
+        "optimized": 9.359871864318848,
+        "tuned": 8.957951545715332,
+        "fast": 8.143872261047363
+      },
+      "pages": [
+        14,
+        207,
+        110
+      ],
+      "full_q": false,
+      "corrected": true
+    },
+    "chunk4_layer1": {
+      "first": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "repeat": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "warm_ms": {
+        "old": 6.761983871459961,
+        "new": 6.244863986968994,
+        "optimized": 6.100992202758789,
+        "tuned": 5.9950079917907715,
+        "fast": 5.937664031982422
+      },
+      "pages": [
+        14,
+        317,
+        110
+      ],
+      "full_q": true,
+      "corrected": false
+    },
+    "chunk4_layer7": {
+      "first": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "repeat": {
+        "new": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "optimized": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "tuned": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        },
+        "fast": {
+          "initial_ids": 0,
+          "risk": 0,
+          "corrected_ids": 0,
+          "retry_flags": 0,
+          "output": 0
+        }
+      },
+      "warm_ms": {
+        "old": 14.18342399597168,
+        "new": 13.412351608276367,
+        "optimized": 10.83135986328125,
+        "tuned": 10.32960033416748,
+        "fast": 9.598464012145996
+      },
+      "pages": [
+        14,
+        317,
+        110
+      ],
+      "full_q": false,
+      "corrected": true
+    }
+  }
+}
