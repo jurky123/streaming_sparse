@@ -25,15 +25,20 @@ from generate import (
     capture_dense,
 )
 from baselines import baseline
-from transfer_preset import HOT_STAGES, sxm_switches
+from transfer_preset import HOT_STAGES, attention_updates, default_switches, sxm_switches
 
 # Every method occupies each position once and each ordered adjacency occurs once.
 ORDER = ("forcingkv", "ours", "dense", "lightforcing")
 SCHEDULE = [(0, 1, 3, 2), (1, 2, 0, 3), (2, 3, 1, 0), (3, 0, 2, 1)]
 
 
-def hot_switches(method):
+def hot_switches(method, five=False):
     """Keep shared backbone flags fixed during a single-input kernel comparison."""
+    for key in attention_updates(False):
+        os.environ.pop(key, None)
+    if method == "default":
+        os.environ.update(attention_updates(five))
+        method = "online"
     enabled = method in HOT_STAGES
     for stage, keys in HOT_STAGES.items():
         for key in keys:
@@ -107,22 +112,27 @@ def main():
     args.add_argument("--native-light", action="store_true",
                       help="Run only LightForcing in a fresh target backbone without transfer optimizations.")
     args.add_argument("--separate-backbones", action="store_true",
-                      help="Alternate independent 5B backbones for online, sxm and unoptimized LightForcing.")
+                      help="Alternate independent 5B backbones for online, sxm, default and native LightForcing.")
     opt = args.parse_args()
-    if opt.hot:
-        opt.hot = ["sxm" if method == "default" else method for method in opt.hot]
+    methods = set(opt.hot or ())
+    tuned_methods = {"sxm", "default"}
+    if opt.model == "longlive" and methods == tuned_methods:
+        opt.separate_backbones = True
     if opt.separate_backbones:
         if (opt.model != "longlive" or not opt.hot or opt.linear or opt.native_light or
-                not set(opt.hot).issubset({"online", "sxm", "lightforcing"})):
-            args.error("--separate-backbones takes 5B --hot online, sxm and/or lightforcing")
+                not methods.issubset({"online", "sxm", "default", "lightforcing"})):
+            args.error("--separate-backbones takes 5B --hot online, sxm, default and/or lightforcing")
         opt.shared = True
-    switch_square = (opt.model == "causvid" and opt.hot and len(opt.hot) == 2
-                     and set(opt.hot) == {"online", "sxm"})
-    if switch_square:
+    # 14B uses identical projections for sxm and default. The new pooling
+    # and Risk kernels can both be selected per run without a second model.
+    paired14 = (opt.model == "causvid" and len(methods) > 1
+                and methods <= {"online", "sxm", "default"})
+    switch_square = paired14 and "online" in methods
+    if paired14:
         os.environ["TRANSFER_SQUARE"] = "1"
-    if opt.hot and "sxm" in opt.hot:
-        if opt.linear or (not opt.separate_backbones and not switch_square and len(opt.hot) != 1):
-            args.error("use --hot sxm alone, with --separate-backbones, or paired with online on 14B")
+    if methods & tuned_methods:
+        if opt.linear or (not opt.separate_backbones and not paired14 and len(opt.hot) != 1):
+            args.error("use sxm/default alone, with --separate-backbones, or with online on 14B")
         opt.shared = True
     if opt.native_light:
         if opt.shared or opt.linear or opt.hot != ["lightforcing"] or opt.profile or opt.with_profile:
@@ -165,12 +175,14 @@ def main():
     )
     print("BUILD", meta, flush=True)
     backbones = {}
-    separate = opt.separate_backbones or opt.hot == ["sxm"]
-    for path in (opt.hot if separate else ["default"]):
+    separate = opt.separate_backbones or opt.hot in (["sxm"], ["default"])
+    for path in (opt.hot if separate else ["shared"]):
         switches = meta["switches"].copy()
         if path == "lightforcing":
             switches.clear()
-        if path == "sxm":
+        if path == "default":
+            switches.update(default_switches(name == "longlive"))
+        elif path == "sxm":
             switches.update(sxm_switches(name == "longlive"))
         apply_transfer(switches)
         backbones[path] = (switches, setup(name, embedding(ids[0])))
@@ -195,7 +207,7 @@ def main():
 
     def run(i, seed, method, phase, position, n=chunks):
         native_light = opt.native_light or (opt.separate_backbones and method == "lightforcing")
-        switches, (pipe, generate, _, rt) = backbones[method if separate else "default"]
+        switches, (pipe, generate, _, rt) = backbones[method if separate else "shared"]
         if separate:
             apply_transfer(switches)
         record = dest / f"{phase}_{i}_{seed}_{method}.json"
@@ -207,12 +219,12 @@ def main():
         rt.reset()
         if opt.hot:
             if projections:
-                tuned = method == "sxm" if switch_square else method != "stream_torch"
+                tuned = method in ("sxm", "default") if switch_square else method != "stream_torch"
                 for module, forward in projections:
                     module.transfer_linear = tuned
                     module.forward = forward if tuned else forward.native
                 os.environ["TRANSFER_SQUARE" if switch_square else "TRANSFER_LINEAR"] = str(int(tuned))
-            hot_switches({"stream_torch": "stream", "sxm": "online"}.get(method, method))
+            hot_switches({"stream_torch": "stream", "sxm": "online"}.get(method, method), name == "longlive")
         if name == "longlive":
             pipe.kv_cache_pos = pipe.crossattn_cache_pos = pipe.crossattn_cache_neg = None
         else:

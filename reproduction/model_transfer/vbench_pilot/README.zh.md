@@ -1,6 +1,6 @@
 # 5B 与 14B 的 VBench 十分之一配对实验
 
-当前 A100 的 `ours` 默认使用 [sxm](../transfer_preset.py)。同时请求多种方法时，生成程序在独立进程中加载我们的主干，比较方法使用原生主干。已有视频仍按原路径续跑和跳过，原始 VBench 分数对应切换前的实验。复现旧版生成时加 `--legacy`。长片计时的 `--hot default` 对应 `--hot sxm`。
+当前 A100 的 `ours` 默认使用 [sxm_v2](hot_next/native_light/followup/RESULTS.zh.md)。同时请求多种方法时，生成程序在独立进程中加载我们的主干，比较方法使用原生主干。已有视频仍按原路径续跑和跳过，原始 VBench 分数对应切换前的实验。复现旧版生成时加 `--legacy`。长片计时用 `--hot default`，`--hot sxm` 保留上一版。
 
 在 A100 SXM4 上，[原生主干 LightForcing 对照](hot_next/native_light/RESULTS.zh.md)只为我们的方法开启主干优化，衡量两种配置的整段速度。另有[固定优化主干的 Dense 对照](hot_next/online/RESULTS.zh.md)和 [A100 PCIe 四方法实测](hot_pcie/RESULTS.zh.md)，用于比较同一主干上的注意力开销。
 

@@ -8,7 +8,8 @@
 | --- | --- |
 | 5B 和 14B 的迁移、独立标定与消融 | [模型说明](README.zh.md) · [消融快照](table_dec05/snapshot/) · [迁移权重](weights/) |
 | 目标模型上的四种方法及 VBench | [抽样与评分](vbench_pilot/README.zh.md) · [第一轮同卡对照](vbench_pilot/long_dec12/RESULTS.zh.md) |
-| A100 SXM4 上与原生主干 LightForcing 的对照 | [两种模型的 30 秒实测](vbench_pilot/hot_next/native_light/RESULTS.zh.md) · [实验开关和复现命令](vbench_pilot/hot_next/native_light/PROTOCOL.zh.md) |
+| A100 默认实现 sxm_v2 | [5B 残差融合、两模型摘要池化和 14B 满窗 Risk](vbench_pilot/hot_next/native_light/followup/RESULTS.zh.md) |
+| 上一版 sxm 与原生主干 LightForcing 的对照 | [两种模型的 30 秒实测](vbench_pilot/hot_next/native_light/RESULTS.zh.md) · [实验开关和复现命令](vbench_pilot/hot_next/native_light/PROTOCOL.zh.md) |
 | A100 SXM4 上的在线回退、Reader 批处理和 14B 主核 | [同主干 Dense 对照与逐窗记录](vbench_pilot/hot_next/online/RESULTS.zh.md) |
 | A100 PCIe 上的四种方法和逐窗归因 | [长片配对](vbench_pilot/hot_pcie/reports/RANKED_VIDEO.zh.md) · [各轮总览](vbench_pilot/hot_pcie/RESULTS.zh.md) · [复现方法](vbench_pilot/hot_pcie/PROTOCOL.zh.md) |
 | Reader 乘加融合的误差诊断 | [归档结论](vbench_pilot/hot_pcie/archive/reader_fma/RESULTS.zh.md) · [逐帧记录](vbench_pilot/hot_pcie/archive/reader_fma/reader_fma.json) |

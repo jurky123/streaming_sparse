@@ -15,11 +15,11 @@ from generate import BASE
 from teacher import configure_cross_attention
 from transfer_pointwise import install_rms, native_rope14
 from transfer_backbone import install
-from transfer_preset import sxm_switches
+from transfer_preset import default_switches, sxm_switches
 from long_profile import KernelCounts
 
 
-def model_pair(five, layer, linear=False, sxm=False):
+def model_pair(five, layer, linear=False, sxm=False, default=False):
     from accelerate import init_empty_weights
 
     sys.path.insert(0, str(BASE / ("LongLive/LongLive2.0" if five else "CausVid-Plus")))
@@ -45,7 +45,11 @@ def model_pair(five, layer, linear=False, sxm=False):
     state = {k[len(prefix) :]: v for k, v in weights.items() if k.startswith(prefix)}
     blocks = {}
     paths = ("shared", "linear") if linear else ("old", "shared")
-    for name in ("shared", "sxm") if sxm else paths:
+    if default:
+        paths = ("sxm", "default")
+    elif sxm:
+        paths = ("shared", "sxm")
+    for name in paths:
         with init_empty_weights():
             block = module.CausalWanAttentionBlock(*args, cross_attn_norm=True)
         block.load_state_dict(state, assign=True)
@@ -62,6 +66,8 @@ def model_pair(five, layer, linear=False, sxm=False):
             )
         if name == "sxm":
             flags.update(sxm_switches(five))
+        elif name == "default":
+            flags.update(default_switches(five))
         with patch.dict(os.environ, flags):
             install_rms(SimpleNamespace(model=block))
             if name != "old":
@@ -88,10 +94,10 @@ def measure(functions):
 
 
 @torch.inference_mode()
-def run(name, layer=7, linear=False, sustained=False, sxm=False):
+def run(name, layer=7, linear=False, sustained=False, sxm=False, default=False):
     torch.backends.cuda.matmul.allow_tf32 = torch.backends.cudnn.allow_tf32 = False
     five = name == "longlive"
-    module, blocks = model_pair(five, layer, linear, sxm)
+    module, blocks = model_pair(five, layer, linear, sxm, default)
     control, trial = blocks
     grid, heads, window = ((8, 22, 40), 24, 28160) if five else ((3, 30, 52), 40, 32760)
     f, h, w = grid
@@ -211,10 +217,13 @@ if __name__ == "__main__":
         help="Compare linear plans in sustained bursts, interleaving a captured sparse call.",
     )
     parser.add_argument("--sxm", action="store_true", help="Compare shared and the SXM4-specific backbone.")
+    parser.add_argument("--default", action="store_true", help="Compare sxm with the current A100 default.")
     args = parser.parse_args()
+    if args.default and (args.sxm or args.linear or args.sustained):
+        parser.error("use --default alone")
     if args.sxm and (args.linear or args.sustained):
         parser.error("select --sxm alone for the complete SXM4 preset")
-    data = run(args.model, linear=args.linear or args.sustained, sustained=args.sustained, sxm=args.sxm)
+    data = run(args.model, linear=args.linear or args.sustained, sustained=args.sustained, sxm=args.sxm, default=args.default)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(data, indent=2) + "\n")
     assert not any(

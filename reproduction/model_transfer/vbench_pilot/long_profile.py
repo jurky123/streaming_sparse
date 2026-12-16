@@ -46,7 +46,7 @@ class KernelCounts(ExitStack):
             launch = hot_sm80.launch
 
             def counted_launch(name, *a, **kw):
-                if name in ("vector_probes", "vector_features"):
+                if name in ("vector_probes", "vector_features", "tail6_risk"):
                     self.calls[name] += 1
                 if name.startswith("bb_"):
                     label = name if name != "bb_norm" else name + str(a[-1])
@@ -55,11 +55,14 @@ class KernelCounts(ExitStack):
 
             for module in (hot_sm80, transfer_backbone):
                 self.enter_context(patch.object(module, "launch", counted_launch))
-        for mod, name, label in [
+        kernels = [
             (point, "fused", "rms"),
             (point, "_values", "reader_values"),
             (native_rope, "_rope_single", "rope14"),
-        ]:
+        ]
+        if "transfer_adaln" in sys.modules:
+            kernels.append((sys.modules["transfer_adaln"], "add_norm", "add_norm5"))
+        for mod, name, label in kernels:
 
             def count(fn, key=label):
                 def counted(*a, **kw):
@@ -153,7 +156,7 @@ class WindowTrace(ExitStack):
         launch = hot_sm80.launch
 
         def count_dispatch(name, *args):
-            if name in ("vector_probes", "vector_features", "local_risk", "split_risk", "ranked"):
+            if name in ("vector_probes", "vector_features", "local_risk", "split_risk", "tail6_risk", "ranked"):
                 count(name)
             elif name in ("paired_gains", "narrow_states", "ranked_pool", "shard_states") and torch.cuda.is_current_stream_capturing():
                 count(name + "_captured")

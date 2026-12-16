@@ -60,7 +60,7 @@ def main():
     if a.methods==['ours'] and not a.legacy:
         from transfer_preset import install_default
         if install_default(five):
-            preset='sxm'
+            preset='sxm_v2'
     torch.backends.cuda.matmul.allow_tf32=False
     torch.backends.cudnn.allow_tf32=False
     weights=torch.load(BASE/('LongLive-2.0-5B/verified.pt' if five else 'CausVid-Plus-14B/causal_model.pt'),

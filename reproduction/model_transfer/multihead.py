@@ -253,7 +253,7 @@ def select(q, s, theta, layout, fraction, share, *, fused_risk=False, keep_logit
         fields = (probes, encoded_summary, q2, qn, stats, theta.contiguous(), bound, uniform, logsize, risk)
         name = "local_risk" if os.getenv("TRANSFER_LOCAL_RISK") == "1" else "joint_risk"
         if narrow_tile and os.getenv("TRANSFER_SPLIT_RISK") == "1":
-            name = "split_risk"
+            name = "tail6_risk" if os.getenv("TRANSFER_RISK_TAIL6") == "1" else "split_risk"
         launch(name, fields, heads, tiles, p)
     elif (fused_inputs and plane_stats and stats.dtype == torch.bfloat16
             and os.getenv("TRANSFER_RISK_COLS") == "1"):

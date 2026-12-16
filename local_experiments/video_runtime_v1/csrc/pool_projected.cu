@@ -31,10 +31,20 @@ __global__ void projected(const BF *__restrict__ K, const BF *__restrict__ V,
                           const float *__restrict__ F, const float *__restrict__ WK,
                           const float *__restrict__ WV, float *PK, float *PV, float *AUX, int P, int kh,
                           int kp, int kt, int vh, int vp, int vt, int stride) {
+#ifdef POOL_BY_HEAD
+    // Adjacent CTAs share the same token range in the native [token, head, dim] layout.
+    int h = blockIdx.x / 4, r = blockIdx.x % 4, p = blockIdx.y, col = threadIdx.x;
+    int rep = (h * P + p) * 4 + r;
+#else
     int rep = blockIdx.x, page = rep / 4, r = rep % 4, h = page / P, p = page % P, col = threadIdx.x;
+#endif
     int sub = col % 16, first = 8 * sub;
     AUX += rep * stride;
+#ifdef POOL_BY_HEAD
+    __shared__ __align__(16) float sk[16][132], sv[16][132];
+#else
     __shared__ __align__(16) float sk[16][128], sv[16][128];
+#endif
     __shared__ float var[128], z[16], vnorm[16], aa[16];
     float k[16], v[16];
 #pragma unroll
@@ -42,6 +52,15 @@ __global__ void projected(const BF *__restrict__ K, const BF *__restrict__ V,
         k[t] = __bfloat162float(K[h * kh + p * kp + (16 * r + t) * kt + col]);
         v[t] = __bfloat162float(V[h * vh + p * vp + (16 * r + t) * vt + col]);
     }
+#ifdef POOL_BY_HEAD
+    float4 wk[2], wv[2];
+#pragma unroll
+    for (int j = 0; j < 2; ++j) {
+        int i = (4 * h + r) * 32 + sub * 2 + j;
+        wk[j] = reinterpret_cast<const float4 *>(WK)[i];
+        wv[j] = reinterpret_cast<const float4 *>(WV)[i];
+    }
+#endif
     float mk = rows(k) * .0625f, mv = rows(v) * .0625f;
     AUX[col] = mk;
     AUX[128 + col] = mv;
@@ -63,7 +82,12 @@ __global__ void projected(const BF *__restrict__ K, const BF *__restrict__ V,
         for (int j = 0; j < 8; ++j) {
             int d = first + j;
             float x = sk[t][d], y = sv[t][d];
+#ifdef POOL_BY_HEAD
+            float a = x * reinterpret_cast<float *>(wk)[j];
+            float b = y * reinterpret_cast<float *>(wv)[j], c = y * y;
+#else
             float a = x * WK[(4 * h + r) * 128 + d], b = y * WV[(4 * h + r) * 128 + d], c = y * y;
+#endif
             dk = j ? dk + a : a;
             dv = j ? dv + b : b;
             norm = j ? norm + c : c;
@@ -115,6 +139,11 @@ __global__ void projected(const BF *__restrict__ K, const BF *__restrict__ V,
 extern "C" void run_pool(const BF *k, const BF *v, const float *f, const float *wk, const float *wv,
                          float *pk, float *pv, float *aux, int h, int p, int kh, int kp, int kt, int vh,
                          int vp, int vt, int stride, cudaStream_t stream) {
-    projected<<<h * p * 4, 128, 0, stream>>>(k, v, f, wk, wv, pk, pv, aux, p, kh, kp, kt, vh, vp, vt,
+#ifdef POOL_BY_HEAD
+    dim3 grid(h * 4, p);
+#else
+    dim3 grid(h * p * 4);
+#endif
+    projected<<<grid, 128, 0, stream>>>(k, v, f, wk, wv, pk, pv, aux, p, kh, kp, kt, vh, vp, vt,
                                              stride);
 }

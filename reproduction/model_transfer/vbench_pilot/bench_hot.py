@@ -146,7 +146,7 @@ def measure_chunk(states, data, chunk, layer):
         return multihead.attention(states[key], q, k, v, layer, chunk, step, layout)
 
     def capture_step(method):
-        hot_switches(method)
+        hot_switches(method, states[method].frame == 880)
         return invoke(method, step)
 
     differences = {}
@@ -154,7 +154,7 @@ def measure_chunk(states, data, chunk, layer):
         differences[step] = compare(capture_step, methods)
     for i in range(12):
         for key in methods if i % 2 == 0 else methods[::-1]:
-            hot_switches(key)
+            hot_switches(key, states[key].frame == 880)
             state = states[key]
             # Keep the warmed CUDA graph. Only this chunk is present in the fixture.
             state.history.clear()
@@ -199,7 +199,7 @@ def benchmark(name, case, methods=None, cycle=False, all_retries=False):
         q, k, v, layout = inputs(name, frame, case, chunk, layer)
 
         def run(method):
-            hot_switches(method)
+            hot_switches(method, five)
             return multihead.attention(
                 states[method], q, k, v, layer, chunk, "0", layout
             )
@@ -234,7 +234,7 @@ def main():
     parser.add_argument("--case", default="forest_run_113")
     parser.add_argument("--cycle", action="store_true",
                         help="Replay the entire captured full-window chunk, including clean.")
-    parser.add_argument("--hot", nargs=2, choices=("old", *HOT_STAGES),
+    parser.add_argument("--hot", nargs=2, choices=("old", *HOT_STAGES, "default"),
                         help="baseline and candidate for a paired local replay")
     parser.add_argument("--all-retries", action="store_true",
                         help="Also check the online fallback against Triton on every Q64 outside timing.")

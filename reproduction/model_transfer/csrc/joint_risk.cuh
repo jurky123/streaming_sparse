@@ -109,12 +109,12 @@ __device__ __forceinline__ float sc(float4 p, float4 frac, float4 var, float qn,
             return (((a * mu + f0) * theta.x + f1 * theta.y) + c * f2 * theta.z) +
         c * f3 * theta.w;
 }
-template <int P>
+template <int P, bool Tail6>
 __device__ __forceinline__ void evaluate(int row, int h, int p, bool tail, float4 first,
                                          float4 second, const float *den, const float *Q2,
                                          const float *QN, const bf *ST, const float4 *TH,
                                          const float *B, const float4 *FRAC, float *R) {
-    int u = min(p, P - 1), g = threadIdx.x % 32 / 4;
+    int u = Tail6 ? p : min(p, P - 1), g = threadIdx.x % 32 / 4;
     float4 s8 = stats(ST, 8 * P + u), s9 = stats(ST, 9 * P + u), s10 = stats(ST, 10 * P + u);
     float mu = __bfloat162float(ST[(11 * P + u) * 4]);
     float sum = 0;
@@ -140,17 +140,19 @@ __device__ __forceinline__ void evaluate(int row, int h, int p, bool tail, float
     sum += __shfl_xor_sync(ALL, sum, 16);
     sum += __shfl_xor_sync(ALL, sum, 8);
     sum += __shfl_xor_sync(ALL, sum, 4);
-    if (!g && p < P)
+    // The fourth lane in a tail group reads a duplicate but must not publish it.
+    if (!g && (Tail6 ? (p < 512 || threadIdx.x % 4 != 3) : p < P))
         R[row * P + p] = sum * (tail ? .125f : .0625f);
 }
 
-template <int P, int K_UNROLL, bool Local = false, bool SplitTail = false>
+template <int P, int K_UNROLL, bool Local = false, bool SplitTail = false, bool Tail6 = false>
 __global__
 __launch_bounds__((Local && P == 441 ? 448 : 512), 1) void joint(const unsigned *__restrict__ Q, const uint4 *__restrict__ K,
                                      const float *__restrict__ Q2, const float *__restrict__ QN,
                                      const bf *__restrict__ ST, const float4 *__restrict__ TH,
                                      const float *__restrict__ B, const float4 *__restrict__ FRAC,
                                      const float4 *__restrict__ LS, float *__restrict__ R, int T) {
+    static_assert(!Tail6 || (SplitTail && P == 518));
     constexpr bool extra_pages = P > 512;
     int b = blockIdx.x, h = blockIdx.y, w = threadIdx.x / 32, l = threadIdx.x % 32;
     int g = l / 4, z = l % 4, row = h * T + b;
@@ -281,7 +283,7 @@ __launch_bounds__((Local && P == 441 ? 448 : 512), 1) void joint(const unsigned 
 #pragma unroll
     for (int n = 0; n < 8; n++) {
         int p = w * 32 + (n / 2) * 8 + 2 * z + n % 2;
-        evaluate<P>(row, h, p, tail, tot[0][n], tot[1][n], den, Q2, QN, ST, TH, B, FRAC, R);
+        evaluate<P, Tail6>(row, h, p, tail, tot[0][n], tot[1][n], den, Q2, QN, ST, TH, B, FRAC, R);
     }
     // local_merge has synchronized the stored exponentials. Warps 0 and 1
     // each score three pages without re-evaluating the exponentials.
@@ -299,7 +301,9 @@ __launch_bounds__((Local && P == 441 ? 448 : 512), 1) void joint(const unsigned 
                     mass[r] = make_float4(ex(ar.x - mx[r]), ex(ar.y - mx[r]), ex(ar.z - mx[r]),
                                           ex(ar.w - mx[r]));
             }
-            evaluate<P>(row, h, 512 + 2 * z + n, tail, mass[0], mass[1], den, Q2, QN, ST, TH, B,
+            // Match the overflow read above. Only pages 512..517 have valid stats.
+            int page = 512 + 2 * (Tail6 ? z % 3 : z) + n;
+            evaluate<P, Tail6>(row, h, page, tail, mass[0], mass[1], den, Q2, QN, ST, TH, B,
                         FRAC, R);
         }
     }
@@ -332,6 +336,13 @@ extern "C" int split_risk(const unsigned *q, const uint4 *k, const float *q2, co
                           const bf *st, const float4 *th, const float *b, const float4 *frac,
                           const float4 *ls, float *out, int h, int t, int p, cudaStream_t stream) {
     joint<518, 1, true, true><<<dim3(t, h), 512, 0, stream>>>(
+        q, k, q2, qn, st, th, b, frac, ls, out, t);
+    return cudaGetLastError();
+}
+extern "C" int tail6_risk(const unsigned *q, const uint4 *k, const float *q2, const float *qn,
+                          const bf *st, const float4 *th, const float *b, const float4 *frac,
+                          const float4 *ls, float *out, int h, int t, int p, cudaStream_t stream) {
+    joint<518, 1, true, true, true><<<dim3(t, h), 512, 0, stream>>>(
         q, k, q2, qn, st, th, b, frac, ls, out, t);
     return cudaGetLastError();
 }

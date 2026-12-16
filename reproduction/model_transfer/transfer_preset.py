@@ -55,6 +55,13 @@ def sxm_switches(five):
     return dict(TRANSFER_SQUARE="1")
 
 
+def attention_updates(five):
+    flags = {"TRANSFER_POOL_BY_HEAD": "1"}
+    if not five:
+        flags["TRANSFER_RISK_TAIL6"] = "1"
+    return flags
+
+
 def default_switches(five):
     keys = """
         MULTIHEAD CACHE_PACKED FUSED_RISK BATCH_READER_POLICY GRAPH_READER
@@ -67,7 +74,9 @@ def default_switches(five):
         keys.extend(flags)
         if stage == "online":
             break
-    return {"TRANSFER_" + k: "1" for k in keys} | sxm_switches(five)
+    if five:
+        keys.append("ADD_NORM5")
+    return {"TRANSFER_" + k: "1" for k in keys} | sxm_switches(five) | attention_updates(five)
 
 
 def install_default(five):

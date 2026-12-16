@@ -2,10 +2,10 @@
 
 [实验目录与本机数据](FILES.zh.md) · [长片配对与逐窗耗时](vbench_pilot/hot_pcie/reports/RANKED_VIDEO.zh.md) · [Reader 乘加融合归档](vbench_pilot/hot_pcie/archive/reader_fma/RESULTS.zh.md)
 
-**5B 和 14B 的 A100 默认稀疏实现为 sxm**，与[原生主干 LightForcing 对照](vbench_pilot/hot_next/native_light/RESULTS.zh.md)中验证的实现一致。[默认开关](transfer_preset.py)在构建模型之前生效。LongLive 额外使用 4.83 GiB 缓存旋转后的 K。CausVid-Plus 只对六个方阵应用特定的 cuBLASLt 配置。两模型均沿用已标定的算法与权重。
+**5B 和 14B 的 A100 默认稀疏实现为 [sxm_v2](vbench_pilot/hot_next/native_light/followup/RESULTS.zh.md)**。在[与原生主干 LightForcing 对照的 sxm 版本](vbench_pilot/hot_next/native_light/RESULTS.zh.md)上，两者都更新了摘要池化，5B 融合了交叉注意力后的残差加法与 adaLN，14B 优化了满窗 Risk 的六个尾页。[默认开关](transfer_preset.py)在构建模型之前生效。LongLive 额外使用 4.83 GiB 缓存旋转后的 K。CausVid-Plus 只对六个方阵应用特定的 cuBLASLt 配置。两模型均沿用已标定的算法与权重。
 
 - 单条推理用 `teacher.py --modules … --policy …`，VBench 用 `run.sh 模型 时长 --methods ours`。两者在 A100 上自动选择默认实现，加 `--legacy` 可按原环境复跑。显式环境开关优先。Dense 教师采集和换页标定保留原路径。
-- 长片测速用 `run.sh --benchmark-long 模型 输出目录 --hot default`，与 `--hot sxm` 相同。历史四方法及各阶段对照保留原命令，单独测原生主干 LightForcing 时用 `--hot lightforcing --native-light`。
+- 长片测速用 `run.sh --benchmark-long 模型 输出目录 --hot default`，上一版用 `--hot sxm`，两者分别保存结果。历史四方法及各阶段对照保留原命令，单独测原生主干 LightForcing 时用 `--hot lightforcing --native-light`。
 - 计时和逐项核对来自 A100 SXM4 80GB。其他 A100 的吞吐随显卡和功耗条件变化，非 A100 继续沿用原始入口。
 
 早期 A100 PCIe 实验见[共享主干和同卡长片](vbench_pilot/hot_pcie/RESULTS.zh.md)、[稀疏实现逐窗归因](vbench_pilot/hot_pcie/reports/SPARSE.zh.md)和[复现命令](vbench_pilot/hot_pcie/PROTOCOL.zh.md)。前一轮为[稀疏热点续测](vbench_pilot/hot_next/RESULTS.zh.md)。历史结果见[同卡 30 秒四方法对照](vbench_pilot/long_dec12/RESULTS.zh.md)和[前四轮优化](vbench_pilot/hot_dec12/RESULTS.zh.md)。

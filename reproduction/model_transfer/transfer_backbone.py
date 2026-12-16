@@ -44,6 +44,10 @@ def _block(block, five):
     native = block.forward
     if five:
         from utils.adaln_triton import adaln_modulate_triton
+        fuse_add = os.getenv("TRANSFER_ADD_NORM5") == "1"
+        if fuse_add:
+            from utils.adaln_triton import _adaln_modulate_kernel
+            from transfer_adaln import fused as add_norm
 
     def forward(
         x,
@@ -92,7 +96,11 @@ def _block(block, five):
         norm = block.norm3
         x, normalized = _normalize(x, y, norm.weight, norm.bias, e[2], norm.eps, 2)
         cross = block.cross_attn(normalized, context, context_lens, crossattn_cache=crossattn_cache)
-        if five:
+        if five and fuse_add and x.shape == (1, 7040, 3072) and frame == 880:
+            # norm1 already tuned this exact shape. Reuse its reduction tree.
+            warps = _adaln_modulate_kernel.best_config.num_warps
+            x, q = add_norm(x, cross, e[4], e[3], block.norm2.eps, warps)
+        elif five:
             x = x + cross
             q = adaln_modulate_triton(x, e[4], e[3], frame, eps=block.norm2.eps)
         else:
