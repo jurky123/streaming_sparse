@@ -1,0 +1,5 @@
+{
+  "noise_chunks": 9,
+  "equal_dense_prefix": true,
+  "calibration_chunk": 6
+}

@@ -1,0 +1,17 @@
+model,duration,method,dimension,expected,valid,score
+krea,short,ours,aesthetic_quality,3,3,68.68529319763184
+krea,short,ours,appearance_style,4,4,20.780517578125
+krea,short,ours,background_consistency,4,4,95.84705980518196
+krea,short,ours,color,3,3,85.41666666666666
+krea,short,ours,dynamic_degree,3,3,66.66666666666666
+krea,short,ours,human_action,4,4,50.0
+krea,short,ours,imaging_quality,3,3,74.50194300015768
+krea,short,ours,motion_smoothness,3,3,98.86418601587577
+krea,short,ours,multiple_objects,3,3,100.0
+krea,short,ours,object_class,3,3,100.0
+krea,short,ours,overall_consistency,3,3,23.34426691134771
+krea,short,ours,scene,4,4,29.6875
+krea,short,ours,spatial_relationship,4,4,98.43120921754725
+krea,short,ours,subject_consistency,3,3,98.42315604163625
+krea,short,ours,temporal_flickering,3,3,97.05689660863939
+krea,short,ours,temporal_style,4,4,24.39383827149868

@@ -1,0 +1,400 @@
+[
+  {
+    "kind": "short",
+    "i": 535,
+    "seed": 701,
+    "dimensions": [
+      "appearance_style"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 732,
+    "seed": 701,
+    "dimensions": [
+      "overall_consistency",
+      "aesthetic_quality",
+      "imaging_quality"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 495,
+    "seed": 701,
+    "dimensions": [
+      "appearance_style"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 64,
+    "seed": 701,
+    "dimensions": [
+      "temporal_flickering"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 767,
+    "seed": 701,
+    "dimensions": [
+      "overall_consistency",
+      "aesthetic_quality",
+      "imaging_quality"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 126,
+    "seed": 701,
+    "dimensions": [
+      "multiple_objects"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 669,
+    "seed": 701,
+    "dimensions": [
+      "temporal_style"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 397,
+    "seed": 701,
+    "dimensions": [
+      "object_class"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 809,
+    "seed": 701,
+    "dimensions": [
+      "scene",
+      "background_consistency"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 865,
+    "seed": 701,
+    "dimensions": [
+      "spatial_relationship"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 533,
+    "seed": 701,
+    "dimensions": [
+      "appearance_style"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 718,
+    "seed": 701,
+    "dimensions": [
+      "overall_consistency",
+      "aesthetic_quality",
+      "imaging_quality"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 618,
+    "seed": 701,
+    "dimensions": [
+      "temporal_style"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 354,
+    "seed": 701,
+    "dimensions": [
+      "object_class"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 903,
+    "seed": 701,
+    "dimensions": [
+      "spatial_relationship"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 909,
+    "seed": 701,
+    "dimensions": [
+      "spatial_relationship"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 38,
+    "seed": 701,
+    "dimensions": [
+      "temporal_flickering"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 351,
+    "seed": 701,
+    "dimensions": [
+      "object_class"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 138,
+    "seed": 701,
+    "dimensions": [
+      "multiple_objects"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 888,
+    "seed": 701,
+    "dimensions": [
+      "spatial_relationship"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 785,
+    "seed": 701,
+    "dimensions": [
+      "scene",
+      "background_consistency"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 40,
+    "seed": 701,
+    "dimensions": [
+      "temporal_flickering"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 858,
+    "seed": 701,
+    "dimensions": [
+      "scene",
+      "background_consistency"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 566,
+    "seed": 701,
+    "dimensions": [
+      "appearance_style"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 462,
+    "seed": 701,
+    "dimensions": [
+      "color"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 212,
+    "seed": 701,
+    "dimensions": [
+      "human_action"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 233,
+    "seed": 701,
+    "dimensions": [
+      "human_action"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 166,
+    "seed": 701,
+    "dimensions": [
+      "human_action"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 489,
+    "seed": 701,
+    "dimensions": [
+      "color"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 814,
+    "seed": 701,
+    "dimensions": [
+      "scene",
+      "background_consistency"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 667,
+    "seed": 701,
+    "dimensions": [
+      "temporal_style"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 327,
+    "seed": 701,
+    "dimensions": [
+      "subject_consistency",
+      "dynamic_degree",
+      "motion_smoothness"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 655,
+    "seed": 701,
+    "dimensions": [
+      "temporal_style"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 216,
+    "seed": 701,
+    "dimensions": [
+      "human_action"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 262,
+    "seed": 701,
+    "dimensions": [
+      "subject_consistency",
+      "dynamic_degree",
+      "motion_smoothness"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 318,
+    "seed": 701,
+    "dimensions": [
+      "subject_consistency",
+      "dynamic_degree",
+      "motion_smoothness"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 410,
+    "seed": 701,
+    "dimensions": [
+      "color"
+    ]
+  },
+  {
+    "kind": "short",
+    "i": 117,
+    "seed": 701,
+    "dimensions": [
+      "multiple_objects"
+    ]
+  },
+  {
+    "kind": "long",
+    "i": 7,
+    "seed": 701,
+    "dimensions": []
+  },
+  {
+    "kind": "long",
+    "i": 1,
+    "seed": 701,
+    "dimensions": []
+  },
+  {
+    "kind": "long",
+    "i": 47,
+    "seed": 701,
+    "dimensions": []
+  },
+  {
+    "kind": "long",
+    "i": 122,
+    "seed": 701,
+    "dimensions": []
+  },
+  {
+    "kind": "long",
+    "i": 48,
+    "seed": 701,
+    "dimensions": []
+  },
+  {
+    "kind": "long",
+    "i": 91,
+    "seed": 701,
+    "dimensions": []
+  },
+  {
+    "kind": "long",
+    "i": 12,
+    "seed": 701,
+    "dimensions": []
+  },
+  {
+    "kind": "long",
+    "i": 98,
+    "seed": 701,
+    "dimensions": []
+  },
+  {
+    "kind": "long",
+    "i": 41,
+    "seed": 701,
+    "dimensions": []
+  },
+  {
+    "kind": "long",
+    "i": 68,
+    "seed": 701,
+    "dimensions": []
+  },
+  {
+    "kind": "long",
+    "i": 50,
+    "seed": 701,
+    "dimensions": []
+  },
+  {
+    "kind": "long",
+    "i": 6,
+    "seed": 701,
+    "dimensions": []
+  },
+  {
+    "kind": "long",
+    "i": 61,
+    "seed": 701,
+    "dimensions": []
+  }
+]

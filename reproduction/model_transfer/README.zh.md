@@ -23,6 +23,8 @@
 
 ### 下载已标定的稀疏模块权重
 
+Krea Realtime Video 14B 使用独立的[权重和逐步配置](weights/krea/README.md)。通过 [krea_checkpoint.py](krea_checkpoint.py) 加载已评分策略。详见[补训与 VBench 排名](KREA_REFINE.zh.md)。
+
 从仓库根目录运行推理时，按下表给 `teacher.py` 传入 `--modules` 和 `--policy`（表内路径相对于 `reproduction/model_transfer/`）。这两组权重对应 12 月 7 日最终消融，包含逐层摘要、补偿、Risk、输出投影和模型共享的 AdaptivePhi、LocalReader。第 0 层使用 Dense。
 
 | 模型 | `--modules` | `--policy` |

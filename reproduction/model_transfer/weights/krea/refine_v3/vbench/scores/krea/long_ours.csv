@@ -1,0 +1,9 @@
+model,duration,method,dimension,expected,valid,score
+krea,long,ours,imaging_quality,13,13,71.32207402143723
+krea,long,ours,dynamic_degree,13,13,67.6923076923077
+krea,long,ours,motion_smoothness,13,13,98.4608809456283
+krea,long,ours,subject_consistency,13,13,97.11457353100687
+krea,long,ours,background_consistency,13,13,96.14660472885649
+krea,long,ours,aesthetic_quality,13,13,61.71610350792225
+krea,long,ours,overall_consistency,13,13,24.144706966785286
+krea,long,ours,chunk_discontinuity,13,13,2.0490433762318743

@@ -1,0 +1,45 @@
+{
+  "layers": 39,
+  "heads": 1560,
+  "nonempty_theta": 1560,
+  "theta_min": 1.0000000031710769e-30,
+  "theta_max": 2.2518796920776367,
+  "summary_heads_changed": {
+    "bank": 1528,
+    "group_v": 1520,
+    "group_gate": 1486,
+    "basis": 1553,
+    "pool_k": 1557,
+    "pool_v": 1557,
+    "pool_feature": 1557
+  },
+  "phi": {
+    "changed": 5,
+    "tensors": 5
+  },
+  "reader": {
+    "changed": 4,
+    "tensors": 4
+  },
+  "replay_rows": 45,
+  "replay_steps": {
+    "0": 9,
+    "1": 9,
+    "2": 9,
+    "3": 9,
+    "4": 9
+  },
+  "replay_exact": true,
+  "replay_train": {
+    "positive": 8,
+    "skipped": 4,
+    "negative": 3,
+    "mean_gain": 5.039684286674345e-05
+  },
+  "replay_held_layer": {
+    "positive": 2,
+    "skipped": 4,
+    "negative": 9,
+    "mean_gain": -7.407613834339338e-05
+  }
+}
